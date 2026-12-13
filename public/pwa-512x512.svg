@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#0B1120"/>
+  <rect x="28" y="28" width="456" height="456" rx="84" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="14"/>
+  <path d="M256 92L384 166V314L256 388L128 314V166L256 92Z" stroke="#38BDF8" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M256 92V240M256 240L384 166M256 240L128 166M256 240V388" stroke="#34D399" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="256" cy="240" r="30" fill="#FB7185"/>
+  <text x="256" y="452" text-anchor="middle" fill="#F1F5F9" font-family="system-ui, sans-serif" font-weight="800" font-size="52" letter-spacing="8">SOMALAB</text>
+</svg>

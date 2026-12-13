@@ -1,0 +1,68 @@
+---
+import type { MarkdownLayoutProps } from 'astro';
+import BaseLayout from './BaseLayout.astro';
+import { withBase } from '../lib/paths';
+
+type Props = MarkdownLayoutProps<{
+  title: string;
+  description?: string;
+  badge?: string;
+  subtitle?: string;
+}>;
+
+const { frontmatter } = Astro.props;
+---
+
+<BaseLayout title={frontmatter.title} description={frontmatter.description}>
+  <article class="mx-auto max-w-5xl space-y-6">
+    <!-- Technical Header Card -->
+    <header class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-6 sm:p-7 shadow-sm space-y-3">
+      {frontmatter.badge && (
+        <div class="font-mono text-xs font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
+          {frontmatter.badge}
+        </div>
+      )}
+
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+        {frontmatter.title}
+      </h1>
+
+      {frontmatter.subtitle && (
+        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          {frontmatter.subtitle}
+        </p>
+      )}
+
+      <div class="pt-2 flex flex-wrap items-center gap-2 text-xs font-mono">
+        <span class="rounded-md bg-sky-500/15 border border-sky-500/30 px-2.5 py-1 font-bold text-sky-700 dark:text-sky-300">
+          Cod Sursă: GNU GPL-3.0
+        </span>
+        <span class="rounded-md bg-emerald-500/15 border border-emerald-500/30 px-2.5 py-1 font-bold text-emerald-700 dark:text-emerald-300">
+          Conținut &amp; Derivate: CC BY-NC-SA 4.0
+        </span>
+        <span class="rounded-md bg-amber-500/15 border border-amber-500/30 px-2.5 py-1 font-bold text-amber-700 dark:text-amber-300">
+          Geometrie 3D Z-Anatomy: CC BY-SA 4.0
+        </span>
+      </div>
+    </header>
+
+    <!-- MDX Prose Container -->
+    <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-6 sm:p-8 shadow-sm">
+      <div class="soma-prose prose prose-slate dark:prose-invert max-w-none prose-headings:scroll-mt-20 prose-h2:text-xl prose-h2:font-extrabold prose-h2:border-b prose-h2:border-slate-200 dark:prose-h2:border-slate-800 prose-h2:pb-2 prose-h3:text-base prose-h3:font-bold prose-a:text-sky-600 dark:prose-a:text-sky-400">
+        <slot />
+      </div>
+
+      <div class="mt-8 pt-5 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3 text-xs">
+        <a
+          href={withBase('')}
+          class="font-bold text-sky-600 dark:text-sky-400 hover:underline"
+        >
+          ← Înapoi la Panoul Central SomaLab
+        </a>
+        <span class="font-mono text-slate-400">
+          SPDX: GPL-3.0-only AND CC-BY-NC-SA-4.0
+        </span>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

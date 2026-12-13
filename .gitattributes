@@ -1,0 +1,11 @@
+# Normalize text line endings to LF across platforms
+* text=auto eol=lf
+
+# Binary 3D models & WebAssembly decoders
+*.glb binary
+*.wasm binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.woff2 binary

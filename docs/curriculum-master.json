@@ -1,0 +1,2273 @@
+{
+  "metadata": {
+    "project": "SomaLab",
+    "schemaVersion": "1.0.0",
+    "language": "ro-RO",
+    "title": "Programa Unificată SomaLab — Instructor de Fitness (COR 342302) și Antrenor de Fitness (COR 342303)",
+    "description": "Curriculum național unificat și modernizat științific pentru formarea și certificarea instructorilor și antrenorilor de fitness, obținut prin deduplicarea celor 4 manuale PDF și a celor 3 planșe anatomice din raw-materials/, corectarea erorilor științifice/tipografice identificate și completarea cu repere Open Access (OpenStax, LibreTexts, WHO, PAR-Q+, ERC) și competențele Standardelor Ocupaționale ANC din România.",
+    "generatedAt": "2026-12-07",
+    "occupationalStandards": [
+      {
+        "corCode": "342302",
+        "occupationTitle": "Instructor de fitness",
+        "ancQualificationLevel": 4,
+        "corBaseGroup": "3423 — Instructori și coordonatori de programe de pregătire fizică și activități recreative",
+        "standardTrainingHours": 1080,
+        "reducedPathwayHours": 540,
+        "coreScope": "Supravegherea sălii de fitness, instruirea inițială a clienților, demonstrarea și corectarea tehnicii exercițiilor pe aparate ghidate, greutăți libere și echipamente cardio, conducerea claselor de group fitness / circuit, aplicarea normelor SSM/PSI și acordarea primului ajutor."
+      },
+      {
+        "corCode": "342303",
+        "occupationTitle": "Antrenor de fitness",
+        "ancQualificationLevel": 4,
+        "corBaseGroup": "3423 — Instructori și coordonatori de programe de pregătire fizică și activități recreative",
+        "standardTrainingHours": 1080,
+        "coreScope": "Evaluarea complexă a clientului (screening PAR-Q+, anamneză, antropometrie, plicometrie, BIA, evaluare posturală funcțională), proiectarea și periodizarea individualizată pe macro-, mezo- și microcicluri (forță, hipertrofie, antrenament funcțional, recondiționare), coaching 1-la-1, orientare nutrițională pentru persoane sănătoase în limitele competenței legale și managementul activității profesionale."
+      }
+    ],
+    "openAccessReferences": [
+      {
+        "id": "openstax-ap2e",
+        "title": "OpenStax — Anatomy and Physiology 2e",
+        "authors": "J. Gordon Betts, Kelly A. Young, James A. Wise et al. (Rice University)",
+        "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+        "license": "CC BY 4.0",
+        "primaryChaptersUsed": [
+          "Cap. 6: Bone Tissue and the Skeletal System",
+          "Cap. 7: The Axial Skeleton",
+          "Cap. 8: The Appendicular Skeleton",
+          "Cap. 9: Joints",
+          "Cap. 10: Muscle Tissue",
+          "Cap. 11: The Muscular System",
+          "Cap. 12–15: The Nervous System (CNS, Somatic & Autonomic)",
+          "Cap. 17: The Endocrine System",
+          "Cap. 18–20: The Cardiovascular System (Blood, Heart, Vessels)",
+          "Cap. 22: The Respiratory System",
+          "Cap. 23: The Digestive System",
+          "Cap. 24: Metabolism and Nutrition"
+        ]
+      },
+      {
+        "id": "libretexts-exphys",
+        "title": "LibreTexts Medicine & Health — Exercise Physiology",
+        "authors": "LibreTexts Open Educational Resources Consortium",
+        "url": "https://med.libretexts.org/",
+        "license": "CC BY 4.0 / CC BY-NC-SA 4.0",
+        "primaryTopicsUsed": [
+          "Bioenergetics & Exercise Metabolism (Phosphagen, Anaerobic/Aerobic Glycolysis, Lactate Shuttle, Krebs Cycle, Beta-Oxidation & CPT-I Shuttle, Electron Transport Chain, EPOC, Substrate Crossover)",
+          "Neuromuscular Physiology (Henneman's Size Principle, Rate Coding, MHC I / IIa / IIx Fiber Plasticity, Proprioception)",
+          "Cardiorespiratory & Endocrine Adaptations to Acute and Chronic Exercise (Fick Equation, Stroke Volume Kinetics, VT1/VT2 vs LT1/MLSS, PGC-1alpha Mitochondrial Biogenesis, GLUT4 Translocation)",
+          "Thermoregulation, Fluid-Electrolyte Balance & Evidence-Based Ergogenic Aids",
+          "Principles of Exercise Prescription (FITT-VP) & Pre-Participation Risk Stratification"
+        ]
+      },
+      {
+        "id": "who-guidelines",
+        "title": "WHO Guidelines on Physical Activity and Sedentary Behaviour (2020) & WHO Healthy Diet Guidelines",
+        "authors": "World Health Organization (WHO / OMS)",
+        "url": "https://www.who.int/publications/i/item/9789240015128",
+        "license": "CC BY-NC-SA 3.0 IGO",
+        "primaryTopicsUsed": [
+          "Recomandări săptămânale de efort aerob (150–300 min moderat sau 75–150 min intens) și întărire musculară (>=2 zile/săptămână) pe grupe de vârstă și populații speciale",
+          "Praguri antropometrice OMS pentru IMC și circumferința taliei",
+          "Ghiduri nutriționale OMS pentru populația sănătoasă (<10% grăsimi saturate, <1% grăsimi trans, <10%/<5% zaharuri libere, <5 g sare/zi)"
+        ]
+      },
+      {
+        "id": "parq-plus-erc",
+        "title": "PAR-Q+ (Physical Activity Readiness Questionnaire for Everyone) & ERC Basic Life Support (BLS/AED) Guidelines",
+        "authors": "PAR-Q+ Collaboration (Warburton et al.) / European Resuscitation Council (ERC)",
+        "url": "https://eparmedx.com/",
+        "license": "Open Access Educational / Clinical Screening Standard",
+        "primaryTopicsUsed": [
+          "Chestionarul standardizat PAR-Q+ în 7 întrebări generale + întrebări ramificate de follow-up și triaj către ePARmed-X+ / aviz medical",
+          "Algoritmul european BLS de resuscitare cardio-pulmonară la adult (30 compresii toracice : 2 ventilații, utilizarea defibrilatorului extern automat AED, poziția laterală de siguranță, dezobstrucția căilor aeriene)"
+        ]
+      },
+      {
+        "id": "z-anatomy-3d",
+        "title": "Z-Anatomy / BodyParts3D Open-Source 3D Atlas (SomaLab Integration)",
+        "authors": "Gauthier Kervyn, DBCLS Japan, hpfrei",
+        "localAssets": [
+          "public/models/anatomy.glb",
+          "src/data/anatomy-catalog.json",
+          "ATTRIBUTION.md"
+        ],
+        "license": "CC BY-SA 4.0",
+        "primaryTopicsUsed": [
+          "826 mesh-uri 3D indexate trilingv (426 mușchi / 214 structuri unice, 210 oase / 123 structuri unice, 190 ligamente, burse și cartilaje / 97 structuri unice)"
+        ]
+      }
+    ],
+    "summaryCounts": {
+      "rawPdfsAnalyzed": 4,
+      "totalPdfPagesAnalyzed": 488,
+      "rawImagesAnalyzed": 3,
+      "totalImageLabelsExtracted": 101,
+      "unifiedModulesCount": 12,
+      "recommendedHours": {
+        "theory": 360,
+        "practiceAndLab": 720,
+        "total": 1080
+      },
+      "deduplicatedOverlapsCount": 7,
+      "correctedSourceErrataCount": 9
+    }
+  },
+  "sourceInventory": {
+    "pdfs": [
+      {
+        "id": "PDF_TEORIE_P1",
+        "filePath": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf",
+        "title": "Manual Curs Instructor Fitness — Partea 1: Teorie (Școala Fitness Scandinavia)",
+        "pdfPageCount": 187,
+        "printedPageRange": "2–183 (cuprins la PDF pp. 179–184 / doc pp. 175–180; planșe anexate la PDF pp. 185–187 / doc pp. 181–183)",
+        "tableOfContents": [
+          {
+            "chapter": "Introducere & Privire de ansamblu",
+            "pdfPages": "3–5",
+            "printedPages": "n/a–1",
+            "subtopics": [
+              "Cuvânt înainte (Richmond Bachia) și structura generală a cursului"
+            ]
+          },
+          {
+            "chapter": "Cap. 1 — Aparatul locomotor",
+            "pdfPages": "6–13",
+            "printedPages": "2–9",
+            "subtopics": [
+              "1.1 Generalități: componenta pasivă (oase, articulații) și activă (mușchi, SNC); Fig. 1.1 Sistemul osos",
+              "1.2 Oasele: ~206 oase, 6 funcții (suport, protecție, mișcare, depozit Ca/P, remodelare continuă, hematopoieză), clasificare morfologică (oase lungi: diafiză, epifize, metafiză; scurte; plate; schelet axial vs apendicular)",
+              "Țesutul osos: compoziție chimică (65% hidroxiapatită, 25% colagen tip I, 2% proteine necolagenice, 10% apă), os compact vs spongios, os nelamelar vs lamelar (osteon, canale Havers și Volkmann)",
+              "Celulele osoase (osteoprogenitoare, osteoblaste, osteocite, osteoclaste în lacunele Howship; reglare PTH, calcitonină, vitamina D), osificare membranoasă/endocondrală și ciclul de remodelare osoasă"
+            ]
+          },
+          {
+            "chapter": "Cap. 2 — Articulațiile",
+            "pdfPages": "14–17",
+            "printedPages": "10–13",
+            "subtopics": [
+              "2.1–2.2 Generalități (~360 articulații) și clasificare structurală (fibroase, cartilaginoase, sinoviale) și funcțională (sinartroze fixe, amfiartroze semimobile, diartroze mobile — Tabel 2.1)",
+              "Forme geometrice ale diartrozelor: trohleară/balama, condiliană, artrodie/plană, în șa, elipsoidală, enartroză/sferoidală",
+              "Elementele articulației sinoviale: cartilaj hialin avascular, membrană și lichid sinovial, capsulă articulară, ligamente intra/extracapsulare vs tendoane (Fig. 2.1–2.2)"
+            ]
+          },
+          {
+            "chapter": "Cap. 3 — Mușchii",
+            "pdfPages": "18–37",
+            "printedPages": "14–33",
+            "subtopics": [
+              "3.1–3.2 Tipuri de țesut muscular (neted, striat scheletic ~40% din masa corporală, ~250 milioane fibre, miocardic); corp muscular (venter) și tendon/aponevroză",
+              "3.3 Celulele satelit și dezvoltarea musculară: hipertrofie vs controversa hiperplaziei umane, stimuli hormonali (testosteron, insulină, HGH, IGF-1, MGF, FGF, HGF), rolul inhibitor al miostatinei și microtraumele excentrice",
+              "3.4 Organizarea țesutului muscular: epimisium, perimisium, endomisium (Tabel 3.1); sarcomerul (liniile Z, banda A/miozină, banda I/actină, zona H, linia M), alunecarea filamentelor (~50% scurtare maximă) și legea plasticității musculare Borelli / Weber-Fick (4 combinații alungire-scurtare)",
+              "3.5 Clasificarea mușchilor după 8 criterii: acțiune, rol funcțional (agoniști, antagoniști, stabilizatori/neutralizatori, sinergiști), formă, penație, număr de pântece, capete de origine (1–4), inserții, uniarticulari vs biarticulari",
+              "3.6 Contracția musculară: joncțiunea neuromusculară (ACh, tuburi T, Ca2+, troponină-tropomiozină, ciclul punților transversale în 5 pași), unitatea motorie (1:5 extraocular până la 1:2000–3000 membre, legea totul sau nimic, secusă și tetanos 4–5x), fibre Tip I / IIa / IIb [IIx], regimuri de contracție (Tabel 3.2 Wirhed: izometrică, concentrică, excentrică, izotonică, izokinetică, auxotonică, pliometrică), relația lungime-tensiune (optim ~120%) și curba Forță-Viteză Hill (excentric +20–30%)"
+            ]
+          },
+          {
+            "chapter": "Cap. 4 — Sistemele energetice",
+            "pdfPages": "38–44",
+            "printedPages": "34–40",
+            "subtopics": [
+              "4.1–4.2 Unități energetice (1 kcal = 4,186 kJ), rezerve intramusculare de ATP (2,5 g/kg, ~50 g total, ~1 s efort maximal), Tabelul 4.1 McArdle (2001)",
+              "Sistemul anaerob alactacid (ATP-CP): PC + ADP <-> C + ATP (creatinkinază), autonomie 4–10 s",
+              "Sistemul anaerob lactacid (glicoliza): 10 reacții citoplasmatice, 2 ATP/glucoză (3 ATP/glicogen), piruvat -> lactat, durată optimă 20–40 s (până la 120 s), gluconeogeneza hepatică",
+              "Sistemul aerob: 36–39 ATP/glucoză [valoare clasică], 129 ATP/palmitat, ciclul Krebs, beta-oxidarea AGL, dezaminarea BCAA, mixul de substraturi repaus vs efort (Tabel 4.3)",
+              "4.3 Continuumul energetic (Fig. 4.4: de la 10 s 90% anaerob la 120 min 99% aerob), Tabelul 4.5 sintetic și Coeficientul Respirator QR = VCO2/VO2 (1,0 glucide; 0,7 lipide; ~0,8 repaus)"
+            ]
+          },
+          {
+            "chapter": "Cap. 5 — Aparatul cardiorespirator",
+            "pdfPages": "45–62",
+            "printedPages": "41–58",
+            "subtopics": [
+              "5.1 Aparatul respirator: plămâni, pleură, volume pulmonare (VC = 500 mL, VIR = 2–3 L, VER = 1 L, CV = 4–5 L bărbați / 2,5–3,5 L femei), trahee, bronhii, 150–200 mil. alveole/plămân, extracția O2, mușchii inspiratori (diafragm, intercostali externi, accesori) și expiratori (Tabel 5.1)",
+              "5.2–5.3 Sistemul cardiovascular: inimă (250–300 g, 4 cavități, valve, sistem excitoconductor SA -> AV -> His -> Purkinje, ciclu cardiac 0,8 s), vase sanguine și limfatice, compoziția sângelui (55% plasmă, 45% hematocrit)",
+              "Parametrii efortului: zonele FC Weineck (Tabel 5.2: Z1 50–60% -> Z5 90–100%), debit cardiac Q = VS x FC (~5 L/min repaus), tensiune arterială (120/80 mmHg), VO2max (3,5 mL/kg/min = 1 MET repaus până la 80–90 mL/kg/min, ecuația Fick, testul Cooper 12 min) și Pragul Anaerob (~4 mmol/L lactat, 60–90% VO2max)"
+            ]
+          },
+          {
+            "chapter": "Cap. 6 — Sistemul endocrin",
+            "pdfPages": "63–66",
+            "printedPages": "59–62",
+            "subtopics": [
+              "Clasificarea hormonilor (aminici, peptidici, steroizi) și axa hipotalamo-hipofizară",
+              "Glandele endocrine și hormonii relevanți în efort: tiroidă (T3, T4, calcitonină), paratiroide (PTH), suprarenale (cortizol, aldosteron, adrenalină, noradrenalină), rinichi (EPO, renină), pancreas (insulină, glucagon), gonade (testosteron, estrogeni, progesteron)"
+            ]
+          },
+          {
+            "chapter": "Cap. 7 — Sistemul nervos",
+            "pdfPages": "67–71",
+            "printedPages": "63–67",
+            "subtopics": [
+              "Neuronul și sinapsa; Sistemul Nervos Central (encefal, cerebel, trunchi cerebral, măduva spinării până la L1 / coada de cal, 12 perechi nervi cranieni, 31 perechi nervi spinali, căi ascendente/descendente)",
+              "Sistemul Nervos Vegetativ: simpatic (toraco-lombar C8–L2, ergotrop/fight-or-flight) vs parasimpatic (cranio-sacral, vag/S2–S5, trofotrop/refacere)"
+            ]
+          },
+          {
+            "chapter": "Cap. 8 — Biomecanică și postură",
+            "pdfPages": "71–107",
+            "printedPages": "67–103",
+            "subtopics": [
+              "8.1–8.2 Poziția anatomică, planuri (sagital, frontal, transversal), axe și goniometrie articulară completă (șold, genunchi, gleznă/picior, umăr — ritm scapulo-humeral 0–60–120–180°, cot, pumn)",
+              "8.3 Elemente de fizică și pârghii osoase (gradul I echilibru, gradul II forță, gradul III viteză/amplitudine), legile lui Newton, inerția D'Alembert, lucru mecanic și putere (P = F x v), EMG",
+              "8.4–8.7 Coloana vertebrală (33–34 vertebre, indicele Delmas R = N^2 + 1 = 10, presiunea intradiscală Cailliet: culcat < ortostatism < așezat, presiunea intraabdominală Zatsiorsky -40% încărcare discală), Sistemul Tonic Postural (STP), paramorfisme vs dismorfisme (trimitere medicală obligatorie!), evaluare posturală, testul Sit-and-Reach și testul Thomas"
+            ]
+          },
+          {
+            "chapter": "Cap. 9 — Nutriție și sport",
+            "pdfPages": "108–175",
+            "printedPages": "104–171",
+            "subtopics": [
+              "9.1 Anatomia și fiziologia digestivă (cavitate bucală, stomac, intestin subțire/vili/chilifere, colon, ficat ~100 g glicogen, pancreas exocrin)",
+              "9.2 Macronutrienți (proteine 4 kcal/g, VB, scor chimic, 0,8–2,2 g/kg; glucide 4 kcal/g, cetogeneză, tabele extinse Indice Glicemic IG pp. 122–128, Sarcina Glicemică SG, Dextroză Echivalență DE 20–24; lipide 9 kcal/g, <10% saturate), Apă (2000–2400 mL/zi, reziduu fix), Vitamine, Radicali liberi (ROS) și Minerale",
+              "9.3 Limita de competență a antrenorului (fără prescriere de diete clinice!), bilanțul energetic TDEE = BMR + TID + AEE, ecuațiile Harris-Benedict și multiplicatorii LAF",
+              "9.4 Nutriția pre-, intra- și post-efort (fereastra de resinteză a glicogenului Ivy 1988), hidratare/osmolaritate (<280–300 mOsm/kg) și suplimente ergogenice (creatină, cofeină, bicarbonat de sodiu, L-carnitină)",
+              "9.5 Analiza critică bazată pe dovezi a dietelor populare (PSMF, Scarsdale, Zone 40-30-30, Atkins, Dukan — studiu ANSES 80% recâștig ponderal, Paleo)"
+            ]
+          },
+          {
+            "chapter": "Bibliografie & Anexe vizuale",
+            "pdfPages": "176–187",
+            "printedPages": "172–183",
+            "subtopics": [
+              "Bibliografie științifică (pp. 176–178), Cuprins (pp. 179–184) și cele 3 planșe anatomice reproduse la final (pp. 185–187)"
+            ]
+          }
+        ],
+        "centralIdeas": [
+          "Fundamentarea științifică a mișcării umane prin integrarea anatomiei aparatului locomotor cu histologia osoasă/musculară, fiziologia sistemelor energetice și reglarea cardiorespiratorie și neuro-endocrină.",
+          "Înțelegerea biomecanicii articulare, a pârghiilor de gradul I–III și a biomecanicii coloanei vertebrale (indicele Delmas, presiunea intradiscală) pentru protejarea structurilor pasive și diferențierea strictă între paramorfisme funcționale (abordabile prin exercițiu) și dismorfisme structurale (competență medicală).",
+          "Stăpânirea principiilor de biochimie nutrițională, hidratare și bilanț energetic exclusiv în scop educațional pentru clienți sănătoși, cu respectarea graniței legale față de profesia de dietetician/medic."
+        ],
+        "identifiedErrataAndLimitations": [
+          "PDF p. 20 / doc p. 16: Diametrul fibrei musculare scheletice este tipărit eronat '10–100 mm' în loc de '10–100 micrometri (µm)'.",
+          "PDF p. 21 / doc p. 17: Factorul inhibitor al creșterii musculare (miostatina / GDF-8) este tradus eronat 'miozina'.",
+          "PDF p. 31 / doc p. 27: Recaptarea Ca2+ în reticulul sarcoplasmatic este menționată contradictoriu ca 'proces independent de ATP', deși la p. 33 / doc p. 29 este descrisă corect ca pompă activă Ca2+-ATPază (SERCA).",
+          "PDF pp. 38–44 / doc pp. 34–40: Capitolul de bioenergetică ( doar 7 pagini) omite lanțul transportor de electroni (complexele I–IV și ATP-sintaza), naveta carnitinei (CPT-I), reglarea alosterică (PFK-1, AMPK), teoria modernă Lactate Shuttle și folosește randamentul vechi de 36–39 ATP/glucoză în loc de ~30–32 ATP.",
+          "PDF p. 149 / doc p. 145: Formulele Harris-Benedict (1919) pentru BMR au etichetele de gen inversate între bărbați (655 + 9,6xG...) și femei (66 + 13,7xG...) și nu includ ecuația modernă Mifflin-St Jeor (1990)."
+        ]
+      },
+      {
+        "id": "PDF_PRACTICA_P2",
+        "filePath": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+        "title": "Manual Curs Instructor Fitness — Partea 2: Practică (Școala Fitness Scandinavia)",
+        "pdfPageCount": 214,
+        "printedPageRange": "1–208 (bibliografie la PDF pp. 207–209; cuprins la PDF pp. 210–213)",
+        "tableOfContents": [
+          {
+            "chapter": "Cap. 1 — Comunicare eficientă între antrenor și client & Anamneza",
+            "pdfPages": "6–17",
+            "printedPages": "5–16",
+            "subtopics": [
+              "1.1 Modelul comunicării Mehrabian (7% verbal, 38% vocal/paraverbal, 55% non-verbal/kinezic) și evitarea 'ceții cognitive'",
+              "1.2–1.3 Limitele relației profesionale 1-la-1, etica imaginii personale a antrenorului",
+              "1.4 Fișa completă de Anamneză (istoric medical/familial, stil de viață, postură, istoric sportiv, jurnal alimentar, 13 categorii de obiective, consimțământ GDPR pentru date personale)"
+            ]
+          },
+          {
+            "chapter": "Cap. 2 — Greutatea, compoziția corporală, structura fizică",
+            "pdfPages": "18–34",
+            "printedPages": "17–33",
+            "subtopics": [
+              "2.1 Fluctuațiile ponderale și Indicele de Masă Corporală (IMC / BMI — clasificarea OMS și limitele la sportivi)",
+              "2.2 Greutatea ideală (Broca, Lorenz), indicele constituției morfologice (înălțime/10 - perimetru încheietură), perimetre corporale și raportul talie-șold WHR (praguri risc >=88 cm femei / >=102 cm bărbați; WHR >0,80 femei / >0,95 bărbați)",
+              "2.3 Plicometria: protocolul kaliperului Harpenden (10 g/mm2, citire la 4 s, media a 3 măsurători, 4 pliuri Durnin-Womersley / Jackson-Pollock: bicipital, tricipital, subscapular, suprailiac)",
+              "2.4–2.5 Bioimpedanța tetrapolară (BIA — ecuația Siri, sensibilitate la hidratare ±3%) și clasificarea obezității (>20% BF bărbați, >30% BF femei)"
+            ]
+          },
+          {
+            "chapter": "Cap. 3 — Teoria antrenamentului",
+            "pdfPages": "35–51",
+            "printedPages": "34–45",
+            "subtopics": [
+              "3.1 Homeostazia, Sindromul General de Adaptare (GAS — Hans Selye: alarmă, rezistență, epuizare), supracompensația, sindromul de supraantrenament (OTS — Tabel 3.1) și cele 6 principii ale antrenamentului (supraîncărcare progresivă DeLorme, specificitate SAID, individualizare, recuperare/triunghiul ARA, frecvența de menținere, reversibilitate)",
+              "3.2 Periodizarea: macrociclu, mezociclu, microciclu și structura ședinței de antrenament",
+              "3.3 Variabilele cantitative: Volum (KG x RP x SR), Intensitate neuromusculară (Emilio They) și cardiovasculară (Cooper, Karvonen, Tanaka 208 - 0,7 x vârstă, Londeree), Densitate și Frecvență (coduri de antrenament pe modul de 28 zile: 2-1-3-1, 3-1-3-1-3)"
+            ]
+          },
+          {
+            "chapter": "Cap. 4 — Antrenamente funcționale integrate (FST)",
+            "pdfPages": "52–68",
+            "printedPages": "46–62",
+            "subtopics": [
+              "Axioma lui Beevor ('creierul nu cunoaște mușchii, doar mișcările'), școlile Gary Gray, Michael Boyle și Scott Sonnon, lanțuri cinetice multiplanare, transfer motor",
+              "Comparație Bodybuilding clasic vs Antrenament Funcțional (Tabel 4.1), cele 11 componente ale fitnessului (5 legate de sănătate + 6 legate de abilități), CrossFit și studiu de caz periodizat pe 52 săptămâni ('John, 52 ani, +20 kg, postură cifotică')"
+            ]
+          },
+          {
+            "chapter": "Cap. 5 — Exerciții funcționale: Exemple",
+            "pdfPages": "69–101",
+            "printedPages": "63–95",
+            "subtopics": [
+              "20 fișe ilustrate de exerciții funcționale (poziție start/final, agoniști, sinergiști/stabilizatori, regresie începător, progresie avansat, echivalent clasic): 14 cu Swiss/Oval Ball, 3 cu Coreboard și 3 cu gantere în lanț cinetic închis/instabil"
+            ]
+          },
+          {
+            "chapter": "Cap. 6 — Tehnica și didactica principalelor exerciții",
+            "pdfPages": "102–133",
+            "printedPages": "96–127",
+            "subtopics": [
+              "6.1–6.2 Clasificare exerciții de bază (multiarticulare, traiectorie liniară) vs complementare (monoarticulare, traiectorie circulară) și 39 fișe tehnice pe grupe musculare (pectorali, dorsali, umeri, biceps, triceps, cvadriceps, ischiogambieri, gambe, fesieri, abdomen, lombari)",
+              "6.3 Decalogul didactic al predării exercițiilor în sala de fitness (identificarea canalului VAK vizual/auditiv/kinestezic, demonstrație, metafore biomecanice, set de probă, feedback pozitiv + maximum 2 corecții prioritare)"
+            ]
+          },
+          {
+            "chapter": "Cap. 7 — Cardio Fitness",
+            "pdfPages": "134–143",
+            "printedPages": "128–137",
+            "subtopics": [
+              "Monitorizarea FC (centură toracică vs senzori palmari), formulele Cooper, Karvonen, Tanaka și Robinson, zonele metabolice și cei 9 factori care modifică relația FC–VO2",
+              "Analiza biomecanică, indicațiile și contraindicațiile celor 7 aparate cardio: bicicletă verticală, bandă de alergare (pompa venoasă plantară Lejars), stepper, aparat de vâslit (rower), bicicletă eliptică, bicicletă orizontală (recumbent) și ergometru pentru brațe (X-Top)"
+            ]
+          },
+          {
+            "chapter": "Cap. 8 — Antrenament de tip Circuit",
+            "pdfPages": "144–175",
+            "printedPages": "138–169",
+            "subtopics": [
+              "36 programe progresive complete împărțite în 3 familii: CFT (Cardio Fitness Training: FCC continuu 1–7 și FCV intervale 1–7), MCT (Mixed Circuit Training: CCT 1–5, PHA Peripheral Heart Action 1–4 pentru retur venos/limfatic, SR Spot Reduction 1–3 Paoli et al.) și ACT (Anisotonic Circuit Training pur muscular: TDT Top-Down-Top și DTD Down-Top-Down)"
+            ]
+          },
+          {
+            "chapter": "Cap. 9 — Hipertrofia",
+            "pdfPages": "176–191",
+            "printedPages": "170–185",
+            "subtopics": [
+              "9.1 Cele 6 adaptări biologice ale hipertrofiei miofibrilare și sarcoplasmatice",
+              "9.2 Cele 6 tehnici de intensificare: Piramidal, Excentric (110–120% 1RM), Super Slow, Stripping (Drop Set), Rest-Pause (pauze 15–20 s bazate pe resinteza 50–70% a CP) și Superseturi / Triseturi / Seturi Gigant",
+              "9.3–9.4 Proiectarea fișei de antrenament (4 programe complete: Începător Bază, Începător Avansat, Intermediar 2-Split, Avansat 3-Split) și sistemul Ian King pe 6 tipare fundamentale de mișcare (împins/tras orizontal și vertical, dominant cvadriceps, dominant șold — echilibru 1:1 agonist:antagonist)"
+            ]
+          },
+          {
+            "chapter": "Cap. 10 — Bazele fiziologice și metodologice ale stretchingului",
+            "pdfPages": "192–206",
+            "printedPages": "186–200",
+            "subtopics": [
+              "10.1 Mobilitate articulară vs flexibilitate musculară, beneficii reale vs mituri (nu previne febra musculară DOMS; stretchingul static intens pre-efort scade acut forța explozivă!)",
+              "10.2 Neurofiziologie: fusurile neuromusculare (reflexul miotatic) și organele tendinoase Golgi — OTG (reflexul miotatic invers / inhibiția autogenă)",
+              "10.3–10.4 Cele 5 metode: Balistic, Dinamic-Controlat (SDC), Static Pasiv, Static Activ (Bob Anderson în 2 trepte) și PNF (Herman Kabat: Hold-Relax, Contract-Relax, CRAC), cu secvențe ilustrate la sol și în perechi"
+            ]
+          }
+        ],
+        "centralIdeas": [
+          "Transformarea teoriei științifice în metodologie practică de evaluare (anamneză, antropometrie, plicometrie, BIA) și comunicare empatică centrată pe client.",
+          "Stăpânirea execuției tehnice și a didacticii VAK pentru 39 de exerciții clasice cu rezistență, 20 de exerciții funcționale pe suprafețe instabile, 7 echipamente cardio și 5 metode de stretching.",
+          "Proiectarea și periodizarea științifică a antrenamentelor (36 de șabloane în circuit CFT/MCT/PHA/ACT, 4 programe progresive de hipertrofie, split-uri echilibrate pe tipare de mișcare Ian King și macrocicluri de 52 de săptămâni)."
+        ],
+        "identifiedErrataAndLimitations": [
+          "PDF pp. 13–17 / doc pp. 12–16: Fișa de anamneză nu include chestionarul standardizat internațional PAR-Q+ și algoritmul de stratificare a riscului cardiovascular ACSM cu valori-prag pentru semnele vitale.",
+          "PDF p. 112 / doc p. 106: Subtitlul în engleză 'Low cable pulley' este lăsat dintr-o eroare de machetare sub exercițiul 'Împins cu gantere din așezat'.",
+          "PDF pp. 123, 125 / doc pp. 117, 119: Îndreptările cu haltera și flexia gambei din stând sunt etichetate eronat în antet la grupa 'CVADRICEPSI' în loc de 'ISCHIOGAMBIERI / LANȚ POSTERIOR'; la p. 124 titlul exercițiului este dublat.",
+          "PDF p. 189 / doc p. 183: Descrierea planurilor sagital și frontal în secțiunea 9.4 conține formulări trunchiate din traducere (corectate prin raportare la Partea 1 Cap. 8.1).",
+          "Absența completă a unui capitol dedicat Securității și Sănătății în Muncă (SSM), prevenirii incendiilor (PSI) și protocolului practic de Prim Ajutor (BLS / AED)."
+        ]
+      },
+      {
+        "id": "PDF_GROUP_FITNESS",
+        "filePath": "raw-materials/MANUAL CIF CALIFICARE CAPITOL GROUP FITNESS .pdf",
+        "title": "Manual CIF Calificare — Capitol Group Fitness (Școala Fitness Scandinavia)",
+        "pdfPageCount": 32,
+        "printedPageRange": "1–31 (notă: numele fișierului original conține un spațiu înaintea extensiei .pdf)",
+        "tableOfContents": [
+          {
+            "chapter": "Secțiunea 1 — Arhitectura și pedagogia clasei de Group Fitness",
+            "pdfPages": "2–9",
+            "printedPages": "1–8",
+            "subtopics": [
+              "Structura tripartită a clasei (Încălzire 5–10 min, Partea principală, Revenire/Stretching), pregătirea sălii, a echipamentelor și a distanțelor de siguranță",
+              "Captarea atenției grupului, briefingul pre-clasă (screening verbal rapid pentru accidentări/începători), protocolul în 6 pași de predare a unui exercițiu și cele 3 formate de organizare: Sincron, Interval de timp și Stații de lucru / Bootcamp"
+            ]
+          },
+          {
+            "chapter": "Secțiunea 2 — Antrenamentul pe intervale: Tabata, HIIT/HIT și Circuit de grup",
+            "pdfPages": "10–22",
+            "printedPages": "9–21",
+            "subtopics": [
+              "Protocolul Tabata / Guerrilla Cardio: 20 s efort maximal / 10 s pauză x 8 cicluri = 4 min (+ încălzire și revenire; tempo muzical 132–138 BPM când se lucrează pe beat)",
+              "7 diagrame vizuale complete de arhitectură a claselor (PDF pp. 12–18): combinații Tabata bodyweight, Kettlebell Bootcamp 4x60\"/20\", blocuri cu mingi medicinale intercalate cu 5 min Cardio și macro-circuit cu 8 stații x 60\" x 4 runde",
+              "Diferențierea HIIT vs HIT (20–60 min, raport lucru:pauză 2:1, rolul muzicii și efectul EPOC) și șablon de Circuit de grup cu 12 exerciții full-body"
+            ]
+          },
+          {
+            "chapter": "Secțiunea 3 — Încălzirea de grup și Revenirea / Stretchingul post-clasă",
+            "pdfPages": "22–32",
+            "printedPages": "21–31",
+            "subtopics": [
+              "6 efecte fiziologice ale încălzirii și 2 variante practice complete (Varianta 1: 10 exerciții staționare de mobilitate/activare; Varianta 2: exerciții dinamice intercalate cu alergare ușoară)",
+              "7 beneficii ale revenirii după efort, stretching activ vs pasiv, rutină la saltea cu 8 exerciții, rutină scurtă cu 6 exerciții și regula obligatorie de stretching pentru tricepsul sural dacă săriturile depășesc 10% din clasă"
+            ]
+          }
+        ],
+        "centralIdeas": [
+          "Managementul dinamicii de grup, al spațiului, al muzicii (BPM) și al comunicării verbale/non-verbale simultane pentru participanți cu niveluri eterogene de fitness.",
+          "Structurarea practică imediat aplicabilă a claselor moderne de condiționare metabolică în grup (Tabata, HIIT, Kettlebell/Med-Ball Bootcamp și Macro-Circuit pe stații)."
+        ],
+        "identifiedErrataAndLimitations": [
+          "PDF pp. 19–20, 26 / doc pp. 18–19, 25: Repetă mitul depășit conform căruia 'acidul lactic se acumulează și provoacă oboseala sau durerea musculară tardivă', necesitând corectare prin fiziologia modernă a ionilor H+ și a navetei lactatului (LibreTexts).",
+          "PDF p. 28 / doc p. 27: Exemplul de stretching activ vs pasiv pentru fesieri inversează rolurile de agonist și antagonist — clarificat în programa unificată prin neurofiziologia din Partea 2 Cap. 10."
+        ]
+      },
+      {
+        "id": "PDF_MARKETING_BUSINESS",
+        "filePath": "raw-materials/MANUAL CIF CALIFICARE CAPITOL MARKETING SI BUSINESS.pdf",
+        "title": "Manual CIF Calificare — Capitol Marketing și Business (Școala Fitness Scandinavia)",
+        "pdfPageCount": 55,
+        "printedPageRange": "1–54 (cuprins la PDF p. 2 / doc p. 1)",
+        "tableOfContents": [
+          {
+            "chapter": "Cap. 1–2 — Autopromovarea și Brandul Personal în Fitness",
+            "pdfPages": "4–9",
+            "printedPages": "3–8",
+            "subtopics": [
+              "Cei 7 piloni ai autopromovării antrenorului, alegerea nișei/specializării, identitatea vizuală (logo, psihologia culorilor) și protejarea mărcii"
+            ]
+          },
+          {
+            "chapter": "Cap. 3–5 — Prezența Online, Strategii de Marketing Digital și Crearea de Conținut",
+            "pdfPages": "10–24",
+            "printedPages": "9–23",
+            "subtopics": [
+              "Website/blog profesional WordPress, SEO local, portofoliu de rezultate, strategie YouTube, Instagram Business și TikTok",
+              "Reclame plătite (Google/Meta Ads), email marketing, webinarii, producție video educațională și 11 tactici de retenție a comunității"
+            ]
+          },
+          {
+            "chapter": "Cap. 6–8 — Reputație Online, Evenimente și Parteneriate Interdisciplinare",
+            "pdfPages": "25–33",
+            "printedPages": "24–32",
+            "subtopics": [
+              "Protocol în 10 pași pentru gestionarea recenziilor negative (interzicerea recenziilor false/cumpărate), organizarea de workshopuri/seminarii și parteneriate B2B scrise cu săli, nutriționiști/dieteticieni și fizioterapeuți"
+            ]
+          },
+          {
+            "chapter": "Cap. 9–10 — Analiza KPI/ROI, Etica în Marketing și Conformitatea Legală",
+            "pdfPages": "34–41",
+            "printedPages": "33–40",
+            "subtopics": [
+              "Obiective SMART, KPI, ROI, A/B testing și graficul eficienței canalelor de retargeting (FB/IG 77%, Google 69%, Email 55%)",
+              "Etica promovării: transparență, drepturi de autor, confidențialitatea clienților și consimțământul explicit GDPR, interzicerea fotografiilor 'before/after' retușate înșelător și a tacticilor bazate pe frică/rușinare corporală, codurile AMA și ARCA"
+            ]
+          },
+          {
+            "chapter": "Cap. 11 — 30 Tactici Practice de Integrare și Achiziție de Clienți în Clubul de Fitness",
+            "pdfPages": "42–55",
+            "printedPages": "41–54",
+            "subtopics": [
+              "30 acțiuni concrete pentru un antrenor nou într-o sală comercială (numerotate 1–31 în PDF, cu omiterea nr. 22): sesiuni introductive gratuite, pachete starter, colaborarea cu recepția și instructorii de group fitness, evaluări gratuite pe floor, mini-antrenamente în pauza de prânz, programe de recomandare (referral) și provocări lunare în club"
+            ]
+          }
+        ],
+        "centralIdeas": [
+          "Construirea unei cariere sustenabile în fitness prin poziționare clară de brand personal, marketing educațional omnicanal și măsurarea obiectivă a rezultatelor (KPI, retenție, ROI).",
+          "Respectarea strictă a deontologiei profesionale, a protecției datelor cu caracter personal (GDPR), a drepturilor de autor și a colaborării interdisciplinare oneste cu specialiștii medicali și de nutriție."
+        ],
+        "identifiedErrataAndLimitations": [
+          "PDF pp. 42–55 / doc pp. 41–54: Numerotarea tacticilor din Cap. 11 sare de la 21 direct la 23 (30 de tactici reale etichetate 1–31).",
+          "Necesită completare cu cadrul juridic specific României: diferențierea legală COR 342302 vs COR 342303, Legea Educației Fizice și Sportului nr. 69/2000, legislația antidoping ANAD (Legea nr. 310/2021), Legea Dieteticianului nr. 256/2015 și formele legale de exercitare (CIM, PFA, SRL)."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "id": "IMG_SISTEM_OSOS",
+        "filePath": "raw-materials/FIGURA 1 1 SISTEMUL OSOS.jpg",
+        "duplicatedInPdf": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf (PDF p. 6 / doc p. 2 ca Fig. 1.1 și PDF p. 185 / doc p. 181)",
+        "visualType": "Planșă anatomică dublă (schelet uman complet în vedere anterioară și vedere posterioară) cu linii indicatoare și etichete în limba română",
+        "totalExtractedLabels": 55,
+        "extractedContent": {
+          "aspectAnterior": {
+            "leftColumn": [
+              "OS FRONTAL",
+              "OS ZIGOMATIC",
+              "CLAVICULA",
+              "SPATA",
+              "HUMERUS",
+              "ULNA",
+              "RADIUS",
+              "OASE CARPIENE",
+              "OASE METACARPIENE",
+              "FEMUR",
+              "TIBIE",
+              "PERONEU",
+              "OASE TARSIENE",
+              "OASE METATARSIENE"
+            ],
+            "rightColumn": [
+              "OS TEMPORAL",
+              "OS MAXILAR",
+              "MANDIBULA",
+              "COASTE",
+              "STERN",
+              "COASTA FLUCTUANTA (2)",
+              "COLOANA VERTEBRALA",
+              "ILLUM [eroare tipografică pentru Ilion / Ilium]",
+              "OS SACRUM",
+              "OS COCCIS",
+              "ROTULA",
+              "PRIMA FALANGA",
+              "A DOUA FALANGA",
+              "A TREIA FALANGA"
+            ]
+          },
+          "aspectPosterior": {
+            "leftColumn": [
+              "OSUL OCCIPITAL",
+              "OSUL ATLAS",
+              "OSUL ACROMION [notă: proces osos al scapulei, nu os separat]",
+              "SPINA DORSALA [linia indică spina scapulei]",
+              "SPATA",
+              "EPICONDIL",
+              "OSUL OLECRAN [notă: proces osos al ulnei, nu os separat]",
+              "OSUL EPITROHLEE [notă: epicondilul medial al humerusului]",
+              "TROHANDER MARE [eroare tipografică pentru Trohanterul mare]",
+              "GATUL FEMURULUI",
+              "TERMINATIA FEMURULUI",
+              "OSUL ISCHION",
+              "OSUL ASTRAGAL",
+              "OSUL CALCANEU"
+            ],
+            "rightColumn": [
+              "OSUL PARIETAL",
+              "OSUL EPISTROFEU [Axis / C2]",
+              "VERTEBRA CERVICALA [acoladă pe segmentul C1–C7]",
+              "CAPUL HUMERUSULUI",
+              "VERTEBRA TORACICA [acoladă pe segmentul T1–T12]",
+              "COASTA FALEA [eroare tipografică pentru Coastă falsă, perechile VIII–X]",
+              "VERTEBRA LOMBARA (5) [valoare numerică: 5 vertebre L1–L5]",
+              "OSUL SACRU",
+              "PRIMA FALANGA",
+              "A DOUA FALANGA",
+              "A TREIA FALANGA",
+              "CONDIL LATERAL AL FEMURULUI",
+              "CONDIL MEDIAL AL FEMURULUI"
+            ]
+          },
+          "numericalValuesAndVisualRelationships": [
+            "COASTA FLUCTUANTA (2): indică cele 2 perechi de coaste flotante (XI și XII), nearticulate anterior cu sternul.",
+            "VERTEBRA LOMBARA (5): indică cele 5 vertebre lombare (L1–L5) și acoladele vizuale pentru regiunile cervicală (C1–C7) și toracică (T1–T12).",
+            "Relație vizuală axial vs apendicular: evidențiază simetria bilaterală, centura scapulară (claviculă + spată/scapulă), centura pelvină (ilion + ischion + sacru/coccis) și reperele osoase palpabile în goniometrie și biomecanică (acromion, olecran, epicondili, trohanterul mare, condilii femurali, calcaneu)."
+          ],
+          "ocrErrataToNormalizeInSomaLab": [
+            "'ILLUM' -> Ilion (Os ilium)",
+            "'TROHANDER MARE' -> Trohanterul mare (Trochanter major)",
+            "'COASTA FALEA' -> Coastă falsă (Costae spuriae, VIII–X)",
+            "Clarificare anatomică: 'OSUL ACROMION', 'OSUL OLECRAN' și 'OSUL EPITROHLEE' sunt repere/apofize osoase ale scapulei, ulnei și humerusului, nu oase individuale; sunt mapate precis pe mesh-urile 3D din src/data/anatomy-catalog.json (210 mesh-uri osoase)."
+          ]
+        }
+      },
+      {
+        "id": "IMG_MUSCHI_DENUMIRI",
+        "filePath": "raw-materials/SISTEM MUSCULAR CU DENUMIRI.jpg",
+        "duplicatedInPdf": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf (PDF p. 186 / doc p. 182)",
+        "visualType": "Planșă anatomică de miologie superficială în nomenclatură latină/engleză (vedere anterioară în stânga cu capul în profil și vedere posterioară în dreapta)",
+        "totalExtractedLabels": 36,
+        "extractedContent": {
+          "anteriorViewLabels": [
+            "Orbicularis oculi",
+            "Masseter",
+            "Orbicularis oris",
+            "Sternomastoid [Sternocleidomastoideus]",
+            "Deltoid",
+            "Pectoralis major",
+            "Latissimus dorsi",
+            "Serratus anterior",
+            "Biceps [Biceps brachii]",
+            "Rectus abdominis",
+            "Brachioradialis",
+            "Flexor carpi radialis",
+            "Tensor fasciae latae",
+            "Pectineus",
+            "Adductor longus",
+            "Gracilis",
+            "Sartorius",
+            "Rectus femoris",
+            "Vastus lateralis",
+            "Vastus medialis",
+            "Peroneus longus [Fibularis longus]",
+            "Tibialis anterior",
+            "Extensor digitorum longus",
+            "Soleus"
+          ],
+          "posteriorViewLabels": [
+            "Trapezius",
+            "Deltoid",
+            "Rhomboideus major",
+            "Triceps [Triceps brachii]",
+            "Latissimus dorsi",
+            "Gluteus medius",
+            "Gluteus maximus",
+            "Biceps femoris",
+            "Semitendinosus",
+            "Semimembranosus",
+            "Gastrocnemius [linie bifurcată către capul medial și capul lateral]",
+            "Peroneus brevis [Fibularis brevis]"
+          ],
+          "visualRelationships": [
+            "Evidențiază perechile funcționale agonist–antagonist pe fețele anterioară și posterioară ale corpului: Pectoralis major vs Trapezius/Rhomboideus major; Biceps brachii vs Triceps brachii; Rectus abdominis vs lanțul extensor posterior; cvadricepsul (Rectus femoris, Vastus lateralis, Vastus medialis) vs ischiogambierii (Biceps femoris, Semitendinosus, Semimembranosus); Tibialis anterior vs Gastrocnemius/Soleus.",
+            "Toate cele 36 de etichete au corespondent direct 1-la-1 în cele 426 mesh-uri musculare din src/data/anatomy-catalog.json."
+          ]
+        }
+      },
+      {
+        "id": "IMG_MUSCHI_MUTA",
+        "filePath": "raw-materials/SISTEM MUSCULAR FARA DENUMIRI.jpg",
+        "duplicatedInPdf": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf (PDF p. 187 / doc p. 183)",
+        "visualType": "Planșă mută de evaluare a miologiei superficiale (vedere anterioară și posterioară) cu 10 linii indicatoare numerotate 1–10",
+        "totalExtractedLabels": 10,
+        "extractedContent": {
+          "numberedQuizKey": [
+            {
+              "number": 1,
+              "view": "anterior (umărul stâng)",
+              "targetStructureRo": "Mușchiul deltoid",
+              "targetStructureLatin": "Musculus deltoideus",
+              "leaderLineDetail": "Linie simplă pe fasciculul anterior/lateral al deltoidului stâng"
+            },
+            {
+              "number": 2,
+              "view": "anterior (torace superior stâng)",
+              "targetStructureRo": "Mușchiul pectoral mare",
+              "targetStructureLatin": "Musculus pectoralis major",
+              "leaderLineDetail": "Linie simplă pe corpul sternocostal al pectoralului mare stâng"
+            },
+            {
+              "number": 3,
+              "view": "anterior (braț anterior stâng)",
+              "targetStructureRo": "Mușchiul biceps brahial",
+              "targetStructureLatin": "Musculus biceps brachii",
+              "leaderLineDetail": "Linie simplă pe pântecul muscular al bicepsului brahial"
+            },
+            {
+              "number": 4,
+              "view": "anterior (perete abdominal)",
+              "targetStructureRo": "Mușchiul drept abdominal",
+              "targetStructureLatin": "Musculus rectus abdominis",
+              "leaderLineDetail": "Linie simplă pe segmentele superioare ale dreptului abdominal"
+            },
+            {
+              "number": 5,
+              "view": "anterior (coapsa anterioară dreaptă)",
+              "targetStructureRo": "Mușchiul cvadriceps femural (vast lateral, drept femural, vast medial)",
+              "targetStructureLatin": "Musculus quadriceps femoris (vastus lateralis, rectus femoris, vastus medialis)",
+              "leaderLineDetail": "Linie ramificată în 3 brațe care indică simultan cele 3 capete superficiale ale cvadricepsului"
+            },
+            {
+              "number": 6,
+              "view": "posterior (gamba posterioară stângă)",
+              "targetStructureRo": "Tricepsul sural (mușchiul gastrocnemian și mușchiul solear)",
+              "targetStructureLatin": "Musculus triceps surae (gastrocnemius et soleus)",
+              "leaderLineDetail": "Linie ramificată în 2 brațe care indică gastrocnemianul superior și solearul inferior"
+            },
+            {
+              "number": 7,
+              "view": "posterior (regiunea gluteală stângă)",
+              "targetStructureRo": "Grupul gluteal superficial (fesierul mijlociu și fesierul mare)",
+              "targetStructureLatin": "Musculus gluteus medius et musculus gluteus maximus",
+              "leaderLineDetail": "Linie ramificată în 2 brațe către fesierul mijlociu (superior) și fesierul mare (inferior)"
+            },
+            {
+              "number": 8,
+              "view": "posterior (loja posterioară a coapsei drepte)",
+              "targetStructureRo": "Mușchii ischiogambieri / Bicepsul femural",
+              "targetStructureLatin": "Musculus biceps femoris (grupul ischiogambier)",
+              "leaderLineDetail": "Linie simplă pe capul lung al bicepsului femural drept"
+            },
+            {
+              "number": 9,
+              "view": "posterior (braț posterior stâng)",
+              "targetStructureRo": "Mușchiul triceps brahial",
+              "targetStructureLatin": "Musculus triceps brachii",
+              "leaderLineDetail": "Linie simplă pe capul lung/lateral al tricepsului brahial stâng"
+            },
+            {
+              "number": 10,
+              "view": "posterior (spate superior median)",
+              "targetStructureRo": "Mușchiul trapez",
+              "targetStructureLatin": "Musculus trapezius",
+              "leaderLineDetail": "Linie simplă pe fibrele mijlocii/ascendente ale trapezului stâng"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "deduplicationAndErrataMatrix": {
+    "consolidatedDuplicates": [
+      {
+        "id": "DEDUP_01",
+        "topic": "Planșele sistemului osos și muscular (cu denumiri și mută)",
+        "overlappingSources": [
+          "raw-materials/FIGURA 1 1 SISTEMUL OSOS.jpg",
+          "raw-materials/SISTEM MUSCULAR CU DENUMIRI.jpg",
+          "raw-materials/SISTEM MUSCULAR FARA DENUMIRI.jpg",
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf (PDF pp. 6, 185–187)"
+        ],
+        "resolutionInSomaLab": "Unificate în Modulul M01 ca suport vizual 2D asociat direct cu atlasul interactiv 3D (public/models/anatomy.glb) și quiz-ul de recunoaștere a celor 10 grupe musculare majore."
+      },
+      {
+        "id": "DEDUP_02",
+        "topic": "Celulele satelit, hipertrofia miofibrilară vs sarcoplasmatică și controversa hiperplaziei umane",
+        "overlappingSources": [
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf (Cap. 3.3, PDF pp. 20–21)",
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf (Cap. 9.1, PDF pp. 176–178)"
+        ],
+        "resolutionInSomaLab": "Mecanismele celulare și hormonale (celule satelit, IGF-1/MGF, miostatină) sunt predate o singură dată în M01/M03, iar aplicațiile metodice pentru hipertrofie sunt păstrate în M07."
+      },
+      {
+        "id": "DEDUP_03",
+        "topic": "Formulele FCmax (Cooper, Karvonen, Tanaka, Londeree, Robinson), zonele de frecvență cardiacă, VO2max și EPOC",
+        "overlappingSources": [
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf (Cap. 5.3, PDF pp. 59–62)",
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf (Cap. 3.3, PDF p. 48 și Cap. 7, PDF pp. 135–140)",
+          "MANUAL CIF CALIFICARE CAPITOL GROUP FITNESS .pdf (PDF pp. 19–20)"
+        ],
+        "resolutionInSomaLab": "Fiziologia VO2max, pragurile ventilatoare/lactat și mecanismul EPOC sunt consolidate în M02–M03; calculul FC țintă ca variabilă de prescripție intră în M06, iar aplicarea pe cele 7 aparate cardio și în HIIT/Group Fitness în M09."
+      },
+      {
+        "id": "DEDUP_04",
+        "topic": "Planurile și axele anatomice ale mișcării",
+        "overlappingSources": [
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf (Cap. 8.1, PDF pp. 72–73)",
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf (Cap. 9.4, PDF p. 189)"
+        ],
+        "resolutionInSomaLab": "Consolidate riguros în M04 (Biomecanică), eliminând textul trunchiat din Partea 2 p. 189 și păstrând în M07 doar clasificarea tiparelor de mișcare Ian King (împins/tras orizontal și vertical, dominant cvadriceps/șold)."
+      },
+      {
+        "id": "DEDUP_05",
+        "topic": "Structura încălzirii, antrenamentul în circuit și protocoalele pe intervale (FCV, HIIT, Tabata)",
+        "overlappingSources": [
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf (Cap. 3.2 p. 44 și Cap. 8 pp. 144–175)",
+          "MANUAL CIF CALIFICARE CAPITOL GROUP FITNESS .pdf (PDF pp. 3–31)"
+        ],
+        "resolutionInSomaLab": "Circuitele individualizate în sala de forță/cardio (CFT, MCT, PHA, ACT — 36 programe) sunt organizate în M08, iar arhitectura și conducerea claselor colective pe muzică/cronometru (Sincron, Bootcamp, Tabata de grup) sunt structurate în M09."
+      },
+      {
+        "id": "DEDUP_06",
+        "topic": "Stretchingul activ și pasiv, revenirea după efort (cool-down)",
+        "overlappingSources": [
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf (Cap. 10, PDF pp. 192–206)",
+          "MANUAL CIF CALIFICARE CAPITOL GROUP FITNESS .pdf (PDF pp. 26–32)"
+        ],
+        "resolutionInSomaLab": "Unificate integral în M10 (Mobilitate, Flexibilitate și Stretching), corectând confuzia agonist/antagonist din manualul de Group Fitness p. 28 și păstrând în M09 doar integrarea secvenței de 5–8 minute de cool-down la finalul clasei de grup."
+      },
+      {
+        "id": "DEDUP_07",
+        "topic": "Imaginea profesională, comunicarea etică, confidențialitatea GDPR și colaborarea interdisciplinară (medic, dietetician, fizioterapeut)",
+        "overlappingSources": [
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf (Cap. 9.3, PDF p. 144)",
+          "MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf (Cap. 1.2–1.4, PDF pp. 11–17)",
+          "MANUAL CIF CALIFICARE CAPITOL MARKETING SI BUSINESS.pdf (Cap. 1, 2, 8, 10, PDF pp. 4–9, 31–33, 38–41)",
+          "Bibliografiile identice 100% din Partea 1 (pp. 176–178) și Partea 2 (pp. 207–209)"
+        ],
+        "resolutionInSomaLab": "Comunicarea interpersonală și anamneza la primul contact sunt plasate în M05, limita nutrițională în M11, iar legislația GDPR, deontologia, colaborările B2B și marketingul etic sunt reunite în M12. Bibliografia duplicată este unificată."
+      }
+    ],
+    "scientificErrataCorrections": [
+      {
+        "source": "FIGURA 1 1 SISTEMUL OSOS.jpg / Partea 1 PDF pp. 6, 185",
+        "originalError": "'ILLUM', 'TROHANDER MARE', 'COASTA FALEA' și denumirea apofizelor ca oase separate ('OSUL ACROMION', 'OSUL OLECRAN', 'OSUL EPITROHLEE').",
+        "correctionApplied": "Normalizare conform Terminologia Anatomica (TA2): Ilion, Trohanterul mare, Coastă falsă (VIII–X) și încadrarea acromionului, olecranului și epicondilului medial ca repere/procese osoase în M01."
+      },
+      {
+        "source": "Partea 1 Teorie PDF p. 20 / doc p. 16",
+        "originalError": "Diametrul fibrei musculare scheletice indicat ca '10–100 mm'.",
+        "correctionApplied": "Corectat la 10–100 µm (micrometri) conform OpenStax A&P 2e Cap. 10.2 în M01."
+      },
+      {
+        "source": "Partea 1 Teorie PDF p. 21 / doc p. 17",
+        "originalError": "Regulatorul negativ al masei musculare denumit 'miozina'.",
+        "correctionApplied": "Corectat la Miostatină (GDF-8), păstrând miozina strict ca proteină contractilă a filamentelor groase în M01 și M03."
+      },
+      {
+        "source": "Partea 1 Teorie PDF p. 31 / doc p. 27",
+        "originalError": "Relaxarea musculară / recaptarea Ca2+ descrisă ca 'proces independent de ATP'.",
+        "correctionApplied": "Corectat conform OpenStax Cap. 10.3: recaptarea Ca2+ în reticulul sarcoplasmatic prin pompa SERCA este un transport activ dependent de hidroliza ATP (motivul rigidității cadaverice în absența ATP)."
+      },
+      {
+        "source": "Partea 1 Teorie PDF pp. 33–34, 41 / doc pp. 29–30, 37",
+        "originalError": "Clasificarea fibrelor rapide ca 'Tip IIb' la om și randamentul oxidativ al glucozei ca '36–39 ATP'.",
+        "correctionApplied": "Actualizat la nomenclatura umană MHC Tip IIx (OpenStax Cap. 10.5 / LibreTexts) și randamentul biochimic real ~30–32 ATP/glucoză (OpenStax Cap. 24.2), menționând 36–38 doar ca estimare teoretică istorică."
+      },
+      {
+        "source": "Capitol Group Fitness PDF pp. 19–20, 26",
+        "originalError": "Afirmația că 'acidul lactic cauzează oboseala musculară și febra musculară post-efort'.",
+        "correctionApplied": "Corectat prin teoria Lactate Shuttle (Brooks / LibreTexts): la pH fiziologic se formează lactat + H+; acidoza prin acumulare de H+ și Pi contribuie la oboseala acută, lactatul este combustibil oxidativ/gluconeogenic, iar DOMS provine din microleziuni mecanice excentrice."
+      },
+      {
+        "source": "Partea 1 Teorie PDF p. 149 / doc p. 145",
+        "originalError": "Formulele Harris-Benedict pentru bărbați și femei sunt inversate între ele.",
+        "correctionApplied": "Restabilită atribuirea corectă pe sexe (Bărbați: 66,47 + 13,75xG + 5,0xÎ - 6,76xV; Femei: 655,1 + 9,56xG + 1,85xÎ - 4,68xV) și adăugată ecuația de referință modernă Mifflin-St Jeor (1990) în M11."
+      },
+      {
+        "source": "Partea 2 Practică PDF pp. 112, 123–125 / doc pp. 106, 117–119",
+        "originalError": "Subtitlu 'Low cable pulley' la împins cu gantere pentru umeri și eticheta 'CVADRICEPSI' pe fișele de îndreptări cu haltera și flexia gambei din stând.",
+        "correctionApplied": "Reîncadrate corect la Deltoid (Seated Dumbbell Shoulder Press) și respectiv Lanț Posterior / Ischiogambieri și Fesieri în M07."
+      },
+      {
+        "source": "Capitol Group Fitness PDF p. 28 / doc p. 27",
+        "originalError": "Confuzie între agonist și antagonist în exemplul de stretching activ vs pasiv pentru fesieri.",
+        "correctionApplied": "Corectat în M10: în stretchingul static activ, contracția agonistului (ex. flexorii șoldului) întinde antagonistul (extensorii șoldului/fesierii) prin inhibiție reciprocă Sherrington."
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "M01",
+      "order": 1,
+      "code": "SOMALAB-M01",
+      "slug": "anatomie-functionala-aparat-locomotor",
+      "title": "Anatomie Funcțională și Aparatul Locomotor (Osteologie, Artrologie, Miologie și Atlas 3D)",
+      "subtitle": "Structura și arhitectura funcțională a scheletului, articulațiilor și grupelor musculare integrate cu atlasul 3D SomaLab",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Trunchi fundamental comun obligatoriu pentru Instructor de fitness (identificarea grupelor musculare și a articulațiilor implicate în exerciții) și Antrenor de fitness (analiza fină a originilor, inserțiilor, arhitecturii penate și a mușchilor uni- vs biarticulari)."
+      },
+      "recommendedHours": {
+        "theory": 36,
+        "practiceAndLab": 54,
+        "total": 90
+      },
+      "learningObjectives": [
+        "Identificarea pe schelet și în atlasul 3D SomaLab a celor 206 oase (schelet axial și apendicular) și a reperelor osoase palpabile.",
+        "Explicarea compoziției histologice și a remodelării țesutului osos sub acțiunea încărcării mecanice (legea lui Wolff) și a reglării hormonale.",
+        "Clasificarea articulațiilor (sinartroze, amfiartroze, cele 6 tipuri geometrice de diartroze sinoviale) și diferențierea rolului cartilajului hialin, capsulei, ligamentelor și tendoanelor.",
+        "Analiza ultrastructurii mușchiului scheletic (epimisium -> sarcomer -> filamente de actină și miozină), a legii plasticității musculare Weber-Fick și a rolurilor funcționale (agoniști, antagoniști, sinergiști, stabilizatori)."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M01-L01",
+          "title": "Osteologie funcțională și remodelarea osoasă la efort",
+          "keyConcepts": [
+            "Scheletul axial și apendicular (~206 oase), oase lungi (diafiză, epifize, metafiză), scurte, plate și sesamoide (rotula)",
+            "Matricea osoasă: 65% hidroxiapatită, 25% colagen tip I, 2% proteine necolagenice, 10% apă; os compact (osteon, canale Havers/Volkmann) vs os spongios trabecular",
+            "Dinamica osteoblaste–osteocite–osteoclaste și osteoprotegerina sub stimul mecanic (antrenamentul cu rezistență crește densitatea minerală osoasă)"
+          ]
+        },
+        {
+          "lessonId": "M01-L02",
+          "title": "Artrologie și stabilitatea complexelor articulare",
+          "keyConcepts": [
+            "Sinartroze, amfiartroze (discul intervertebral, simfiza pubiană) și diartroze sinoviale (trohleară, condiliană, plană, în șa, elipsoidală, sferoidală/enartroză)",
+            "Nutriția prin imbibiție a cartilajului articular avascular în timpul compresiei-decompresiei ciclice la încălzire",
+            "Anatomia aplicată a complexelor umărului (coafa rotatorilor), șoldului, genunchiului (meniscuri, LIA/LIP, LCM/LCL) și gleznei"
+          ]
+        },
+        {
+          "lessonId": "M01-L03",
+          "title": "Ultrastructura mușchiului scheletic și legea Borelli / Weber-Fick",
+          "keyConcepts": [
+            "Organizarea fascială (epimisium, perimisium, endomisium) și arhitectura sarcomerului (liniile Z, benzile A și I, zona H, linia M, titina și nebulina)",
+            "Mecanismul glisării filamentelor de actină și miozină și ciclul ATP-azic în 5 timpi al punților transversale",
+            "Legea plasticității musculare Borelli / Weber-Fick: adaptarea lungimii pântecului contractil și a tendonului în funcție de amplitudinea alungirii și scurtării"
+          ]
+        },
+        {
+          "lessonId": "M01-L04",
+          "title": "Miologie topografică și funcțională (Membrul superior, Trunchiul, Membrul inferior)",
+          "keyConcepts": [
+            "Clasificarea după cele 8 criterii morfofuncționale (penație, număr de capete, acțiune, agoniști/antagoniști/sinergiști/fixatori)",
+            "Insuficiența activă și pasivă a mușchilor biarticulari (ex. ischiogambierii, dreptul femural, gastrocnemianul, bicepsul și tricepsul capul lung)",
+            "Cartografierea completă a grupelor musculare pe modelul 3D (426 mesh-uri) și rezolvarea planșei mute cu cele 10 grupe fundamentale"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "6–32, 185–187",
+          "printedPages": "2–28, 181–183",
+          "chaptersOrFigures": "Cap. 1 Aparatul locomotor (1.1–1.2), Cap. 2 Articulațiile (2.1–2.2, Tabel 2.1), Cap. 3 Mușchii (3.1–3.5, Tabel 3.1, Fig. 1.1–3.6)",
+          "extractedElements": [
+            "Compoziția osului (65%/25%/2%/10%), ciclul de remodelare osoasă, clasificarea diartrozelor, structura sarcomerului, legea Weber-Fick și cele 8 criterii de clasificare musculară"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/FIGURA 1 1 SISTEMUL OSOS.jpg",
+          "sourceType": "image",
+          "pdfPages": "n/a (echivalent Partea 1 PDF pp. 6, 185)",
+          "printedPages": "2, 181",
+          "chaptersOrFigures": "Figura 1.1 — Sistemul Osos (Aspect Anterior și Aspect Posterior)",
+          "extractedElements": [
+            "55 etichete osteologice în limba română, adnotări numerice pentru coastele flotante (2 perechi) și vertebrele lombare (5), repere osoase articulare (acromion, olecran, epitrohlee, trohanter mare, condili femurali)"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/SISTEM MUSCULAR CU DENUMIRI.jpg",
+          "sourceType": "image",
+          "pdfPages": "n/a (echivalent Partea 1 PDF p. 186)",
+          "printedPages": "182",
+          "chaptersOrFigures": "Planșa Miologică Superficială cu Denumiri",
+          "extractedElements": [
+            "36 etichete musculare în nomenclatură latină/engleză (24 vedere anterioară + 12 vedere posterioară), perechi vizuale agonist-antagonist"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/SISTEM MUSCULAR FARA DENUMIRI.jpg",
+          "sourceType": "image",
+          "pdfPages": "n/a (echivalent Partea 1 PDF p. 187)",
+          "printedPages": "183",
+          "chaptersOrFigures": "Planșa Mută de Evaluare Miologică (1–10)",
+          "extractedElements": [
+            "10 repere numerotate pentru testare: 1 Deltoid, 2 Pectoral mare, 3 Biceps brahial, 4 Drept abdominal, 5 Cvadriceps (3 ramuri), 6 Triceps sural (2 ramuri), 7 Fesieri (2 ramuri), 8 Ischiogambieri/Biceps femural, 9 Triceps brahial, 10 Trapez"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "OpenStax Anatomy & Physiology 2e",
+          "referenceSection": "Cap. 6 (6.3–6.6 Bone Structure & Exercise/Hormones), Cap. 7–8 (Axial & Appendicular Skeleton), Cap. 9 (9.4–9.6 Synovial Joints & Anatomy of Selected Joints), Cap. 10 (10.2–10.3 Skeletal Muscle & Contraction), Cap. 11 (11.2–11.6 Regional Myology)",
+          "license": "CC BY 4.0",
+          "rationale": "Manualul Partea 1 prezintă osteologia și artrologia general, dar nu detaliază tabelele sistematice de origini, inserții și inervații pentru fiecare mușchi major și nici anatomia ligamentară detaliată a genunchiului și coafei rotatorilor; în plus, conține erori de traducere (diametru mm vs µm, miostatină -> miozină, SERCA independentă de ATP).",
+          "addedConceptsAndCorrections": [
+            "Tabele complete Origine–Inserție–Acțiune–Inervație (OIAI) pentru cele 45 de grupe și mușchi esențiali în fitness, aliniate cu Terminologia Anatomica (TA2) și src/data/anatomy-catalog.json.",
+            "Anatomia funcțională detaliată a coafei rotatorilor (supraspinos, infraspinos, rotund mic, subscapular), a stabilizatorilor scapulari și a complexului ligamentar/meniscal al genunchiului.",
+            "Rolul proteinelor structurale ale sarcomerului (titina — elasticitatea pasivă și mecanotransducția în efortul excentric, nebulina, distrofina) și mecanismul activ ATP-dependent al pompei SERCA.",
+            "Legea lui Wolff privind piezoeletricitatea și mecanotransducția osteocitară sub încărcare mecanică axială (prevenția osteopeniei/osteoporozei)."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Generală de domeniu",
+          "competencyUnit": "Integrarea principiilor antrenamentului fizic (fundamente de anatomie funcțională a aparatului locomotor)",
+          "performanceCriteria": [
+            "Identificarea corectă a oaselor, articulațiilor și grupelor musculare principale și secundare solicitate în exercițiile de fitness",
+            "Corelarea structurii articulare și a tipului de mușchi (uni- sau biarticular) cu amplitudinea fiziologică și siguranța mișcării"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Explorator 3D WebGL conectat la public/models/anatomy.glb și src/data/anatomy-catalog.json (filtrare pe straturi: oase, mușchi, ligamente/burse, căutare trilingvă RO/LA/EN).",
+        "Quiz interactiv 'Planșa Mută 2D -> 3D' bazat pe cei 10 itemi din SISTEM MUSCULAR FARA DENUMIRI.jpg extins la 50 de structuri 3D clicabile."
+      ]
+    },
+    {
+      "id": "M02",
+      "order": 2,
+      "code": "SOMALAB-M02",
+      "slug": "bioenergetica-si-metabolismul-efortului",
+      "title": "Bioenergetică și Metabolismul Efortului Fizic (Sistemele ATP-CP, Glicolitic și Oxidativ)",
+      "subtitle": "Căile metabolice de resinteză a ATP, reglarea enzimatică, naveta lactatului, fosforilarea oxidativă și continuumul energetic",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) utilizează continuumul energetic pentru dozarea duratei efortului și a pauzelor în sală și la clasele de grup; Antrenorul de fitness (342303) aprofundează cinetica enzimatică, cinetica lactatului, oxidarea substraturilor (QR / FatMax) și EPOC pentru programarea metabolică avansată."
+      },
+      "recommendedHours": {
+        "theory": 36,
+        "practiceAndLab": 36,
+        "total": 72
+      },
+      "learningObjectives": [
+        "Explicarea structurii și hidrolizei ATP, a rezervelor intramusculare limitate și a cuplajului energetic în fibra musculară.",
+        "Descrierea completă a sistemului fosfagenelor (ATP-CP): reacțiile creatinkinazei și adenilatkinazei, puterea și capacitatea sistemului și cinetica de resinteză a fosfocreatinei în pauzele dintre serii.",
+        "Diferențierea glicolizei rapide (anaerobe) de glicoliza lentă (aerobă), înțelegerea reglării enzimatice (PFK-1, fosforilază), a acidozei prin ioni H+ și a teoriei moderne Lactate Shuttle + ciclul Cori.",
+        "Analiza completă a metabolismului oxidativ mitocondrial: complexul piruvat-dehidrogenază, ciclul Krebs (TCA), beta-oxidarea acizilor grași (naveta carnitinei CPT-I), lanțul transportor de electroni (chemiosmoza), randamentul real în ATP și fenomenul EPOC."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M02-L01",
+          "title": "Termodinamica biologică, hidroliza ATP și sistemul fosfagenelor (ATP-CP)",
+          "keyConcepts": [
+            "Conversii energetice (1 kcal = 4,186 kJ), stocul bazal de ATP (~2,5 g/kg mușchi, autonomie ~1–2 s), hidroliza ATP -> ADP + Pi + H+ + energie liberă",
+            "Reacția Lohmann catalizată de creatinkinază (PCr + ADP + H+ <-> Cr + ATP, autonomie maximală 6–10 s) și reacția miokinazei/adenilatkinazei (2 ADP <-> ATP + AMP)",
+            "Cinetica resintezei PCr post-efort: T1/2 ~30 s (~50% refacere în 30 s, ~75% în 60 s, ~95–98% în 3–5 min) — baza științifică a pauzelor în antrenamentul de forță și Rest-Pause"
+          ]
+        },
+        {
+          "lessonId": "M02-L02",
+          "title": "Glicogenoliza, glicoliza anaerobă vs aerobă și fiziologia lactatului",
+          "keyConcepts": [
+            "Cele 10 reacții citoplasmatice ale glicolizei: faza de investiție (-2 ATP din glucoză sanguină; -1 ATP din glicogen muscular) și faza de generare (+4 ATP, +2 NADH) -> câștig net 2 ATP/glucoză sau 3 ATP/glicogen",
+            "Enzime-cheie alosterice: glicogen-fosforilaza (activată de Ca2+ și adrenalină/AMPc) și fosfofructokinaza-1 (PFK-1 — stimulată de AMP/ADP/Pi, inhibată de ATP, citrat și scăderea pH-ului)",
+            "Destinația piruvatului: lactat-dehidrogenaza (LDH) regenerează NAD+ formând lactat; demontarea mitului 'acidului lactic' — Lactate Shuttle (transportorii MCT1/MCT4, oxidarea lactatului în fibrele Tip I și miocard, gluconeogeneza hepatică prin ciclul Cori)"
+          ]
+        },
+        {
+          "lessonId": "M02-L03",
+          "title": "Ciclul Krebs, beta-oxidarea lipidelor și fosforilarea oxidativă mitocondrială",
+          "keyConcepts": [
+            "Decarboxilarea oxidativă a piruvatului (PDH -> Acetil-CoA) și cele 8 reacții ale Ciclului Krebs (TCA) în matricea mitocondrială (generare de NADH, FADH2, GTP și CO2)",
+            "Lipoliza adipocitară (HSL/ATGL), mobilizarea acizilor grași liberi (AGL), transportul prin naveta carnitinei (CPT-I/CPT-II — inhibat de malonil-CoA la intensități mari) și spirala beta-oxidării",
+            "Lanțul transportor de electroni (Complexele I–IV pe membrana mitocondrială internă), gradientul protonic și F0F1-ATP-sintaza (chemiosmoza): randament net modern ~30–32 ATP/glucoză și ~106 ATP/palmitat (vs valorile istorice 36–39 și 129 din manualul vechi); rolul minor al oxidării BCAA (3–10% în efort prelungit cu depleție de glicogen)"
+          ]
+        },
+        {
+          "lessonId": "M02-L04",
+          "title": "Continuumul energetic, Conceptul Crossover, Coeficientul Respirator (QR) și EPOC",
+          "keyConcepts": [
+            "Interacțiunea simultană a celor 3 sisteme în funcție de durată și intensitate (punctul de egalitate 50% anaerob / 50% aerob la ~75–120 s de efort maximal)",
+            "Coeficientul de schimb respirator RER / QR = VCO2 / VO2 (0,70 oxidare pură lipide; 0,82 repaus mixt; 1,00 oxidare pură glucide; >1,00 hiperventilație/tamponare bicarbonat peste pragul anaerob)",
+            "Conceptul Crossover (Brooks & Mercier): trecerea de la predominanța lipidică (zona FatMax ~55–65% VO2max) la predominanța glucidică odată cu creșterea intensității, și componenta rapidă (alactacidă: refacere O2 mioglobină + PCr) vs lentă (lactacidă/termică/hormonală) a EPOC"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "38–44, 61–62",
+          "printedPages": "34–40, 57–58",
+          "chaptersOrFigures": "Cap. 4 Sistemele energetice (4.1–4.3, Tabelele 4.1–4.5, Fig. 4.1–4.4) și Cap. 5.3 (VO2max și Pragul Anaerob, Tabel 5.3)",
+          "extractedElements": [
+            "Conversia kcal/kJ, rezervele de ATP (2,5 g/kg), reacția PC + ADP, randamentul glicolizei (2/3 ATP), graficul continuumului energetic 10 s – 120 min, mixul glucoză/AGL (Tabel 4.3) și coeficientul respirator QR"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "180",
+          "printedPages": "174",
+          "chaptersOrFigures": "Cap. 9.2 Tehnica Rest-Pause (resinteza 50–70% a ATP-CP în 20–30 s)",
+          "extractedElements": [
+            "Aplicația practică a vitezei de resinteză a fosfocreatinei în dozarea micro-pauzelor intra-serie"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CIF CALIFICARE CAPITOL GROUP FITNESS .pdf",
+          "sourceType": "pdf",
+          "pdfPages": "10–11, 19–20",
+          "printedPages": "9–10, 18–19",
+          "chaptersOrFigures": "Secțiunea Tabata și HIIT vs HIT (efectul EPOC)",
+          "extractedElements": [
+            "Solicitarea combinată aerob-anaerobă a protocolului Tabata (20 s / 10 s x 8) și creșterea consumului de oxigen post-efort (EPOC)"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "OpenStax Anatomy & Physiology 2e",
+          "referenceSection": "Cap. 10.3 (Sources of ATP in Muscle), Cap. 24.1 (Overview of Metabolic Reactions), Cap. 24.2 (Carbohydrate Metabolism: Glycolysis, Krebs/TCA Cycle, Electron Transport Chain & Oxidative Phosphorylation), Cap. 24.3 (Lipid Metabolism: Lipolysis, Beta-Oxidation, Ketogenesis), Cap. 24.4 (Protein Metabolism)",
+          "license": "CC BY 4.0",
+          "rationale": "Capitolul 4 din manualul Partea 1 are doar 7 pagini și tratează ciclul Krebs, beta-oxidarea și fosforilarea oxidativă la nivel pur declarativ (fără mecanisme mitocondriale, transportori sau randamente biochimice actualizate).",
+          "addedConceptsAndCorrections": [
+            "Mecanismul complet al lanțului transportor de electroni (Complexele I, II, III, IV, ubiquinona, citocromul c) și chemiosmoza prin F0F1-ATP-sintază.",
+            "Actualizarea randamentului energetic net: ~30–32 ATP per moleculă de glucoză (ținând cont de costul transportului protonic și navetele malat-aspartat / glicerol-3-fosfat) și ~106 ATP per moleculă de acid palmitic.",
+            "Detalierea spiralei de beta-oxidare (clivarea secvențială a fragmentelor de 2 atomi de carbon în Acetil-CoA + NADH + FADH2) și a navetei carnitinei (CPT-I / CPT-II)."
+          ]
+        },
+        {
+          "source": "LibreTexts Exercise Physiology",
+          "referenceSection": "Exercise Bioenergetics: Regulation of Metabolic Pathways, Lactate Metabolism & Lactate Shuttle, Substrate Utilization (Crossover Concept & FatMax), O2 Deficit & EPOC Kinetics",
+          "license": "CC BY 4.0",
+          "rationale": "Corectează eroarea conceptuală din manualul de Group Fitness privind 'intoxicația cu acid lactic / febra musculară cauzată de acidul lactic' și introduce reglarea enzimatică în efort.",
+          "addedConceptsAndCorrections": [
+            "Reglarea alosterică în timp real a căilor metabolice prin raportul ATP/ADP/AMP, Ca2+ citosolic, AMPK și enzimele limitatoare de viteză (CK, PFK-1, PDH, izocitrat-dehidrogenază, CPT-I).",
+            "Teoria Lactate Shuttle (George Brooks): disocierea imediată la pH fiziologic în lactat + H+, rolul tampon al reacției LDH (consumă un proton H+!), transportul prin MCT1/MCT4 și utilizarea lactatului ca substrat energetic preferențial pentru inimă, creier și fibrele oxidative Tip I.",
+            "Deficitul inițial de oxigen la debutul efortului și separarea riguroasă a componentei rapide (2–3 min: resinteză PCr și reoxigenare mioglobină/hemoglobină) și lente (30 min – 24 h: termoreglare, resinteză glicogen, tonus simpatic) a EPOC."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Generală de domeniu",
+          "competencyUnit": "Integrarea principiilor antrenamentului fizic (bioenergetica și dozarea metabolică a efortului)",
+          "performanceCriteria": [
+            "Corelarea intensității, duratei și pauzelor exercițiilor cu sistemul energetic predominant (alactacid, glicolitic sau oxidativ)",
+            "Adaptarea parametrilor de efort la obiectivul metabolic al clientului (forță explozivă, hipertrofie, condiționare anaerobă, oxidare lipidică și anduranță aerobă)"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Simulator interactiv 'Continuumul Energetic & Resinteza PCr': cursor de durată/intensitate (1 s – 120 min) care afișează contribuția procentuală ATP-CP / Glicoliză / Oxidativ (glucide vs lipide), RER și curba de recuperare a fosfocreatinei în pauză."
+      ]
+    },
+    {
+      "id": "M03",
+      "order": 3,
+      "code": "SOMALAB-M03",
+      "slug": "fiziologia-efortului-control-neuromuscular-adaptari",
+      "title": "Fiziologia Efortului, Controlul Neuromuscular și Adaptările Sistemice",
+      "subtitle": "Recrutarea unităților motorii, tipologia fibrelor MHC, răspunsurile acute și adaptările cronice cardiorespiratorii și neuro-endocrine",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) recunoaște răspunsurile fiziologice normale vs anormale la efort (FC, respirație, oboseală); Antrenorul de fitness (342303) manipulează recrutarea unităților motorii (principiul Henneman), pragurile ventilatoare/lactat (VT1/VT2) și răspunsurile endocrine în periodizare."
+      },
+      "recommendedHours": {
+        "theory": 36,
+        "practiceAndLab": 36,
+        "total": 72
+      },
+      "learningObjectives": [
+        "Explicarea cuplajului excitație-contracție, a structurii unității motorii și a Principiului Mărimii al lui Henneman în recrutarea fibrelor Tip I, IIa și IIx.",
+        "Diferențierea regimurilor de contracție (izometric, concentric, excentric, pliometric) prin prisma relației lungime-tensiune și a curbei Forță-Viteză (Hill).",
+        "Analiza răspunsurilor acute și a adaptărilor cronice cardiovasculare și respiratorii la antrenamentul de anduranță vs antrenamentul cu rezistență (ecuația Fick, VS, Q, TA, VO2max, pragurile VT1 și VT2/MLSS).",
+        "Înțelegerea reglării neuro-endocrine a efortului (axele simpato-adrenală, hipotalamo-hipofizo-suprarenaliană și somatotropă/gonadală, translocarea GLUT4 independentă de insulină)."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M03-L01",
+          "title": "Controlul neuromuscular, recrutarea unităților motorii și tipurile de fibre MHC",
+          "keyConcepts": [
+            "Joncțiunea neuromusculară (acetilcolină, potențial de acțiune sarcolemal, tuburi T, receptori DHPR/RyR, eliberare Ca2+, complex troponină-tropomiozină)",
+            "Unitatea motorie (raport de inervație 1:5 până la 1:2000+), Principiul Mărimii al lui Henneman (recrutare ordonată S -> FR -> FF în funcție de pragul de excitabilitate și forța cerută, plus excepția mișcărilor balistice/explozive) și codificarea în frecvență (rate coding: secusă -> sumație -> tetanos complet 4–5x)",
+            "Spectrul izoformelor lanțului greu de miozină la om: Tip I (lent-oxidative SO), Tip IIa (rapid-oxidativ-glicolitice FOG) și Tip IIx (rapid-glicolitice FG — înlocuind vechea denumire IIb); conversia plastică IIx -> IIa prin antrenament"
+          ]
+        },
+        {
+          "lessonId": "M03-L02",
+          "title": "Biomecanica fiziologică a contracției și adaptările neuromusculare la forță",
+          "keyConcepts": [
+            "Regimurile de contracție (Tabel 3.2 Wirhed): izometric, concentric, excentric (+20–30% forță maximă cu cost metabolic redus și tensiune mecanică ridicată), auxotonic, izokinetic și ciclul întindere-scurtare (SSC / pliometric)",
+            "Relația lungime-tensiune a sarcomerului (optim la 100–120% din lungimea de repaus) și relația hiperbolică Forță-Viteză a lui A.V. Hill",
+            "Cronologia adaptărilor la forță: primele 4–8 săptămâni dominate de adaptări neurale (sincronizare, creșterea rate coding, co-activare redusă a antagoniștilor, dezinhibare OTG), urmate de hipertrofia structurală mediată de mTORC1 și celulele satelit"
+          ]
+        },
+        {
+          "lessonId": "M03-L03",
+          "title": "Fiziologia cardiorespiratorie în efort: de la răspuns acut la adaptare cronică",
+          "keyConcepts": [
+            "Ventilația pulmonară în efort (VE = VC x FR: de la ~6–8 L/min în repaus la >120–180 L/min în efort maximal), difuziunea alveolo-capilară și curba de disociere a oxihemoglobinei (efectul Bohr: pH scăzut, CO2 și temperatură crescută facilitează cedarea O2 la mușchi)",
+            "Hemodinamica efortului: sistemul excitoconductor, debitul cardiac Q = VS x FC (~5 L/min repaus -> 20–35 L/min efort), mecanismul Frank-Starling, redistribuția fluxului sanguin (vasodilatație musculară vs vasoconstricție splanhnică) și răspunsul tensiunii arteriale (evitarea manevrei Valsalva prelungite la hipertensivi!)",
+            "Ecuația lui Fick: VO2 = Q x (CaO2 - CvO2); adaptările cronice ('inima de atlet': hipertrofie ventriculară excentrică în anduranță cu bradicardie de repaus și VS crescut vs hipertrofie concentrică moderată în forță; capilarizare și biogeneză mitocondrială via PGC-1alpha); pragurile ventilatoare și de lactat (VT1 / LT1 ~2 mmol/L și VT2 / RCP / MLSS ~4 mmol/L)"
+          ]
+        },
+        {
+          "lessonId": "M03-L04",
+          "title": "Reglarea neuro-endocrină și termoreglarea în efort",
+          "keyConcepts": [
+            "Balansul vegetativ simpatic (ergotrop) vs parasimpatic (trofotrop / variabilitatea frecvenței cardiace HRV ca marker de recuperare)",
+            "Răspunsul hormonal anabolic vs catabolic: catecolamine (adrenalină/noradrenalină), cortizol, GH, IGF-1/MGF, testosteron, hormoni tiroidieni (T3/T4), EPO și reglarea glicemiei (scăderea insulinei plasmatice în efort compensată de translocarea GLUT4 indusă de contracție/AMPK + creșterea glucagonului)",
+            "Termoreglarea la efort în mediu cald/umed (evaporarea transpirației, deriva cardiovasculară — cardiac drift)"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "20–21, 29–37, 45–71",
+          "printedPages": "16–17, 25–33, 41–67",
+          "chaptersOrFigures": "Cap. 3.3 (Celulele satelit), Cap. 3.6 (Contracția musculară, unitatea motorie, tipuri de fibre, Tabel 3.2, curba Hill Fig. 3.8), Cap. 5 Aparatul cardiorespirator (5.1–5.3, Tabelele 5.1–5.3), Cap. 6 Sistemul endocrin, Cap. 7 Sistemul nervos",
+          "extractedElements": [
+            "Cuplajul excitație-contracție, raporturile de inervație ale unității motorii, fibrele lente/rapide, curba Hill, volumele pulmonare, mușchii respiratori, sistemul excitoconductor, Q = VS x FC, zonele FC Weineck, VO2max/MET, glandele endocrine și diviziunea SNC/SNV"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "176–178",
+          "printedPages": "170–172",
+          "chaptersOrFigures": "Cap. 9.1 Cele 6 adaptări biologice ale antrenamentului de hipertrofie",
+          "extractedElements": [
+            "Creșterea secțiunii transversale miofibrilare, densitatea capilară, rezervele intramusculare de glicogen/CP și adaptarea țesutului conjunctiv tendinos"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "OpenStax Anatomy & Physiology 2e",
+          "referenceSection": "Cap. 10.4 (Nervous Control of Muscle Tension), Cap. 10.5–10.6 (Types of Muscle Fibers & Exercise Performance), Cap. 15 (Autonomic Nervous System), Cap. 17 (Endocrine System), Cap. 19.3–19.4 (Cardiac Cycle & Cardiac Physiology), Cap. 20.2–20.4 (Blood Pressure & Homeostatic Regulation), Cap. 22.3–22.4 (Mechanics of Breathing & Gas Transport)",
+          "license": "CC BY 4.0",
+          "rationale": "Manualul original descrie anatomia sistemelor cardiorespirator, endocrin și nervos preponderent static (de repaus), fără a conecta clar mecanismele de reglare acută și adaptările cronice specifice efortului fizic.",
+          "addedConceptsAndCorrections": [
+            "Curba de disociere a oxihemoglobinei și efectul Bohr în capilarele musculare active.",
+            "Mecanismul Frank-Starling și diferența hemodinamică dintre răspunsul tensional la efort dinamic aerob (crește TAS, TAD rămâne constantă sau scade ușor) vs efort izometric/rezistență grea cu manevră Valsalva (creștere abruptă TAS și TAD).",
+            "Actualizarea clasificării fibrelor musculare umane la MHC Tip I, Tip IIa și Tip IIx."
+          ]
+        },
+        {
+          "source": "LibreTexts Exercise Physiology",
+          "referenceSection": "Neuromuscular Adaptations (Henneman's Size Principle & Rate Coding), Cardiovascular & Pulmonary Adaptations to Training (Fick Equation, VT1/VT2, PGC-1alpha), Endocrine Signaling in Exercise (mTORC1, AMPK, GLUT4)",
+          "license": "CC BY 4.0",
+          "rationale": "Introduce conceptele fundamentale de fiziologia efortului absente din PDF-uri: Principiul lui Henneman, semnalizarea moleculară AMPK vs mTORC1 (efectul de interferență în antrenamentul concurent), translocarea GLUT4 și pragurile ventilatoare VT1/VT2.",
+          "addedConceptsAndCorrections": [
+            "Principiul Mărimii al lui Henneman și modularea frecvenței de descărcare (rate coding), explicând de ce atât sarcinile mari (>=80% 1RM), cât și seriile cu sarcini medii duse aproape de epuizare recrutează unitățile motorii cu prag înalt.",
+            "Semnalizarea intracelulară: calea mTORC1 (tensiune mecanică -> sinteza proteinelor miofibrilare) vs calea AMPK / PGC-1alpha (stres energetic/Ca2+ -> biogeneză mitocondrială și angiogeneză).",
+            "Translocarea transportorilor GLUT4 pe sarcolemă indusă direct de contracția musculară (independent de insulină) — mecanism esențial în prevenția și managementul rezistenței la insulină.",
+            "Corelarea pragurilor ventilatoare VT1 ('Talk Test' pozitiv la limita conversației confortabile) și VT2 (punctul de compensare respiratorie RCP) cu pragurile de lactat LT1 și MLSS/OBLA."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Generală de domeniu",
+          "competencyUnit": "Integrarea principiilor antrenamentului fizic și monitorizarea răspunsului fiziologic al clientului la efort",
+          "performanceCriteria": [
+            "Recunoașterea semnelor fiziologice externe și interne ale solicitării neuromusculare și cardiorespiratorii",
+            "Ajustarea efortului și a respirației pentru prevenirea suprasolicitării cardiovasculare și optimizarea stimulului adaptativ"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Vizualizator interactiv 'Recrutarea Henneman & Curba Hill': simularea activării progresive a unităților motorii Tip I -> IIa -> IIx în funcție de %1RM, viteză și proximitatea față de eșecul muscular."
+      ]
+    },
+    {
+      "id": "M04",
+      "order": 4,
+      "code": "SOMALAB-M04",
+      "slug": "biomecanica-aplicata-kinesiologie-posturologie",
+      "title": "Biomecanică Aplicată, Kinesiologie și Evaluare Posturală",
+      "subtitle": "Planuri și axe, goniometrie articulară, pârghii osoase, biomecanica coloanei vertebrale și diferențierea paramorfisme vs dismorfisme",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) aplică biomecanica pârghiilor și protecția coloanei vertebrale în reglarea aparatelor și corectarea execuției; Antrenorul de fitness (342303) realizează evaluarea posturală vizuală și testele funcționale de mobilitate musculară (Thomas, Sit-and-Reach), integrând exerciții corective pentru paramorfisme și trimițând dismorfismele la medic."
+      },
+      "recommendedHours": {
+        "theory": 36,
+        "practiceAndLab": 54,
+        "total": 90
+      },
+      "learningObjectives": [
+        "Utilizarea precisă a planurilor (sagital, frontal, transversal) și axelor anatomice și cunoașterea amplitudinilor goniometrice normale pentru șold, genunchi, gleznă, umăr, cot și coloană.",
+        "Analiza mecanică a exercițiilor de fitness: vectorul gravitațional vs cabluri/came, brațul momentului forței, pârghiile de gradul I, II și III și curbele de rezistență.",
+        "Explicarea biomecanicii coloanei vertebrale (indicele Delmas R = N^2 + 1 = 10, hidrodinamica discului intervertebral, presiunea intradiscală în diferite posturi și rolul presiunii intraabdominale).",
+        "Diferențierea riguroasă între paramorfisme (atitudini posturale funcționale reversibile) și dismorfisme (patologii ortopedice structurale cu interdicție de încărcare axială și trimitere medicală) și aplicarea testelor posturale de bază."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M04-L01",
+          "title": "Planuri, axe și kinesiologia goniometrică a articulațiilor majore",
+          "keyConcepts": [
+            "Poziția anatomică de referință; planul sagital (ax transversal: flexie/extensie), planul frontal (ax sagital: abducție/adducție, înclinare laterală), planul transversal (ax longitudinal: rotație internă/externă, pronație/supinație, abducție/adducție orizontală)",
+            "Valori goniometrice de referință: șold (flexie 90° genunchi extins / 120° flectat, extensie 10–20°, abducție 45°, RI 30–40°, RE 60°), genunchi (flexie 120–150°, valgus fiziologic 10–15°), gleznă (flexie dorsală 20–30°, flexie plantară 30–50°), umăr (flexie 180°, ritmul scapulo-humeral în abducție: 0–60° glenohumeral, 60–120° scapulo-toracic, 120–180° participare trunchi)"
+          ]
+        },
+        {
+          "lessonId": "M04-L02",
+          "title": "Statica, cinematica și pârghiile aparatului locomotor în sala de fitness",
+          "keyConcepts": [
+            "Centrul de greutate (baricentrul), poligonul de susținere, compunerea forțelor, momentul forței (M = F x d, unde d este brațul perpendicular al momentului)",
+            "Pârghii osoase: Gradul I (sprijin central — extensia capului, extensia cotului deasupra capului), Gradul II (rezistență centrală, avantaj mecanic — ridicări pe vârfuri pentru tricepsul sural), Gradul III (forță centrală, dezavantaj mecanic dar avantaj de viteză și amplitudine — flexia cotului, majoritatea articulațiilor umane)",
+            "Legile lui Newton, forța de inerție D'Alembert (pericolul execuțiilor smucite/balistice cu greutăți mari), lucru mecanic (L = F x s) și putere mecanică (P = F x v)"
+          ]
+        },
+        {
+          "lessonId": "M04-L03",
+          "title": "Biomecanica coloanei vertebrale și protecția discului intervertebral",
+          "keyConcepts": [
+            "Cele 33–34 vertebre (7C, 12T, 5L, 5S, 4–5Co) și indicele de rezistență al lui Delmas: R = N^2 + 1 = 10 pentru cele 3 curburi fiziologice mobile (lordoză cervicală, cifoză toracică, lordoză lombară)",
+            "Nucleul pulpos (80% apă, legea lui Pascal) și inelul fibros; ierarhia presiunii intradiscale Cailliet (1973) & Nachemson: decubit dorsal < ortostatism < așezat fără suport lombar < flexie anterioară cu rotație și greutate!",
+            "Mecanismul presiunii intraabdominale (Zatsiorsky & Sazonov 1988: reducerea cu până la 40% a compresiei discale lombare prin bracing abdominal și utilizarea judicioasă a centurii doar la sarcini submaximale/maximale)"
+          ]
+        },
+        {
+          "lessonId": "M04-L04",
+          "title": "Posturologie aplicată: Paramorfisme vs Dismorfisme și teste funcționale",
+          "keyConcepts": [
+            "Sistemul Tonic Postural (STP): exteroceptori (vestibular, vizual <5 m, baroreceptori plantari cu prag 0,3 g), proprioceptori și aparatul stomatognat",
+            "Granița critică de siguranță: Paramorfisme (atitudine cifotică, hiperlordoza funcțională, atitudine scoliotică reductibilă) vs Dismorfisme (cifoză Scheuermann, scolioză structurală cu gibozitate și rotație vertebrală, inegalitate anatomică a membrelor inferioare — interdicție de încărcare axială și trimitere obligatorie la medicul ortoped/recuperare!)",
+            "Evaluarea vizuală în plan frontal și sagital, echilibrul rotatorilor interni vs externi ai umărului, anteversia vs retroversia bazinului, Testul Sit-and-Reach (4 profiluri compensatorii) și Testul lui Thomas (diferențierea scurtării iliopsoasului monoarticular de dreptul femural / TFL / croitor biarticulari); strategia corectivă (lucru concentric scurtat pe mușchii fazici hipotonici + lucru excentric/alungire pe mușchii tonici hipertonici)"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "25, 71–107",
+          "printedPages": "21, 67–103",
+          "chaptersOrFigures": "Cap. 3.4 (aplicația posturală a legii Weber-Fick) și Cap. 8 Biomecanică și postură integral (8.1–8.7, Fig. 8.1–8.22)",
+          "extractedElements": [
+            "Planuri și axe, goniometrie articulară detaliată, fizica mișcării și cele 3 tipuri de pârghii, formula lui Delmas R = N^2 + 1, studii Cailliet și Zatsiorsky pe discul intervertebral, STP, paramorfisme vs dismorfisme, testul Sit-and-Reach și testul Thomas"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "15, 189",
+          "printedPages": "14, 183",
+          "chaptersOrFigures": "Cap. 1.4 (secțiunea de observație posturală și cele 4 fotografii din Fișa de Anamneză) și Cap. 9.4 (planurile mișcării — deduplicat și corectat)",
+          "extractedElements": [
+            "Grila practică de bifare a paramorfismelor (spate cifotic, hiperlordoză, rectilinie, asimetrii frontale) în dosarul clientului"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "OpenStax Anatomy & Physiology 2e",
+          "referenceSection": "Cap. 7.3 (The Vertebral Column & Intervertebral Discs), Cap. 9.5 (Types of Body Movements), Cap. 11.1 (Interactions of Skeletal Muscles, Fascicle Arrangement, and Lever Systems)",
+          "license": "CC BY 4.0",
+          "rationale": "Clarifică terminologia kinesiologică standardizată (inversie/eversie vs supinație/pronație la picior, protractie/retracție, elevație/depresie scapulară) și consolidează mecanica pârghiilor cu exemple anatomice validate.",
+          "addedConceptsAndCorrections": [
+            "Cinematica scapulo-toracică completă (protracție, retracție, elevație, depresie, rotație superioară și inferioară) esențială pentru prevenirea sindromului de impingement subacromial la presă și tracțiuni."
+          ]
+        },
+        {
+          "source": "LibreTexts Exercise Physiology",
+          "referenceSection": "Applied Resistance Biomechanics: Torque Profiles, Resistance Curves (Free Weights vs Cables vs Variable-Cam Machines), Open vs Closed Kinetic Chains & Shear/Compressive Joint Forces",
+          "license": "CC BY 4.0",
+          "rationale": "Manualul Partea 1 prezintă fizica clasică (plan înclinat, paralelogramul forțelor), dar nu analizează comparativ profilul momentului forței între greutăți libere, cabluri și aparate cu camă variabilă sau forțele de forfecare pe LIA la genunchi.",
+          "addedConceptsAndCorrections": [
+            "Comparația biomecanică între lanțul cinetic închis (CKC — ex. genuflexiune: co-contracție ischiogambieri-cvadriceps care stabilizează tibia) și lanțul cinetic deschis (OKC — ex. extensia gambei la aparat: forțe de forfecare anterioară pe LIA în ultimii 30° de extensie).",
+            "Analiza brațului momentului extern la gantere (maxim când segmentul este orizontal) vs cabluri/scripeți (maxim când cablul este la 90° față de segment) vs aparate cu camă Nautilus."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Specifică de specialitate",
+          "competencyUnit": "Supravegherea, corectarea posturilor și a execuției exercițiilor în timp real pentru prevenirea accidentărilor",
+          "performanceCriteria": [
+            "Identificarea abaterilor biomecanice și a compensărilor posturale în timpul execuției exercițiilor",
+            "Adaptarea poziției corpului, a prizelor și a reglajelor aparatelor la antropometria și particularitățile posturale ale clientului",
+            "Recunoașterea semnelor de dismorfism sau durere articulară/radiculară și îndrumarea clientului către evaluare medicală de specialitate"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Calculator vizual de Pârghii și Moment al Forței (compară brațul momentului la flexia cotului cu ganteră vs cablu pe parcursul arcului 0°–130°).",
+        "Ghid interactiv 'Protocolul Testului Thomas & Grila Posturală în 4 Vederi' cu arbore decizional Paramorfism (exerciții corective) vs Dismorfism (Red Flag -> Medic)."
+      ]
+    },
+    {
+      "id": "M05",
+      "order": 5,
+      "code": "SOMALAB-M05",
+      "slug": "evaluarea-clientului-parq-anamneza-antropometrie",
+      "title": "Comunicare cu Clientul, Screening Pre-Participare (PAR-Q+ / Anamneză) și Evaluare Antropometrică",
+      "subtitle": "Comunicarea empatică, stratificarea riscului medical, măsurători antropometrice, plicometrie, bioimpedanță (BIA) și stabilirea obiectivelor",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) aplică screeningul pre-participare PAR-Q+, comunicarea orientată spre client și identificarea obiectivelor de bază; Antrenorul de fitness (342303) conduce anamneza detaliată, măsurătorile antropometrice complete (perimetre, WHR, plicometrie cu kaliperul, interpretare BIA) și monitorizarea longitudinală a compoziției corporale."
+      },
+      "recommendedHours": {
+        "theory": 24,
+        "practiceAndLab": 56,
+        "total": 80
+      },
+      "learningObjectives": [
+        "Aplicarea principiilor comunicării verbale, paraverbale și non-verbale (modelul Mehrabian) și stabilirea limitelor profesionale în relația cu clientul.",
+        "Administrarea chestionarului standardizat PAR-Q+ și a fișei de anamneză, identificarea contraindicațiilor absolute/relative și solicitarea avizului medical înainte de efort.",
+        "Efectuarea și interpretarea corectă a măsurătorilor antropometrice: greutate, IMC, constituție morfologică, perimetre corporale, circumferința taliei și raportul talie-șold (WHR).",
+        "Aplicarea protocoalelor standardizate de evaluare a compoziției corporale prin plicometrie (Durnin-Womersley / Jackson-Pollock) și bioimpedanță tetrapolară (BIA)."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M05-L01",
+          "title": "Psihologia comunicării antrenor–client și interviul motivațional",
+          "keyConcepts": [
+            "Modelul Mehrabian în comunicarea emoțională/atitudinală (7% verbal, 38% vocal/paraverbal, 55% kinezic/non-verbal) și eliminarea incongruenței ('ceața cognitivă')",
+            "Asimetria responsabilității în relația profesională 1-la-1, gestionarea limitelor de timp și confidențialitate, ascultarea activă și formularea obiectivelor SMART pe cele 13 direcții motivaționale ale clientului"
+          ]
+        },
+        {
+          "lessonId": "M05-L02",
+          "title": "Screeningul pre-participare PAR-Q+, stratificarea riscului și Fișa de Anamneză",
+          "keyConcepts": [
+            "Chestionarul oficial PAR-Q+ (cele 7 întrebări generale + întrebările ramificate pe patologii cardiovasculare, metabolice, osteoarticulare) și criteriile de trimitere către medic / ePARmed-X+",
+            "Verificarea semnelor vitale de repaus înainte de testare (FC de repaus >=100 bpm tahicardie sau TA >=140/90 mmHg hipertensiune necontrolată; prag critic >=180/110 mmHg = contraindicație absolută imediată pentru începerea efortului!)",
+            "Structura completă a Fișei de Anamneză (istoric familial de moarte subită <50 ani, medicație beta-blocantă care modifică FC, istoric feminin, stil de viață/PAL, somn, jurnal alimentar orientativ și consimțământ informat GDPR)"
+          ]
+        },
+        {
+          "lessonId": "M05-L03",
+          "title": "Somatometrie: IMC, tip constituțional și perimetre de risc cardiometabolic",
+          "keyConcepts": [
+            "Managementul fluctuațiilor hidrice zilnice (evaluarea tendinței ponderale pe 3–4 săptămâni); calculul și clasele OMS ale IMC (kg/m^2: <18,5 subponderal; 18,5–24,9 normoponderal; 25,0–29,9 supraponderal; >=30 obezitate gr. I–III) și limitarea IMC la persoanele cu masă musculară mare",
+            "Indicele constituției morfologice (înălțime_cm / 10 - circumferință_încheietură_cm: longilin/normolin/brevilin) și formulele istorice Broca/Lorenz",
+            "Protocolul măsurării perimetrelor cu banda antropometrică (braț relaxat/contractat, torace, talie, șold/fesieri, coapsă mediană, gambă); pragurile OMS de risc visceral pentru talie (>=88 cm femei, >=102 cm bărbați; alertă timpurie >=80 cm femei, >=94 cm bărbați) și raportul WHR (>0,80 femei ginoid/android, >0,95 bărbați)"
+          ]
+        },
+        {
+          "lessonId": "M05-L04",
+          "title": "Evaluarea compoziției corporale: Plicometrie și Bioimpedanță (BIA)",
+          "keyConcepts": [
+            "Modelul bicompartimental: Masă Grasǎ (FM — grăsime esențială ~3–5% bărbați / ~10–12% femei + grăsime de depozit) vs Masă Fără Grăsime (FFM); praguri de obezitate (>20–25% BF bărbați, >30–32% BF femei)",
+            "Tehnica plicometriei (kaliper cu presiune constantă 10 g/mm^2, prindere pe partea dreaptă a corpului, citire la 4 s, media a 3 determinări): cele 4 pliuri Durnin & Womersley (bicipital, tricipital, subscapular, suprailiac) + pliurile Jackson & Pollock (pectoral, abdominal, coapsă) și ecuația densității corporale Siri",
+            "Bioimpedanța electrică tetrapolară (BIA): condiții stricte de standardizare pre-testare (hidratare constantă, fără efort intens/alcool/cofeină/masă copioasă în orele anterioare, faza ciclului menstrual; eroare ±3% în caz de deshidratare)"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "6–34",
+          "printedPages": "5–33",
+          "chaptersOrFigures": "Cap. 1 Comunicare eficientă și Anamneza (1.1–1.4, Fig. 1.1–1.4, Tabel 1.1) și Cap. 2 Greutatea, compoziția corporală, structura fizică (2.1–2.5, Tabelele 2.1–2.6, Fig. 2.1–2.10)",
+          "extractedElements": [
+            "Modelul Mehrabian (7%/38%/55%), limitele relației 1-la-1, formularul complet de Anamneză pe 5 pagini cu klauză GDPR, tabelele IMC OMS, indicele constituției morfologice, perimetre și WHR, protocolul Harpenden în 4 pliuri și protocolul BIA tetrapolar"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "60–61",
+          "printedPages": "56–57",
+          "chaptersOrFigures": "Cap. 5.3 Tensiunea arterială (Fig. 5.11 clasificarea HTA) și testul Cooper 12 min pentru estimarea VO2max",
+          "extractedElements": [
+            "Valorile normale și patologice ale tensiunii arteriale și protocolul de teren Cooper 12 minute"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "PAR-Q+ Collaboration / LibreTexts Exercise Physiology",
+          "referenceSection": "Pre-Participation Health Screening: PAR-Q+ Questionnaire & ACSM Exercise Preparticipation Health Screening Algorithm",
+          "license": "Open Access Standard / CC BY 4.0",
+          "rationale": "Fișa de anamneză din Partea 2 colectează date utile, dar îi lipsește un algoritm validat medico-legal de triaj (când poate începe clientul imediat la intensitate ușoară/moderată vs când este obligatorie trimiterea la medic înainte de prima ședință).",
+          "addedConceptsAndCorrections": [
+            "Integrarea integrală a fluxului decizional PAR-Q+ (7 întrebări primare Da/Nu + arborele de follow-up) și algoritmul ACSM bazat pe 3 criterii: (1) nivelul actual de activitate fizică regulată, (2) prezența semnelor/simptomelor majore (angină, dispnee de repaus, sincopă, edeme glezne, tahicardie), (3) boală cardiovasculară, metabolică (diabet tip 1/2) sau renală cunoscută.",
+            "Adăugarea bateriei de teste funcționale de fitness de bază pentru reevaluare la 4–8 săptămâni: testul submaximal YMCA 3-Minute Step Test / Rockport 1-Mile Walk pentru clienți sedentari (mai sigur decât testul maximal Cooper!), testul de anduranță musculară Push-Up & Plank și scala percepției efortului Borg RPE (6–20 și CR-10)."
+          ]
+        },
+        {
+          "source": "WHO Guidelines",
+          "referenceSection": "WHO Waist Circumference and Waist-Hip Ratio Report & BMI Classification",
+          "license": "CC BY-NC-SA 3.0 IGO",
+          "rationale": "Completează pragurile de circumferință abdominală din manual cu ambele praguri OMS (risc crescut 80/94 cm și risc substanțial crescut 88/102 cm) și raportul talie-înălțime (WHtR < 0,5).",
+          "addedConceptsAndCorrections": [
+            "Raportul Talie-Înălțime (WHtR = circumferința taliei / înălțime < 0,50) ca indicator universal rapid de risc cardiometabolic, independent de sex și statură."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Fundamentală / Generală de domeniu",
+          "competencyUnit": "Comunicarea eficientă cu clienții, obținerea de informații privind condiția fizică și identificarea obiectivelor de fitness",
+          "performanceCriteria": [
+            "Preluarea datelor anamnestice și aplicarea chestionarului de disponibilitate pentru efort cu respectarea confidențialității datelor (GDPR)",
+            "Efectuarea măsurătorilor antropometrice și de compoziție corporală prin metode neinvazive validate",
+            "Stabilirea obiectivelor realiste și măsurabile împreună cu clientul și recunoașterea situațiilor care impun aviz medical"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Wizard digital PAR-Q+ & Stratificare Risc ACSM cu generare automată de semafor (Verde: apt efort progresiv; Galben: efort ușor-moderat / monitorizare; Roșu: trimitere medicală obligatorie).",
+        "Calculator Antropometric & Plicometric SomaLab (IMC, WHR, WHtR, Durnin-Womersley 4 pliuri, Jackson-Pollock 3/7 pliuri + Siri %BF, FFM și grafic de evoluție)."
+      ]
+    },
+    {
+      "id": "M06",
+      "order": 6,
+      "code": "SOMALAB-M06",
+      "slug": "teoria-principiile-si-periodizarea-antrenamentului",
+      "title": "Teoria, Principiile și Periodizarea Antrenamentului Sportiv și de Fitness",
+      "subtitle": "Sindromul General de Adaptare (Selye), supracompensația, prevenirea supraantrenamentului, variabilele cantitative și planificarea pe cicluri",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) aplică structura ședinței (încălzire, parte fundamentală, revenire) și principiile de bază ale progresiei; Antrenorul de fitness (342303) proiectează periodizarea completă pe macro-, mezo- și microcicluri (inclusiv studii de caz pe 52 de săptămâni), gestionează relația inversă volum–intensitate și previne sindromul de supraantrenament (OTS)."
+      },
+      "recommendedHours": {
+        "theory": 32,
+        "practiceAndLab": 48,
+        "total": 80
+      },
+      "learningObjectives": [
+        "Explicarea homeostaziei, a Sindromului General de Adaptare (Hans Selye), a curbei de supracompensație și a diferenței dintre supraîncărcare funcțională (overreaching) și sindromul de supraantrenament (OTS).",
+        "Aplicarea celor 6 principii fundamentale ale antrenamentului și a cadrului internațional FITT-VP în prescripția exercițiului fizic.",
+        "Calcularea și manipularea variabilelor cantitative și calitative ale antrenamentului: volum, intensitate (%1RM, RIR/RPE, %FCmax / Karvonen HRR), densitate, frecvență și tempo de execuție.",
+        "Proiectarea planificării pe macrocicluri, mezocicluri (inclusiv săptămâni de descărcare / deload) și microcicluri (coduri de frecvență pe 7 și 28 de zile)."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M06-L01",
+          "title": "Adaptarea biologică la stresul de antrenament: GAS, Supracompensație și OTS",
+          "keyConcepts": [
+            "Sarcina externă (kg, km, durată) vs sarcina internă (FC, lactat, RPE, stres hormonal); cele 3 faze ale Sindromului General de Adaptare (Selye): Alarmă -> Rezistență (adaptare) -> Epuizare",
+            "Fereastra optimă a supracompensației: aplicarea noului stimul pe vârful supracompensației vs prea devreme (involuție/OTS) vs prea târziu (plafonare/pierderea adaptării)",
+            "Sindromul de Supraantrenament (OTS — Tabel 3.1): markeri simpatici și parasimpatici (scăderea performanței, oboseală cronică, tulburări de somn, FC bazală crescută, iritabilitate, infecții recurente) și Triunghiul ARA (Antrenament – Recuperare – Alimentație)"
+          ]
+        },
+        {
+          "lessonId": "M06-L02",
+          "title": "Cele 6 principii ale antrenamentului și recomandările OMS de activitate fizică",
+          "keyConcepts": [
+            "1. Supraîncărcarea progresivă (DeLorme & Watkins 1945–1948); 2. Specificitatea (principiul SAID — Specific Adaptation to Imposed Demands); 3. Individualizarea; 4. Recuperarea; 5. Frecvența minimă de menținere (2–3x/săpt. anduranță, 1–2x/săpt. forță fără scăderea intensității); 6. Reversibilitatea (dezantrenarea: capacitatea aerobă se pierde mai rapid decât forța maximă)",
+            "Alinierea cu Ghidul OMS 2020 (150–300 min/săpt. aerob moderat sau 75–150 min intens + >=2 ședințe/săpt. forță pentru toate grupele majore; reducerea sedentarismului)"
+          ]
+        },
+        {
+          "lessonId": "M06-L03",
+          "title": "Variabilele cantitative ale antrenamentului și formulele de intensitate",
+          "keyConcepts": [
+            "Volumul (tonaj V = KG x RP x SR sau număr total de serii efective pe grupă musculară/săptămână), Densitatea (DS = timp efectiv de lucru / timp total ședință) și Frecvența globală vs specifică (codurile pe modul de 28 zile: 2-1-3-1, 3-1-3-1-3)",
+            "Intensitatea în antrenamentul cu rezistență (%1RM, estimarea submaximală Brzycki/Epley, autoreglarea prin RIR — Reps in Reserve și RPE) și formula neuromusculară Emilio They",
+            "Intensitatea cardiovasculară unificată: depășirea limitei formulei clasice Cooper (220 - vârstă, abatere ±10–12 bpm) prin ecuația Tanaka (FCmax = 208 - 0,7 x vârstă), Londeree (206,3 - 0,711 x vârstă) și formula rezervei cardiace Karvonen: FC_țintă = ((FCmax - FC_repaus) x %Intensitate) + FC_repaus"
+          ]
+        },
+        {
+          "lessonId": "M06-L04",
+          "title": "Periodizarea antrenamentului: Macro-, Mezo-, Microciclu și ședința individuală",
+          "keyConcepts": [
+            "Structura clasică și modernă a periodizării (liniară vs ondulată zilnic/săptămânal DUP): Macrociclu (perioada pregătitoare generală/specifică -> competițională/vârf de formă -> tranziție/recuperare activă), Mezociclu (3–6 săptămâni cu săptămână de deload) și Microciclu (2–10 zile)",
+            "Relația invers proporțională dintre curba Volumului și curba Intensității de-a lungul macrociclului",
+            "Analiza aplicată a studiului de caz anual pe 52 săptămâni ('John, 52 ani, +20 kg, postură cifotică' — 6 mezocicluri progresive de la adaptare anatomică și postură la hipertrofie funcțională și condiționare metabolică)"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "35–51, 66–68, 135–136",
+          "printedPages": "34–45, 60–62, 129–130",
+          "chaptersOrFigures": "Cap. 3 Teoria antrenamentului integral (3.1–3.3, Fig. 3.1–3.7, Tabel 3.1), Cap. 4 (studiul de caz periodizat pe 52 săptămâni, pp. 66–68) și Cap. 7 (formulele FC Cooper, Karvonen, Tanaka, Robinson — deduplicate)",
+          "extractedElements": [
+            "GAS Selye, supracompensația, tabelul simptomelor de supraantrenament, cele 6 principii, triunghiul ARA, macro/mezo/microciclul, formulele Volum/Intensitate/Densitate/Frecvență, codurile 2-1-3-1 și studiul de caz pe 52 săptămâni"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "59–60",
+          "printedPages": "55–56",
+          "chaptersOrFigures": "Cap. 5.3 Zonele de antrenament după frecvența cardiacă (Tabel 5.2 Weineck 2001 — deduplicat)",
+          "extractedElements": [
+            "Cele 5 zone de intensitate cardiacă raportate la %FCmax"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "LibreTexts Exercise Physiology",
+          "referenceSection": "Principles of Exercise Prescription (FITT-VP Framework), Periodization Models (Linear vs Undulating Periodization) & Autoregulation (RPE / RIR / Submaximal 1RM Prediction)",
+          "license": "CC BY 4.0",
+          "rationale": "Completează teoria clasică a antrenamentului din Partea 2 cu standardul FITT-VP, estimarea sigură a 1RM fără testare maximală riscantă la începători și periodizarea ondulată (DUP) mai potrivită clienților recreaționali.",
+          "addedConceptsAndCorrections": [
+            "Cadrul standardizat FITT-VP: Frequency (Frecvență), Intensity (Intensitate), Time (Durată), Type (Tip/Modalitate), Volume (Volum total), Progression (rată sigură de creștere a volumului cu <=5–10%/săptămână).",
+            "Ecuația submaximală Brzycki pentru estimarea 1RM din serii de 5–10 repetări: 1RM = Greutate / (1,0278 - 0,0278 x Repetări), evitând accidentările asociate testării directe a 1RM la neantrenați.",
+            "Autoreglarea intensității prin scala RIR (Repetări în Rezervă: RIR 1–3 optim pentru hipertrofie fără uzură excesivă SNC) și notația standardizată în 4 cifre a tempoului (ex. 3-1-1-0: excentric - pauză jos - concentric - pauză sus)."
+          ]
+        },
+        {
+          "source": "WHO Guidelines",
+          "referenceSection": "WHO Guidelines on Physical Activity and Sedentary Behaviour (2020): Adults (18–64), Older Adults (65+) & Chronic Conditions",
+          "license": "CC BY-NC-SA 3.0 IGO",
+          "rationale": "Ancorează planificarea săptămânală a antrenorului în pragurile minime și optime de sănătate publică OMS.",
+          "addedConceptsAndCorrections": [
+            "Pragurile cantitative OMS 2020 (150–300 min moderat / 75–150 min intens + >=2 zile forță + >=3 zile echilibru/forță funcțională la seniori 65+ pentru prevenția căderilor)."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Specifică de specialitate",
+          "competencyUnit": "Proiectarea, planificarea și adaptarea programelor de antrenament în funcție de nivelul și obiectivele clienților",
+          "performanceCriteria": [
+            "Structurarea logică a ședințelor, microciclurilor și mezociclurilor cu respectarea principiilor progresivității, specificității și refacerii",
+            "Dozarea corectă a volumului, intensității, densității și frecvenței și recunoașterea timpurie a semnelor de oboseală cumulativă"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Calculator FITT-VP, Karvonen/Tanaka & Estimator Submaximal 1RM (Brzycki/Epley) cu generator vizual de mezociclu pe 4–6 săptămâni."
+      ]
+    },
+    {
+      "id": "M07",
+      "order": 7,
+      "code": "SOMALAB-M07",
+      "slug": "tehnica-didactica-exercitiilor-forta-hipertrofie",
+      "title": "Tehnica, Didactica Exercițiilor cu Rezistență și Metodica Antrenamentului de Forță / Hipertrofie",
+      "subtitle": "Execuția și predarea celor 39 de exerciții clasice, decalogul didactic VAK, tehnici de intensificare și sisteme de split pe tipare de mișcare",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) stăpânește demonstrația impecabilă, asistența/spottingul și decalogul didactic pentru cele 39 de exerciții fundamentale și complementare; Antrenorul de fitness (342303) integrează tehnicile avansate de intensificare (Drop Set, Rest-Pause, Excentric, Superseturi) și proiectează programe multi-split echilibrate agonist–antagonist (sistemul Ian King)."
+      },
+      "recommendedHours": {
+        "theory": 32,
+        "practiceAndLab": 118,
+        "total": 150
+      },
+      "learningObjectives": [
+        "Diferențierea exercițiilor multiarticulare de bază (traiectorie liniară, sinergie mare) de cele monoarticulare complementare (traiectorie circulară, izolare) și stăpânirea tehnicii celor 39 de exerciții pe toate cele 9 regiuni musculare.",
+        "Aplicarea Decalogului Didactic în 10 pași și adaptarea indicațiilor la stilul de învățare al clientului (Vizual, Auditiv, Kinestezic — VAK).",
+        "Utilizarea judicioasă a celor 6 tehnici de intensificare pentru hipertrofie la clienții intermediari și avansați.",
+        "Proiectarea fișelor complete de antrenament (Total Body, 2-Split Upper/Lower, 3-Split și 4-Split) echilibrate pe cele 6 tipare fundamentale de mișcare Ian King."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M07-L01",
+          "title": "Biomecanica și tehnica exercițiilor pentru trenul superior (Pectorali, Dorsali, Umeri, Brațe)",
+          "keyConcepts": [
+            "Pectorali (6 exerciții): împins culcat cu haltera/gantere pe bancă orizontală și înclinată, fluturări cu gantere/cabluri, pullover — poziționarea scapulelor în retracție și depresie pentru protecția umărului",
+            "Dorsali și Trapez (7 exerciții): tracțiuni la helcometru (exclusiv la piept, evitarea variantei la ceafă la persoane cu mobilitate glenohumerală redusă!), ramat din așezat la cablu, ramat cu gantera pe un braț, ramat cu haltera din aplecat",
+            "Deltoizi (7 exerciții: împins deasupra capului cu gantere/halteră, ridicări laterale, frontale și posterioare din aplecat / la cablu) și Brațe (4 exerciții biceps + 4 exerciții triceps: flexii cu haltera/gantere/la bancă Scott/ciocan, extensii la helcometru, împins cu priză îngustă, extensii franceze)"
+          ]
+        },
+        {
+          "lessonId": "M07-L02",
+          "title": "Biomecanica și tehnica exercițiilor pentru trenul inferior și trunchi (Cvadriceps, Lanț Posterior, Gambe, Core)",
+          "keyConcepts": [
+            "Dominante de genunchi / Cvadriceps (4 exerciții): genuflexiunea cu haltera (alinierea genunchiului pe direcția vârfului piciorului, menținerea coloanei neutre), presa pentru picioare (fără dezlipirea sacrului de spătar!), fandările și extensia picioarelor la aparat",
+            "Dominante de șold / Ischiogambieri și Fesieri (5 exerciții — cu etichetele din PDF pp. 123–125 corectate): îndreptări cu haltera / Romanian Deadlift, flexia gambei din culcat și din stând la aparat, extensia șoldului la cablu/aparat și abducții",
+            "Gambe (3 exerciții: ridicări pe vârfuri din stând pentru gastrocnemian vs din așezat cu genunchiul la 90° pentru solear) și Abdomen/Lombari (5 exerciții: crunch la sol/cablu, ridicări de bazin pentru flexia coloanei lombare vs flexia șoldului cu iliopsoasul, hiperextensii controlate până la neutru)"
+          ]
+        },
+        {
+          "lessonId": "M07-L03",
+          "title": "Decalogul Didactic al predării exercițiilor și tehnicile de asistență (Spotting)",
+          "keyConcepts": [
+            "Protocolul pedagogic în 10 pași: (1) identificarea canalului VAK al clientului, (2) subestimarea prudentă a nivelului inițial pentru siguranță, (3) denumirea exercițiului, (4) indicarea/atingerea profesională cu acord a zonei țintă, (5) demonstrația tehnică impecabilă, (6) folosirea metaforelor biomecanice simple, (7) fixarea țintei de repetări, (8) seria de probă cu corecții doar pe erorile majore de siguranță, (9) seria de lucru cu numărare și ritm în oglindă, (10) feedbackul tip 'sandwich' (validare pozitivă + maximum 2 corecții prioritare)",
+            "Regulile de Spotting sigur (poziționarea la genuflexiune, împins culcat cu haltera vs gantere de la încheieturi, comunicarea numărului de repetări asistate)"
+          ]
+        },
+        {
+          "lessonId": "M07-L04",
+          "title": "Metodica hipertrofiei: Tehnici de intensificare și sistemele de Split Ian King",
+          "keyConcepts": [
+            "Mecanismele hipertrofiei moderne (tensiunea mecanică = stimul primar, stresul metabolic, leziunea musculară controlată) și volumul optim (10–20 serii efective/grupă/săptămână la RIR 0–3)",
+            "Cele 6 tehnici de intensificare: Piramidal (crescător/descrescător/trunchiat), Excentric supramaximal (110–120% 1RM cu partener), Super Slow, Stripping / Drop Sets, Rest-Pause (micro-pauze 15–20 s) și Superseturi agonist-antagonist / Seturi compuse / Triseturi / Seturi Gigant",
+            "Cele 4 programe progresive complete (Începător Bază Total Body 3x/săpt., Începător Avansat, Intermediar 2-Split, Avansat 3-Split) și sistemul Ian King pe cele 6 tipare fundamentale de mișcare (Împins Orizontal : Tras Orizontal 1:1, Împins Vertical : Tras Vertical 1:1, Dominant Cvadriceps : Dominant Șold)"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "102–133, 176–191",
+          "printedPages": "96–127, 170–185",
+          "chaptersOrFigures": "Cap. 6 Tehnica și didactica principalelor exerciții (6.1–6.3, 39 fișe foto + Decalogul practic) și Cap. 9 Hipertrofia (9.1–9.4, 6 tehnici de intensificare, 4 programe progresive și split-urile Ian King)",
+          "extractedElements": [
+            "Clasificarea exercițiilor de bază vs complementare, toate cele 39 de fișe tehnice de execuție, protocolul didactic în 10 pași VAK, tehnicile Piramidal/Excentric/Super Slow/Stripping/Rest-Pause/Superset, cele 4 fișe de antrenament pe niveluri și matricea Ian King (2-, 3- și 4-Split)"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "LibreTexts Exercise Physiology",
+          "referenceSection": "Evidence-Based Resistance Training Prescription for Muscular Strength, Power, Hypertrophy & Local Muscular Endurance; Safe Spotting & Breathing Mechanics",
+          "license": "CC BY 4.0",
+          "rationale": "Completează fișele din manual cu protocoalele explicite de asistență (spotting), mecanica respirației (expirație pe faza concentrică / depășirea punctului critic 'sticking point', bracing Valsalva scurt doar la sarcini grele pentru clienți normotensivi) și literatura modernă privind spectrul de repetări pentru hipertrofie (5–30 repetări eficiente dacă seria se apropie de eșec).",
+          "addedConceptsAndCorrections": [
+            "Continuumul modern Repetări–Adaptare: Forță maximă (1–5 rep, >=85% 1RM, pauze 3–5 min), Hipertrofie (optim practic 6–15 rep, dar posibil 5–30 rep la RIR 0–3, pauze 90–180 s la multiarticulare și 60–90 s la izolare), Anduranță musculară locală (15–25+ rep, pauze 30–60 s).",
+            "Corectarea erorilor de etichetare din PDF pp. 112, 123–125 și asocierea fiecăruia dintre cele 39 de exerciții cu mesh-urile agoniste/sinergiste din src/data/anatomy-catalog.json."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Specifică de specialitate",
+          "competencyUnit": "Demonstrarea exercițiilor specifice, supravegherea, oferirea de feedback constructiv și stabilirea programelor de forță și hipertrofie",
+          "performanceCriteria": [
+            "Demonstrarea corectă a tehnicii de execuție și a respirației pentru exercițiile cu aparate ghidate, cabluri și greutăți libere",
+            "Acordarea asistenței fizice (spotting) în deplină siguranță și transmiterea feedbackului adaptat canalului perceptiv al clientului",
+            "Echilibrarea volumului de lucru între lanțurile agoniste și antagoniste pentru prevenirea dezechilibrelor posturale și articulare"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Catalog interactiv 3D al celor 39 de exerciții cu rezistență: selectarea unui exercițiu iluminează în roșu agoniștii, în portocaliu sinergiștii și în albastru stabilizatorii direct pe modelul 3D anatomy.glb."
+      ]
+    },
+    {
+      "id": "M08",
+      "order": 8,
+      "code": "SOMALAB-M08",
+      "slug": "antrenament-functional-integrat-core-si-circuite",
+      "title": "Antrenamentul Funcțional Integrat (FST), Core Training și Sistemele în Circuit",
+      "subtitle": "Axioma lui Beevor, stabilitatea multiplanară a trunchiului, 20 de exerciții funcționale și 36 de programe în circuit (CFT, MCT, PHA, ACT)",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) predă și supraveghează exercițiile funcționale cu greutatea corpului/accesorii (Swiss Ball, Coreboard, gantere) și circuitele de bază; Antrenorul de fitness (342303) construiește progresii și regresii neuromotorii individualizate și aplică sistemele specializate PHA (Peripheral Heart Action pentru retur venos/limfatic), MCT și ACT."
+      },
+      "recommendedHours": {
+        "theory": 24,
+        "practiceAndLab": 86,
+        "total": 110
+      },
+      "learningObjectives": [
+        "Explicarea filosofiei antrenamentului funcțional integrat (Axioma lui Beevor, lanțuri cinetice multiplanare, cuplajul producere–decelerare a forței și transferul motor).",
+        "Stăpânirea execuției, regresiilor (începători) și progresiilor (avansați) pentru cele 20 de exerciții funcționale cu Swiss Ball, Coreboard și gantere.",
+        "Diferențierea și aplicarea practică a celor 36 de protocoale de antrenament în circuit: CFT (FCC/FCV), MCT (CCT, PHA, Spot Reduction) și ACT (TDT, DTD)."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M08-L01",
+          "title": "Principiile Antrenamentului Funcțional Integrat (FST) și cele 11 componente ale fitnessului",
+          "keyConcepts": [
+            "Axioma lui Beevor ('creierul nu cunoaște mușchii izolați, ci doar tiparele de mișcare'), contribuțiile școlilor Gary Gray, Michael Boyle și Scott Sonnon",
+            "Sinergia dintre stabilizatorii tonici profunzi (transvers abdominal, multifizi, diafragm, planșeu pelvin) și mobilizatorii fazici în cele 3 planuri (sagital, frontal, transversal — anti-extensie, anti-flexie laterală, anti-rotație)",
+            "Comparație obiectivă Bodybuilding clasic vs Functional Training (Tabel 4.1: nu se exclud, ci se completează!) și cele 11 componente ale condiției fizice (5 sanogene: anduranță CV, forță, anduranță musculară, flexibilitate, compoziție corporală + 6 neuromotorii: agilitate, echilibru, coordonare, putere, viteză, timp de reacție)"
+          ]
+        },
+        {
+          "lessonId": "M08-L02",
+          "title": "Metodica și progresia celor 20 de exerciții funcționale (Swiss Ball, Coreboard, Gantere)",
+          "keyConcepts": [
+            "14 exerciții pe Swiss/Oval Ball (crunch, crunch încrucișat/fluturare, plank pe minge, pike/peak crunch, roll-in, împins unilateral pentru umeri din așezat/pe un picior, fluturări posterioare în pronație, superman contralateral)",
+            "3 exerciții proprioceptive pe Coreboard (superman, echilibru unipodal static și cu perturbații/aruncări) și 3 exerciții integrate cu gantere (roll-out din patrupedie, fluturări din pod inversat, ramat Renegade Row anti-rotație)",
+            "Regula progresiei neuromotorii: stabil -> instabil, bilateral -> asimetric -> unilateral, lent controlat -> dinamic reactiv (fără a sacrifica producția de forță prin instabilitate excesivă când obiectivul primar este forța maximă!)"
+          ]
+        },
+        {
+          "lessonId": "M08-L03",
+          "title": "Sistemele de Antrenament în Circuit I: CFT și MCT (CCT, PHA, SR)",
+          "keyConcepts": [
+            "CFT (Cardio Fitness Training): 7 programe progresive FCC (frecvență cardiacă constantă / steady-state) și 7 programe FCV (frecvență cardiacă variabilă / intervale pe aparate cardio)",
+            "MCT — CCT (Cardio Circuit Training, 5 programe outdoor și indoor alternând stații cardio cu exerciții de tonifiere globală)",
+            "MCT — PHA (Peripheral Heart Action, Bob Gajda, 4 programe): alternarea secvențială a triadelor de segmente corporale îndepărtate (tren superior -> tren inferior -> core) fără pauză, prevenind staza venoasă/celulita edematoasă și menținând un stimul cardiovascular ridicat fără acidoză locală blocantă",
+            "MCT — SR (Spot Reduction / Circuite localizate cu flux sanguin crescut + cardio, 3 programe inspirate de studiile Paoli et al. pentru regiunea abdominală, gluteală și coapse — cu precizarea științifică a rolului indispensabil al deficitului energetic global)"
+          ]
+        },
+        {
+          "lessonId": "M08-L04",
+          "title": "Sistemele de Antrenament în Circuit II: ACT (Anisotonic Circuit Training — TDT și DTD)",
+          "keyConcepts": [
+            "Circuite pur musculare pentru densitate metabolică și tonifiere în timp redus: 6 programe TDT (Top-Down-Top: superior -> trunchi -> inferior -> trunchi -> superior) și 6 programe DTD (Down-Top-Down: inferior -> trunchi -> superior -> trunchi -> inferior), cu variante atât în aer liber / acasă (bodyweight), cât și în sala de fitness"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "52–101, 144–175",
+          "printedPages": "46–95, 138–169",
+          "chaptersOrFigures": "Cap. 4 Antrenamente funcționale integrate (pp. 52–65, Tabel 4.1, Fig. 4.1–4.7), Cap. 5 Exerciții funcționale: Exemple (pp. 69–101, 20 fișe complete) și Cap. 8 Antrenament de tip Circuit (pp. 144–175, 36 programe CFT/MCT/PHA/ACT)",
+          "extractedElements": [
+            "Axioma lui Beevor, transferul motor, tabelul comparativ Bodybuilding vs FST, cele 11 componente ale fitnessului, toate cele 20 de fișe cu regresii/progresii pe Swiss Ball/Coreboard/gantere și toate cele 36 de tabele de antrenament în circuit"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "LibreTexts Exercise Physiology",
+          "referenceSection": "Core Stability Biomechanics (McGill Anti-Movement Paradigm), Instability Resistance Training Trade-Offs & Regional Adipose Lipolysis Evidence",
+          "license": "CC BY 4.0",
+          "rationale": "Nuanțează științific două aspecte din manualul Partea 2: (1) suprafețele instabile (Swiss Ball/BOSU) cresc activarea proprioceptivă, dar scad forța maximă cu 30–60%, și (2) conceptul de 'Spot Reduction' (SR) necesită încadrare riguroasă în termodinamica bilanțului energetic pentru a nu crea așteptări false clienților.",
+          "addedConceptsAndCorrections": [
+            "Paradigma de stabilizare a trunchiului (Stuart McGill 'Big 3' & vectorii anti-mișcare: anti-extensie Plank/Dead Bug, anti-flexie laterală Side Plank/Suitcase Carry, anti-rotație Pallof Press) ca fundație înaintea flexiilor repetate ale coloanei pe minge.",
+            "Clarificarea bazată pe dovezi pentru circuitele SR (Paoli et al.): creșterea temperaturii și a perfuziei sanguine locale adiacente mușchiului activ poate favoriza modest mobilizarea locală a AGL doar în prezența unui deficit caloric sistemic, însă majoritatea studiilor confirmă că reducerea stratului adipos este predominant sistemică și determinată genetic/hormonal."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Specifică de specialitate",
+          "competencyUnit": "Crearea, adaptarea și derularea de exerciții funcționale și programe în circuit adaptate nivelului clienților",
+          "performanceCriteria": [
+            "Selectarea progresiilor și regresiilor funcționale corespunzătoare controlului neuromuscular și echilibrului clientului",
+            "Organizarea fluentă a stațiilor de lucru în circuit (PHA, MCT, ACT) cu optimizarea densității efortului și a siguranței în spațiul de antrenament"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Generator interactiv de Circuite PHA & MCT (selectează nivelul începător/intermediar/avansat și mediul indoor/outdoor din cele 36 de șabloane validate, cu cronometru audio integrat)."
+      ]
+    },
+    {
+      "id": "M09",
+      "order": 9,
+      "code": "SOMALAB-M09",
+      "slug": "cardio-fitness-si-metodica-group-fitness",
+      "title": "Cardio Fitness și Metodica Antrenamentelor de Group Fitness (HIIT, Tabata, Bootcamp)",
+      "subtitle": "Biomecanica celor 7 aparate cardio, pedagogia conducerii claselor de grup, arhitectura claselor Sincron/Interval/Stații și utilizarea muzicii",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": " Modul central pentru Instructorul de fitness (342302 — reglarea aparatelor cardio și conducerea claselor de Group Fitness, Bootcamp, Tabata, Circuit colectiv) și esențial pentru Antrenorul de fitness (342303 — prescripția individualizată a antrenamentului aerob/HIIT la clienți cu suprapondere, patologii venoase sau limitări lombare și antrenamentele Small Group PT)."
+      },
+      "recommendedHours": {
+        "theory": 24,
+        "practiceAndLab": 86,
+        "total": 110
+      },
+      "learningObjectives": [
+        "Reglarea ergonomică, selectarea și contraindicarea corectă a celor 7 echipamente cardio în funcție de profilul biomecanic, ponderal și venos al clientului.",
+        "Interpretarea parametrilor afișați pe consolele cardio (FC telemetrică vs senzori palmari, Watts mecanici vs kcal biologice, RPM, METs) și a celor 9 factori care modifică relația FC–VO2.",
+        "Organizarea și conducerea unei clase complete de Group Fitness (pregătirea sălii, briefingul de siguranță, cueingul în 6 pași, lucrul pe tempo muzical BPM și gestionarea unui grup eterogen).",
+        "Proiectarea și livrarea claselor pe intervale și stații: Tabata (20 s / 10 s x 8), HIIT (raport 2:1), Kettlebell / Med-Ball Bootcamp și Macro-Circuit cu 8–12 stații."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M09-L01",
+          "title": "Biomecanica, indicațiile și contraindicațiile celor 7 aparate de Cardio Fitness",
+          "keyConcepts": [
+            "Analiza comparativă (Tabel 7.1 sinergie musculară vs dificultate tehnică și corespondența FC -> %VO2max în funcție de masa musculară implicată):",
+            "1. Bicicleta verticală (reglaj șa la nivelul trohanterului mare, flexie reziduală genunchi 10–15° jos; impact articular zero, dar nu activează pompa venoasă plantară Lejars); 2. Banda de alergare (mersul rapid activează optim pompa plantară Lejars; alergarea este contraindicată la obezitate severă și discopatii lombare din cauza forțelor de impact 2,5–3x G); 3. Stepperul (atenție la împingerea scurtă pe vârfuri care blochează returul venos în gambă!); 4. Aparatul de vâslit / Rower (sinergie musculară maximă ~80% corp, tehnică strictă picioare -> trunchi -> brațe la tracțiune și invers la revenire, precauție la lombalgii); 5. Bicicleta eliptică / Cross-trainer (sinergie globală fără impact); 6. Bicicleta orizontală / Recumbent (suport lombar excelent și retur venos facilitat pentru seniori, obezi, gravide, hipertensivi); 7. Ergometrul pentru brațe / X-Top (FC mai mare la același VO2 și creștere tensională mai pronunțată — precauție cardiovasculară!)",
+            "Cei 9 factori care alterează relația FC–VO2 (temperatură/umiditate, deshidratare, masă musculară angajată, poziție ortostatică vs culcat, stres emoțional, cofeină, medicație beta-blocantă) și diferența dintre puterea mecanică (Watts) și estimarea calorică de pe consolă"
+          ]
+        },
+        {
+          "lessonId": "M09-L02",
+          "title": "Arhitectura și pedagogia clasei de Group Fitness",
+          "keyConcepts": [
+            "Structura clasei (Încălzire 5–10 min -> Partea principală 30–40 min -> Revenire și stretching 5–10 min), inspecția sălii, dispunerea echipamentelor și a culoarelor de siguranță",
+            "Captarea atenției, briefingul pre-clasă (întrebarea obligatorie despre membri noi și restricții medicale/articulare) și protocolul de predare în 6 pași din mers (denumire, demonstrație clară în oglindă, repere de aliniament, opțiuni low-impact / high-impact, numărare inversă 4-3-2-1 înainte de tranziție, încurajare)",
+            "Cele 3 formate de organizare a grupului: Sincron (toți execută același exercițiu pe muzică), Interval de timp (fiecare lucrează în ritm propriu pe fereastra cronometrată) și Stații de lucru / Bootcamp"
+          ]
+        },
+        {
+          "lessonId": "M09-L03",
+          "title": "Metodica HIIT, Tabata și a celor 7 arhitecturi de clasă Bootcamp / Macro-Circuit",
+          "keyConcepts": [
+            "Protocolul original Izumi Tabata (1996: 20 s efort supramaximal ~170% VO2max / 10 s pauză x 8 runde = 4 min) vs adaptările comerciale de Group Fitness (cicluri multiple de 4 min cu exerciții multiarticulare sigure, muzică 132–138 BPM)",
+            "Diferența HIIT (High-Intensity Interval Training, 85–95% FCmax, raport lucru:recuperare activă 1:1, 2:1 sau 1:2) vs SIT (Sprint Interval Training) și aplicarea practică a celor 7 diagrame vizuale de clasă (Tabata bodyweight + circuit 5x5, Kettlebell Double Bootcamp 4x60\"/20\", blocuri funcționale cu mingi medicinale + 5 min Cardio intercalat, Macro-Circuit 8 stații x 60\" x 4 runde și Circuitul full-body cu 12 exerciții)"
+          ]
+        },
+        {
+          "lessonId": "M09-L04",
+          "title": "Încălzirea colectivă dinamică și secvența de Cool-Down în Group Fitness",
+          "keyConcepts": [
+            "Cele 6 efecte fiziologice ale încălzirii (temperatură intramusculară, vâscozitate sinovială redusă, viteză de conducere nervoasă, vasodilatație coronariană/musculară) și cele 2 variante practice complete (Varianta 1 staționară în 10 exerciții; Varianta 2 dinamică cu alergare ușoară intercalată)",
+            "Tranziția treptată a frecvenței cardiace la finalul clasei (prevenirea hipotensiunii post-efort / poolingului venos prin oprire bruscă!) și regula obligatorie de descărcare a tricepsului sural în clasele cu >10% volum pliometric/sărituri"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "134–143",
+          "printedPages": "128–137",
+          "chaptersOrFigures": "Cap. 7 Cardio Fitness integral (Tabel 7.1, analiza celor 7 aparate cardio, factorii de variație FC–VO2 și citirea consolelor)",
+          "extractedElements": [
+            "Indicațiile, contraindicațiile și reglajele celor 7 echipamente cardio, pompa plantară Lejars, zonele cardio și interpretarea Watts/RPM/kcal"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CIF CALIFICARE CAPITOL GROUP FITNESS .pdf",
+          "sourceType": "pdf",
+          "pdfPages": "2–26, 32",
+          "printedPages": "1–25, 31",
+          "chaptersOrFigures": "Secțiunile 1–2 integrale și partea de încălzire/revenire din Secțiunea 3 (inclusiv cele 7 diagrame vizuale de clase de la PDF pp. 12–18)",
+          "extractedElements": [
+            "Structura clasei de grup, protocolul de predare în 6 pași, formatele Sincron/Interval/Stații, protocolul Tabata (132–138 BPM), cele 7 scheme complete de Bootcamp/Circuit, șablonul cu 12 exerciții și cele 2 variante de încălzire de grup"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "LibreTexts Exercise Physiology",
+          "referenceSection": "High-Intensity Interval Training (HIIT) Physiology, Music Tempo (BPM) & Cueing Ergonomics, Cardiovascular Drift & Post-Exercise Hypotension Prevention",
+          "license": "CC BY 4.0",
+          "rationale": "Clarifică diferența fiziologică dintre protocolul științific Tabata (170% VO2max pe cicloergometru) și intervalele de grup cu greutatea corpului/kettlebell, adaugă ghidul standardizat BPM pe tipuri de clase și protecția vocală/auditivă a instructorului.",
+          "addedConceptsAndCorrections": [
+            "Ghidul standardizat de tempo muzical în Group Fitness: Încălzire/Mobilitate 120–128 BPM, Step/Tonifiere sincron 126–132 BPM, Cardio/HIIT/Tabata pe beat 132–140 BPM, Cool-down/Stretching 60–90 BPM (și menținerea volumului sonor sub 85 dB pentru protecția auditivă).",
+            "Selecția sigură a exercițiilor în HIIT de grup: evitarea exercițiilor cu complexitate tehnică extremă sau risc lombar ridicat (ex. smuls olimpic greu, box jumps înalte pe oboseală extremă) în ultimele runde ale intervalelor maximale."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Specifică de specialitate",
+          "competencyUnit": "Utilizarea aparatelor cardio și conducerea ședințelor individuale și de grup (aerobic-fitness, circuit, HIIT), motivarea și monitorizarea participanților",
+          "performanceCriteria": [
+            "Reglarea corectă a echipamentelor cardio și selectarea aparatului adecvat profilului articular și cardiovascular al clientului",
+            "Organizarea spațiului, conducerea vocală și vizuală (cueing în oglindă) a grupului și oferirea simultană de variante regresate/progresate",
+            "Menținerea siguranței și a motivației grupului pe toată durata clasei, de la încălzire până la revenirea completă"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Selector clinic 'Alege Aparatul Cardio Potrivit' (filtrează cele 7 aparate după obiective și restricții: hernie lombară, obezitate IMC >35, insuficiență venoasă/celulită, HTA, sarcină).",
+        "Planificator vizual de clasă Group Fitness cu cele 7 arhitecturi Bootcamp/Tabata și metronom BPM."
+      ]
+    },
+    {
+      "id": "M10",
+      "order": 10,
+      "code": "SOMALAB-M10",
+      "slug": "mobilitate-articulara-flexibilitate-stretching",
+      "title": "Mobilitate Articulară, Flexibilitate și Metodologia Stretchingului",
+      "subtitle": "Neurofiziologia fusurilor neuromusculare și a organelor Golgi (OTG), stretching dinamic, static activ/pasiv și tehnici PNF (Kabat)",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) integrează corect mobilitatea dinamică în încălzire și stretchingul static activ/pasiv în revenirea post-efort; Antrenorul de fitness (342303) aplică protocoalele asistate PNF (Hold-Relax, Contract-Relax, CRAC) și secvențele corective pe lanțuri miofasciale pentru restabilirea ROM-ului fiziologic."
+      },
+      "recommendedHours": {
+        "theory": 18,
+        "practiceAndLab": 42,
+        "total": 60
+      },
+      "learningObjectives": [
+        "Diferențierea mobilității articulare de flexibilitatea musculotendinoasă și separarea beneficiilor validate științific de miturile populare ale stretchingului.",
+        "Explicarea mecanismelor neurofiziologice ale întinderii: reflexul miotatic (fusurile neuromusculare), reflexul miotatic invers / inhibiția autogenă (OTG) și inhibiția reciprocă (Sherrington).",
+        "Aplicarea la momentul oportun în ședință a celor 5 metode de stretching: Dinamic-Controlat (pre-efort), Balistic (doar specific sportiv), Static Pasiv, Static Activ (Bob Anderson) și PNF (Herman Kabat: Hold-Relax, Contract-Relax, CRAC)."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M10-L01",
+          "title": "Fiziologia flexibilității, dovezi științifice vs mituri și momentul optim în antrenament",
+          "keyConcepts": [
+            "Mobilitate articulară (capsulă, geometrie osoasă) vs elasticitate/extensibilitate musculotendinoasă; evoluția ontogenetică (declin natural după 13 ani fără antrenament dedicat)",
+            "Dovezi științifice critice (PDF Partea 2 p. 193): stretchingul NU previne și NU elimină febra musculară tardivă (DOMS); stretchingul static prelungit (>45–60 s/grupă) aplicat imediat ÎNAINTEA efortului scade acut forța maximală și puterea explozivă! Regula de aur: Dinamic-Controlat la încălzire, Static / PNF la finalul ședinței sau în sesiuni dedicate de mobilitate; precauție la persoanele cu hiperlaxitate ligamentară"
+          ]
+        },
+        {
+          "lessonId": "M10-L02",
+          "title": "Neurofiziologia proprioceptorilor: Fusurile neuromusculare și Organele Tendinoase Golgi",
+          "keyConcepts": [
+            "Fusurile neuromusculare (fibre intrafusale paralele, sensibile la amplitudinea și viteza alungirii -> declanșează reflexul miotatic de contracție protectoare la întinderi bruște/balistice)",
+            "Organele Tendinoase Golgi — OTG (situate în serie la joncțiunea miotendinoasă, sensibile la tensiune musculară -> declanșează după >=6–10 s reflexul miotatic invers / inhibiția autogenă, relaxând mușchiul)",
+            "Legea inervației reciproce a lui Sherrington (contracția voluntară a agonistului inhibă reflex tonusul antagonistului întins — corectând eroarea din manualul Group Fitness p. 28)"
+          ]
+        },
+        {
+          "lessonId": "M10-L03",
+          "title": "Cele 5 metode de stretching și protocoalele practice (Individual, Grup și PNF în perechi)",
+          "keyConcepts": [
+            "1. Balistic (oscilații la capăt de cursă — risc ridicat, rezervat doar gimnasticii/artelor marțiale avansate); 2. Dinamic-Controlat SDC (75–100% ROM fără balans necontrolat, cele 3 lanțuri din ortostatism pentru încălzire); 3. Static Pasiv (20–30 s sub pragul durerii); 4. Static Activ (metoda Bob Anderson în 2 faze: 10–20 s întindere ușoară + 10–20 s întindere de dezvoltare)",
+            "5. PNF — Facilitare Neuromusculară Proprioceptivă (Herman Kabat): Hold-Relax, Contract-Relax și CRAC (6–10 s contracție izometrică submaximală a mușchiului întins -> 2–5 s relaxare expiratorie -> câștig nou de amplitudine 15–30 s ± contracție activă a antagonistului)",
+            "Secvența globală la sol în 14 pași, rutinele de grup la saltea (8 și 6 exerciții) și cele 3 protocoale asistate PNF în siguranță (ischiogambieri, cvadriceps, pectorali — cu protejarea plexului brahial)"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "192–206",
+          "printedPages": "186–200",
+          "chaptersOrFigures": "Cap. 10 Bazele fiziologice și metodologice ale stretchingului integral (10.1–10.4)",
+          "extractedElements": [
+            "Analiza beneficii vs mituri vs riscuri, neurofiziologia fusurilor și a OTG, metodele Balistic/SDC/Static Pasiv/Static Activ/PNF (Hold-Relax, Contract-Relax, CRAC), secvențele foto dinamice, rutina în 14 pași la sol și cele 3 protocoale PNF cu partener"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CIF CALIFICARE CAPITOL GROUP FITNESS .pdf",
+          "sourceType": "pdf",
+          "pdfPages": "26–32",
+          "printedPages": "25–31",
+          "chaptersOrFigures": "Secțiunea 3 — Revenirea după efort și rutinele de stretching de grup (8 exerciții și 6 exerciții — deduplicate și corectate)",
+          "extractedElements": [
+            "Rutinele sintetice de stretching la saltea pentru finalul claselor de grup"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "OpenStax Anatomy & Physiology 2e / LibreTexts Exercise Physiology",
+          "referenceSection": "OpenStax Cap. 13.5 & 14.2 (Somatic Stretch Reflex & Golgi Tendon Reflex); LibreTexts: Stretch Tolerance Theory, Myofascial Release (Foam Rolling) & ACSM Flexibility Guidelines",
+          "license": "CC BY 4.0",
+          "rationale": "Actualizează mecanismul câștigului cronic de flexibilitate (creșterea toleranței senzoriale la întindere + remodelarea viscoelastică/sarcomerogeneza în serie) și adaugă auto-eliberarea miofascială (SMR / Foam Rolling), foarte utilizată în sălile moderne.",
+          "addedConceptsAndCorrections": [
+            "Doza recomandată ACSM pentru flexibilitate: >=2–3 zile/săptămână (optim zilnic), acumulare de 60 s timp total de întindere per grupă musculară majoră (ex. 2–4 serii x 15–30 s) până la senzație de tensiune fermă, niciodată durere acută.",
+            "Utilizarea sigură a Foam Rolling-ului (SMR: 30–60 s pe grupele musculare mari, evitarea presiunii directe pe articulații, coloana lombară și tractul iliotibial fibros): crește acut ROM-ul fără a diminua forța musculară ulterioară."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Specifică de specialitate",
+          "competencyUnit": "Conducerea secvențelor de încălzire, mobilitate articulară și refacere post-efort (stretching)",
+          "performanceCriteria": [
+            "Selectarea metodei de stretching adecvate momentului ședinței (dinamic pre-efort vs static/PNF post-efort)",
+            "Aplicarea în siguranță a tehnicilor asistate fără forțarea barierei anatomice sau declanșarea reflexului miotatic dureros"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Animație interactivă 'Arcul Reflex Miotatic vs Inhibiția Autogenă OTG & PNF CRAC' sincronizată cu cronometru ghidat (10 s contracție -> 3 s relaxare -> 20 s alungire)."
+      ]
+    },
+    {
+      "id": "M11",
+      "order": 11,
+      "code": "SOMALAB-M11",
+      "slug": "nutritie-de-baza-hidratare-suplimentatie-ergogenica",
+      "title": "Nutriție de Bază în Fitness, Hidratare în Efort și Suplimentație Ergogenică",
+      "subtitle": "Fiziologia digestiei, macro- și micronutrienți, bilanțul energetic TDEE, hidratarea sportivă, suplimente bazate pe dovezi și granița legală de competență",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Instructorul de fitness (342302) promovează principiile generale ale alimentației echilibrate și hidratării în efort; Antrenorul de fitness (342303) calculează necesarul energetic estimativ (BMR/TDEE), educă clientul sănătos privind distribuția macronutrienților peri-antrenament și demontează critic dietele extreme, respectând strict interdicția legală de a prescrie diete medicale/terapeutice."
+      },
+      "recommendedHours": {
+        "theory": 36,
+        "practiceAndLab": 36,
+        "total": 72
+      },
+      "learningObjectives": [
+        "Respectarea strictă a limitei legale de competență (educație nutrițională generală pentru persoane sănătoase active vs trimiterea cazurilor clinice/patologice la dietetician autorizat sau medic diabetolog/nutriționist).",
+        "Explicarea digestiei și absorbției, a rolului și valorii energetice a proteinelor (4 kcal/g, VB, 0,8–2,2 g/kg), glucidelor (4 kcal/g, IG, SG, DE maltodextrine) și lipidelor (9 kcal/g, profil acizi grași), precum și a apei, vitaminelor, mineralelor și antioxidanților.",
+        "Calcularea corectă a BMR (Mifflin-St Jeor și Harris-Benedict corectat) și TDEE (BMR + TEF/TID + AEE/PAL) și stabilirea unui deficit sau surplus caloric sigur și sustenabil.",
+        "Aplicarea protocoalelor de nutriție și hidratare pre-, intra- și post-efort, evaluarea suplimentelor ergogenice validate (creatină monohidrat, cofeină, carbohidrați/electroliți, bicarbonat) și analiza critică a dietelor la modă."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M11-L01",
+          "title": "Fiziologia digestiei și biochimia macronutrienților în fitness",
+          "keyConcepts": [
+            "Traseul digestiv și enzimatic (amilază salivară/pancreatică, HCl + pepsină + factor intrinsec B12 în stomac, bilă + lipază + vilozități/vase chilifere în intestinul subțire, rezervele hepatice ~100 g și musculare ~300–500 g de glicogen)",
+            "Proteine (4 kcal/g): cei 20 aminoacizi (9 esențiali, leucina ca declanșator al sintezei proteice musculare MPS), Valoarea Biologică VB, scorul chimic și complementaritatea cerealelor cu leguminoasele; aport recomandat: 0,8 g/kg OMS sedentari -> 1,4–2,2 g/kg persoane antrenate / în deficit caloric pentru protejarea FFM",
+            "Glucide (4 kcal/g): mono-, di-, oligo- și polizaharide, minimul fiziologic pentru SNC/eritrocite și cetogeneza, Indicele Glicemic (IG) vs Sarcina Glicemică (SG = (IG x g glucide)/100), echivalența în dextroză (DE 20–24) și rolul fibrelor alimentare (25–35 g/zi)",
+            "Lipide (9 kcal/g, 20–35% din TDEE): trigliceride, acizi grași esențiali Omega-3 (EPA/DHA) și Omega-6, limitarea grăsimilor saturate (<10% OMS) și eliminarea acizilor grași trans industriali (<1% OMS)"
+          ]
+        },
+        {
+          "lessonId": "M11-L02",
+          "title": "Hidratarea în efort, micronutrienții și stresul oxidativ (hormeza efortului)",
+          "keyConcepts": [
+            "Bilanțul hidric (2000–2900+ mL/zi bazal + compensarea transpirației: 1–2% deshidratare scade termoreglarea și performanța aerobă, >3% reduce debitul cardiac; fiecare ~450 g pierdute la cântar pre/post-antrenament necesită ~500–675 mL lichid pentru rehidratare completă); osmolaritatea băuturilor sportive (<280–300 mOsm/kg, 6–8% glucide + sodiu în eforturi >60–90 min)",
+            "Vitaminele hidrosolubile (complex B — coenzime în metabolismul energetic, vit. C) și liposolubile (A, D — esențială pentru Ca2+ și funcția musculară, E, K), macromineralele (Ca, Mg, Na, K, P) și oligoelementele (Fe — anemie la sportive, Zn, Se, I)",
+            "Speciile reactive de oxigen (ROS) în efort: efectul hormetic benefic al antrenamentului (creșterea enzimelor antioxidante endogene SOD și glutation-peroxidază; megadozele cronice de antioxidanți sintetici C/E pot chiar atenua adaptările mitocondriale!)"
+          ]
+        },
+        {
+          "lessonId": "M11-L03",
+          "title": "Bilanțul energetic (BMR, TEF, PAL/TDEE) și limita legală de competență a antrenorului",
+          "keyConcepts": [
+            "Granița deontologică și legală (Legea Dieteticianului nr. 256/2015 în România): instructorul/antrenorul de fitness oferă educație nutrițională generală bazată pe ghiduri oficiale pentru clienți sănătoși, NU elaborează diete medicale personalizate pentru patologii (diabet, boli renale, cardiovasculare, tulburări de comportament alimentar, sarcină cu risc) — acestea se trimit la dietetician licențiat / medic!",
+            "Componentele TDEE: BMR (60–75%) + TEF/TID (7–13%: proteine 20–30%, glucide 5–10%, lipide 0–3%) + AEE (NEAT + EAT); ecuația Mifflin-St Jeor (1990) și ecuațiile Harris-Benedict (1919 — cu sexele corectate față de eroarea din PDF p. 149!) înmulțite cu factorul LAF/PAL",
+            "Regulile deficitului caloric sănătos (~300–500 kcal/zi -> ritm sustenabil ~0,5–1% din greutatea corporală/săptămână; 1 kg țesut adipos ≈ 7000–7700 kcal; evitarea dietelor sub BMR sau <1200–1500 kcal fără supraveghere medicală)"
+          ]
+        },
+        {
+          "lessonId": "M11-L04",
+          "title": "Nutriția peri-antrenament, suplimentele ergogenice validate și analiza critică a dietelor populare",
+          "keyConcepts": [
+            "Timingul nutrițional: masa pre-efort (cu 2–3 h înainte), hidratarea/glucidele intra-efort (doar la eforturi lungi >60–90 min) și refacerea post-efort (resinteza glicogenului Ivy 1988 — critică mai ales când există două antrenamente în <8–24 h + aport proteic de înaltă calitate)",
+            "Ierarhia suplimentelor ergogenice cu dovezi clare (Categoria A ISSN/AIS): Creatina monohidrat (3–5 g/zi menținere sau încărcare 20 g/zi x 4–5 zile -> crește rezervele intramusculare de PCr și forța/masa fără grăsime), Cofeina (3–6 mg/kg sau 100–200 mg pre-efort), Bicarbonatul de sodiu (0,2–0,3 g/kg tampon extracelular H+, risc disconfort GI), Proteina din zer/vegetală (doar ca aliment convenabil) vs suplimente cu dovezi slabe pentru slăbire (L-carnitina orală); avertisment privind contaminarea suplimentelor necertificate",
+            "Evaluarea critică bazată pe dovezi a dietelor populare: PSMF, Scarsdale, Zone (40-30-30), Atkins/Keto, Dukan (studiul ANSES: 80% recâștig ponderal în 3 ani + riscuri renale/deficit fibre) și Paleo — concluzia științifică: aderența pe termen lung, calitatea alimentelor integrale, aportul proteic adecvat și bilanțul energetic decid rezultatul"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 1 TEORIE.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "108–175",
+          "printedPages": "104–171",
+          "chaptersOrFigures": "Cap. 9 Nutriție și sport integral (9.1–9.5, Tabelele 9.1–9.11, tabelele extinse IG pp. 122–128, Fig. 9.1–9.14)",
+          "extractedElements": [
+            "Anatomia și fiziologia digestivă, proteinele (VB, scor chimic, curba Lemon), glucidele (tabele IG, SG, DE maltodextrine), lipidele, apa și clasificarea apelor minerale, vitaminele, radicalii liberi ROS, mineralele, rolul și limitele Personal Trainer-ului, TDEE/Harris-Benedict/LAF, hidratarea și suplimentele (creatină, cofeină, bicarbonat, L-carnitină) și analiza critică a dietelor PSMF/Scarsdale/Zone/Atkins/Dukan/Paleo"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "OpenStax Anatomy & Physiology 2e",
+          "referenceSection": "Cap. 23 (The Digestive System: Chemical Digestion and Absorption), Cap. 24.5–24.7 (Metabolic States: Absorptive vs Postabsorptive, Energy Balance & Nutrition)",
+          "license": "CC BY 4.0",
+          "rationale": "Corectează inversarea formulelor Harris-Benedict din PDF p. 149 și oferă o explicație fiziologică clară a stărilor absorbtivă (dominată de insulină/anabolism) și postabsorbtivă (dominată de glucagon/lipoliză).",
+          "addedConceptsAndCorrections": [
+            "Corectarea formulelor Harris-Benedict pe sexe și introducerea ecuației Mifflin-St Jeor (1990), validată ca fiind cea mai precisă estimare non-calorimetrică la adulții moderni: Bărbați: (10 x G_kg) + (6,25 x Î_cm) - (5 x V_ani) + 5; Femei: (10 x G_kg) + (6,25 x Î_cm) - (5 x V_ani) - 161."
+          ]
+        },
+        {
+          "source": "WHO Guidelines / LibreTexts Exercise Physiology",
+          "referenceSection": "WHO Healthy Diet Fact Sheet & Sodium/Sugars Guidelines; LibreTexts: Contemporary Sports Nutrition, RED-S (Relative Energy Deficiency in Sport) & ISSN Evidence-Based Ergogenic Classification",
+          "license": "CC BY-NC-SA 3.0 IGO / CC BY 4.0",
+          "rationale": "Înlocuiește referințele vechi exclusiv italiene (LARN 1996) cu reperele internaționale OMS și adaugă recunoașterea sindromului RED-S (deficitul energetic relativ în sport / triada sportivei: disponibilitate energetică scăzută, disfuncții menstruale, scăderea densității osoase).",
+          "addedConceptsAndCorrections": [
+            "Semnalele de alarmă pentru RED-S (Relative Energy Deficiency in Sport) și tulburările de comportament alimentar în sălile de fitness (ortorexie, anorexie, bulimie) — trimitere interdisciplinară empatică.",
+            "Protocolul modern de întreținere cu creatină monohidrat (3–5 g/zi continuu, fără obligativitatea fazei de încărcare de 20–30 g/zi care poate cauza retenție osmotică gastrointestinală)."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Generală de domeniu / Specifică",
+          "competencyUnit": "Promovarea unui stil de viață sănătos și oferirea de recomandări generale de hidratare și nutriție orientată spre fitness (în limitele competenței legale)",
+          "performanceCriteria": [
+            "Educarea clienților sănătoși privind hidratarea corectă înainte, în timpul și după efort și principiile unei alimentații echilibrate",
+            "Respectarea strictă a graniței profesionale prin neemiterea de diete medicale și colaborarea cu dieteticieni autorizați și medici"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Calculator TDEE Mifflin-St Jeor & Hidratare în Efort (cu avertisment explicit Scope-of-Practice conform Legii nr. 256/2015 și tabel interactiv de Indice Glicemic & Sarcină Glicemică)."
+      ]
+    },
+    {
+      "id": "M12",
+      "order": 12,
+      "code": "SOMALAB-M12",
+      "slug": "ssm-prim-ajutor-legislatie-etica-marketing-fitness",
+      "title": "SSM, Prim Ajutor (BLS/AED), Legislație, Etică Profesională și Marketing în Fitness",
+      "subtitle": "Norme SSM/PSI și igienă în sală, protocolul european de resuscitare BLS/AED, cadrul legal COR 342302/342303, GDPR, antidoping și dezvoltarea etică a carierei",
+      "corAlignment": {
+        "corCodes": [
+          "342302",
+          "342303"
+        ],
+        "differentiation": "Competențele transversale SSM/PSI, igienă, Prim Ajutor (BLS/AED), etică, antidoping și GDPR sunt obligatorii integral pentru ambele calificări (342302 și 342303); componenta de branding personal, parteneriate B2B, KPI/ROI și achiziție de clienți sprijină atât promovarea serviciilor clubului (342302), cât și practica independentă de Personal Training (342303)."
+      },
+      "recommendedHours": {
+        "theory": 26,
+        "practiceAndLab": 68,
+        "total": 94
+      },
+      "learningObjectives": [
+        "Aplicarea normelor legale de Securitate și Sănătate în Muncă (Legea nr. 319/2006), PSI, igienizare și verificare zilnică a cablurilor, siguranțelor, aparatelor și suprafețelor din sala de fitness.",
+        "Executarea protocolului de Prim Ajutor de bază (ERC BLS/AED 30:2) și gestionarea urgențelor specifice sălii de fitness (sincopă/lipotimie, hipoglicemie acută, criză hipertensivă/anginoasă, traumatisme musculoscheletale acute PEACE & LOVE, rabdomioliză de efort, epuizare termică).",
+        "Cunoașterea cadrului legislativ din România: atribuțiile COR 342302 vs COR 342303, Legea sportului nr. 69/2000, legislația antidoping în sălile de fitness (ANAD / Legea nr. 104/2008 și Legea nr. 310/2021), protecția datelor medicale și personale GDPR (Regulamentul UE 2016/679 Art. 9) și formele de exercitare fiscală.",
+        "Construirea etică a brandului personal, a prezenței digitale, a parteneriatelor interdisciplinare și aplicarea celor 30 de tactici de integrare și retenție a clienților în clubul de fitness."
+      ],
+      "lessons": [
+        {
+          "lessonId": "M12-L01",
+          "title": "Securitate și Sănătate în Muncă (SSM), PSI, Igienă și Mentenanța Aparaturii de Fitness",
+          "keyConcepts": [
+            "Obligațiile instructorului conform Legii SSM nr. 319/2006: checklistul zilnic de inspecție tehnică a sălii (integritatea cablurilor de oțel, știfturile de selecție a greutăților, opritoarele/colierele pentru haltere, stabilitatea băncilor, butonul de oprire de urgență și clema magnetică la benzile de alergare, pardoseala liberă de discuri/gantere abandonate)",
+            "Norme PSI și proceduri de evacuare de urgență a membrilor clubului, ventilație/microclimat, igienizarea și dezinfecția suprafețelor de contact și protecția mediului (colectare selectivă în club)"
+          ]
+        },
+        {
+          "lessonId": "M12-L02",
+          "title": "Primul Ajutor în Sala de Fitness: Protocolul ERC BLS/AED și Urgențele Specifice Efortului",
+          "keyConcepts": [
+            "Lanțul supraviețuirii și algoritmul European Resuscitation Council (ERC) BLS la adult: Siguranța salvatorului -> Verificare conștiență -> Apel 112 + aducerea AED -> Deschidere căi aeriene și verificare respirație normală max. 10 s (atenție la gasping agonal!) -> Resuscitare cardio-pulmonară 30 compresii toracice (adâncime 5–6 cm, frecvență 100–120/min) : 2 insuflații -> Atașarea și urmarea comenzilor vocale ale Defibrilatorului Extern Automat (AED); Poziția Laterală de Siguranță și manevra Heimlich (5 lovituri interscapulare + 5 compresii abdominale)",
+            "Urgențe medicale non-traumatice în sală: lipotimia/sincopa vasovagală sau ortostatică post-efort (decubit dorsal, ridicarea membrelor inferioare dacă nu există traumatism, aerisire), hipoglicemia la clientul diabetic sau nemâncat (15–20 g glucide rapide per os DOAR dacă pacientul este perfect conștient și poate înghiți — regula 15/15), durerea toracică anginoasă/dispneea severă (oprire imediată, semi-așezat, 112), epuizarea termică și semnele de alarmă ale rabdomiolizei de efort (mialgie extremă disproporționată, slăbiciune severă, urină hipercromă 'culoarea ceaiului/cola' după efort excentric excesiv -> urgență medicală!)",
+            "Traumatisme musculoscheletale acute în sală (entorse, întinderi/rupturi musculare, luxații, fracturi): imobilizare fără manevre de 'repunere', protocolul modern PEACE & LOVE (Protection, Elevation, Avoid anti-inflammatories/ice abuse, Compression, Education & Load, Optimism, Vascularisation, Exercise) și trusa obligatorie de prim ajutor a sălii"
+          ]
+        },
+        {
+          "lessonId": "M12-L03",
+          "title": "Legislație Națională, Antidoping (ANAD), GDPR și Deontologie Profesională",
+          "keyConcepts": [
+            "Cadrul juridic din România: încadrarea COR 342302 (Instructor de fitness) și COR 342303 (Antrenor de fitness), Legea Educației Fizice și Sportului nr. 69/2000, formele legale de activitate (CIM, PFA/SRL — coduri CAEN specifice activităților de fitness), asigurarea de răspundere civilă profesională",
+            "Legislația antidoping aplicabilă sălilor de fitness din România (Legea nr. 104/2008 privind prevenirea și combaterea traficului și consumului ilicit de substanțe dopante cu grad mare de risc, Legea nr. 310/2021 și controalele ANAD în sălile de fitness): toleranță zero față de steroizi anabolizanți androgeni, hormoni peptidici, SARMs și stimulente interzise; obligațiile legale ale clubului și ale antrenorului",
+            "Protecția datelor cu caracter personal (Regulamentul UE 2016/679 GDPR și Legea nr. 190/2018): datele din fișa de anamneză, măsurătorile antropometrice și fotografiile posturale sunt date privind sănătatea (Art. 9 GDPR — categorie specială!), necesitând consimțământ explicit scris, stocare securizată, drept de retragere/ștergere și acord separat pentru orice utilizare în portofoliu/social media"
+          ]
+        },
+        {
+          "lessonId": "M12-L04",
+          "title": "Branding Personal, Marketing Etic și Strategii de Achiziție/Retenție a Clienților în Club",
+          "keyConcepts": [
+            "Construirea brandului personal (nișă, propunere unică de valoare, identitate vizuală, prezență omnicanal website/SEO/YouTube/Instagram/TikTok/newsletter) și măsurarea performanței prin obiective SMART, KPI și ROI",
+            "Etica în marketingul de fitness: interzicerea promisiunilor nerealiste ('slăbești 10 kg în 2 săptămâni'), a fotografiilor retușate înșelător, a recenziilor false și a mesajelor bazate pe rușinare corporală (body-shaming); gestionarea profesionistă în 10 pași a recenziilor negative",
+            "Parteneriatele interdisciplinare scrise (cu săli de fitness, medici de medicină sportivă/recuperare, fizioterapeuți, dieteticieni autorizați) și cele 30 de tactici practice de integrare rapidă a unui antrenor nou într-un club comercial"
+          ]
+        }
+      ],
+      "rawMaterialSources": [
+        {
+          "sourceFile": "raw-materials/MANUAL CIF CALIFICARE CAPITOL MARKETING SI BUSINESS.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "2–55",
+          "printedPages": "1–54",
+          "chaptersOrFigures": "Capitolele 1–11 integrale (Brand personal, Prezență online, Strategii de marketing, Conținut și retenție, Recenzii online, Workshopuri, Parteneriate B2B, KPI/ROI, Etică și GDPR, plus cele 30 tactici practice în clubul de fitness)",
+          "extractedElements": [
+            "Cei 7 piloni ai autopromovării, strategia digitală SEO/Social Media, protocolul în 10 pași pentru recenzii negative, parteneriatele cu nutriționiști/fizioterapeuți, graficul KPI/retargeting, regulile de etică/GDPR/drepturi de autor și cele 30 de acțiuni de onboarding în sală"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CURS INSTRUCTOR FITNESS PARTEA 2 PRACTICA.pdf",
+          "sourceType": "pdf",
+          "pdfPages": "11–17",
+          "printedPages": "10–16",
+          "chaptersOrFigures": "Cap. 1.2–1.4 (Etica imaginii profesionale, limitele relației cu clientul, clauza GDPR și colaborarea interdisciplinară — deduplicate)",
+          "extractedElements": [
+            "Codul de conduită în relația 1-la-1 și modelul de clauză de confidențialitate a datelor din fișa clientului"
+          ]
+        },
+        {
+          "sourceFile": "raw-materials/MANUAL CIF CALIFICARE CAPITOL GROUP FITNESS .pdf",
+          "sourceType": "pdf",
+          "pdfPages": "4–5",
+          "printedPages": "3–4",
+          "chaptersOrFigures": "Secțiunea 1 — Pregătirea sălii, verificarea echipamentelor și organizarea spațiului de siguranță",
+          "extractedElements": [
+            "Regulile practice de verificare a spațiului și a accesoriilor înainte de începerea activității cu clienții"
+          ]
+        }
+      ],
+      "openAccessEnrichments": [
+        {
+          "source": "ERC Basic Life Support (BLS/AED) Guidelines & Romanian Statutory Framework (Legea 319/2006, Legea 69/2000, Legea 104/2008 & 310/2021 ANAD, GDPR 2016/679)",
+          "referenceSection": "European Resuscitation Council Guidelines for Resuscitation (Adult BLS & AED); Legea SSM nr. 319/2006; Legislația Națională Antidoping în Fitness și Regulamentul UE GDPR Art. 9",
+          "license": "Public Domain Legislation / Open Access Clinical Guidelines",
+          "rationale": "Cele 4 PDF-uri din raw-materials/ NU conțin niciun capitol dedicat Securității și Sănătății în Muncă (SSM), PSI, Primului Ajutor (BLS/AED) sau legislației românești antidoping în sălile de fitness — toate acestea fiind unități de competență obligatorii în Standardele Ocupaționale ANC pentru COR 342302 și COR 342303.",
+          "addedConceptsAndCorrections": [
+            "Includerea integrală a modulului SSM/PSI specific sălilor de fitness (checklist tehnic aparate, cabluri, benzi de alergare, igienă și evacuare).",
+            "Protocolul complet ERC BLS/AED (30:2 + defibrilator extern automat), recunoașterea rabdomiolizei de efort, managementul hipoglicemiei, sincopei și traumatismelor musculoscheletale acute (PEACE & LOVE).",
+            "Încadrarea juridică românească (COR 342302 vs 342303, Legea 104/2008 & 310/2021 ANAD privind prevenirea traficului și consumului de substanțe dopante în sălile de fitness, Art. 9 GDPR privind datele de sănătate)."
+          ]
+        }
+      ],
+      "ancCompetencies": [
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Fundamentală și Transversală",
+          "competencyUnit": "Aplicarea normelor de securitate și sănătate în muncă (SSM), PSI, igienă, protecția mediului și acordarea primului ajutor în situații de urgență în sala de fitness",
+          "performanceCriteria": [
+            "Verificarea zilnică a stării tehnice și a igienei aparatelor și eliminarea riscurilor de accidentare din spațiul de lucru",
+            "Intervenția promptă și corectă conform protocolului BLS/AED și procedurilor de urgență până la sosirea echipajului medical 112"
+          ]
+        },
+        {
+          "corCodes": [
+            "342302",
+            "342303"
+          ],
+          "category": "Fundamentală / De specialitate",
+          "competencyUnit": "Respectarea normelor de etică, deontologie, legislație antidoping și GDPR, prestarea serviciilor administrative și promovarea activităților specifice",
+          "performanceCriteria": [
+            "Gestionarea legală și confidențială a fișelor clienților și promovarea unui sport curat, fără substanțe dopante",
+            "Promovarea etică și transparentă a programelor de fitness și dezvoltarea colaborărilor interdisciplinare în interesul clientului"
+          ]
+        }
+      ],
+      "somalabInteractiveFeatures": [
+        "Simulator decizional de Urgențe în Sala de Fitness (scenarii interactive cronometrate: Stop cardio-respirator BLS/AED, Sincopă post-leg press, Hipoglicemie, Entorsă acută de gleznă, Suspiciune de rabdomioliză).",
+        "Checklist digital interactiv SSM & Audit GDPR pentru dosarul clientului."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CaseSimulator from '../components/assessment/CaseSimulator';
+---
+
+<BaseLayout
+  title="Simulator Studii de Caz Practice ANC"
+  description="12 studii de caz interactive în 4 pași decizionali: screening PAR-Q+, dozaj volum/intensitate, regresii biomecanice și cueing tehnic."
+>
+  <div class="mx-auto max-w-5xl">
+    <CaseSimulator client:only="react">
+      <div
+        slot="fallback"
+        class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-10 text-center text-sm font-mono text-slate-400"
+      >
+        Se încarcă cele 12 dosare clinice și simulatorul probei practice ANC...
+      </div>
+    </CaseSimulator>
+  </div>
+</BaseLayout>

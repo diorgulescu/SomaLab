@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AtlasExplorerWorkspace from '../components/three/AtlasExplorerWorkspace';
+---
+
+<BaseLayout
+  title="Atlas Anatomic 3D Interactiv"
+  description="Explorează interactiv cei 426 mușchi și 210 oase din modelul Z-Anatomy 3D, cu filtrare pe straturi și conexiune directă cu lecțiile SomaLab."
+>
+  <div class="mx-auto max-w-6xl">
+    <AtlasExplorerWorkspace client:only="react">
+      <div
+        slot="fallback"
+        class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-10 text-center text-sm font-mono text-slate-400"
+      >
+        Se inițializează motorul WebGL Three.js și decodorul local Draco pentru Atlasul 3D...
+      </div>
+    </AtlasExplorerWorkspace>
+  </div>
+</BaseLayout>

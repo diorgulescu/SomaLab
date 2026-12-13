@@ -1,0 +1,121 @@
+{
+  "chartId": "supercompensation-curve",
+  "title": "Curba Supercompensării și Sindromul General de Adaptare (Selye): Progresie Optimă vs. Supraantrenament (OTS) vs. Stagnare (0 – 120 ore)",
+  "moduleReference": "M06 — Teoria, Principiile și Periodizarea Antrenamentului (06-teoria-principiile-si-periodizarea-antrenamentului.mdx)",
+  "sources": [
+    "Manual Curs Instructor Fitness – Partea 2: Practică (Cap. 3.1 GAS Selye, Fig. 3.2 Supracompensația & Tabel 3.1 OTS, PDF pp. 35–41)",
+    "LibreTexts Exercise Physiology – Supercompensation, Functional/Non-Functional Overreaching & Detraining (CC BY 4.0)"
+  ],
+  "axes": {
+    "x": {
+      "key": "hoursElapsed",
+      "label": "Timp scurs de la primul stimul de antrenament",
+      "unit": "ore (h)"
+    },
+    "y": {
+      "key": "readinessPctBaseline",
+      "label": "Capacitate funcțională / nivel homeostatic de performanță (100% = baseline inițial)",
+      "unit": "%",
+      "min": 55,
+      "max": 130
+    }
+  },
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "nameRo": "Faza 1 — Stimul & Reacția de Alarmă (Oboseală Acută)",
+      "hoursWindow": "0 – 6 h",
+      "rangePct": "100% -> 74%",
+      "physiologyRo": "Depleție glicogen, oboseală neuromusculară centrală/periferică și microleziuni miofibrilare controlate."
+    },
+    {
+      "phaseNumber": 2,
+      "nameRo": "Faza 2 — Compensație / Refacere (Triunghiul ARA)",
+      "hoursWindow": "6 – 36 h",
+      "rangePct": "74% -> 100%",
+      "physiologyRo": "Resinteză completă glicogen, activare mTORC1 / sinteză proteică musculară (MPS) și restaurare autonomă parasimpatică."
+    },
+    {
+      "phaseNumber": 3,
+      "nameRo": "Faza 3 — Fereastra de Supracompensație (Stadiul de Rezistență Selye)",
+      "hoursWindow": "36 – 72 h (vârf optim ~48–60 h)",
+      "rangePct": "100% -> 114%",
+      "physiologyRo": "Capacitatea funcțională depășește nivelul inițial; momentul ideal pentru aplicarea următorului antrenament pe aceeași grupă/calitate!"
+    },
+    {
+      "phaseNumber": 4,
+      "nameRo": "Faza 4 — Involuție / Reversibilitate",
+      "hoursWindow": "72 – 120+ h",
+      "rangePct": "114% -> 100%",
+      "physiologyRo": "În absența unui nou stimul, adaptarea tranzitorie se stinge înapoi spre linia bazală homeostatică."
+    }
+  ],
+  "points": [
+    { "hoursElapsed": 0, "label": "0 h (Start S1)", "baselinePct": 100, "singleStimulusPct": 100, "optimalProgressionPct": 100, "overtrainingPrematurePct": 100 },
+    { "hoursElapsed": 3, "label": "3 h (Groapă S1)", "baselinePct": 100, "singleStimulusPct": 74, "optimalProgressionPct": 74, "overtrainingPrematurePct": 74 },
+    { "hoursElapsed": 12, "label": "12 h", "baselinePct": 100, "singleStimulusPct": 82, "optimalProgressionPct": 82, "overtrainingPrematurePct": 82 },
+    { "hoursElapsed": 24, "label": "24 h", "baselinePct": 100, "singleStimulusPct": 93, "optimalProgressionPct": 93, "overtrainingPrematurePct": 68 },
+    { "hoursElapsed": 36, "label": "36 h (Refăcut)", "baselinePct": 100, "singleStimulusPct": 103, "optimalProgressionPct": 103, "overtrainingPrematurePct": 79 },
+    { "hoursElapsed": 48, "label": "48 h (Vârf / S2 Optim)", "baselinePct": 100, "singleStimulusPct": 113, "optimalProgressionPct": 113, "overtrainingPrematurePct": 63 },
+    { "hoursElapsed": 54, "label": "54 h", "baselinePct": 100, "singleStimulusPct": 114, "optimalProgressionPct": 88, "overtrainingPrematurePct": 67 },
+    { "hoursElapsed": 60, "label": "60 h", "baselinePct": 100, "singleStimulusPct": 112, "optimalProgressionPct": 94, "overtrainingPrematurePct": 72 },
+    { "hoursElapsed": 72, "label": "72 h", "baselinePct": 100, "singleStimulusPct": 108, "optimalProgressionPct": 106, "overtrainingPrematurePct": 60 },
+    { "hoursElapsed": 84, "label": "84 h", "baselinePct": 100, "singleStimulusPct": 104, "optimalProgressionPct": 116, "overtrainingPrematurePct": 64 },
+    { "hoursElapsed": 96, "label": "96 h (Vârf 2 Optim)", "baselinePct": 100, "singleStimulusPct": 101, "optimalProgressionPct": 123, "overtrainingPrematurePct": 66 },
+    { "hoursElapsed": 108, "label": "108 h", "baselinePct": 100, "singleStimulusPct": 100, "optimalProgressionPct": 124, "overtrainingPrematurePct": 68 },
+    { "hoursElapsed": 120, "label": "120 h (5 zile)", "baselinePct": 100, "singleStimulusPct": 100, "optimalProgressionPct": 120, "overtrainingPrematurePct": 69 }
+  ],
+  "chartJs": {
+    "type": "line",
+    "data": {
+      "labels": ["0 h", "3 h", "12 h", "24 h", "36 h", "48 h", "54 h", "60 h", "72 h", "84 h", "96 h", "108 h", "120 h"],
+      "datasets": [
+        {
+          "label": "Homeostazie Bazală (100%)",
+          "data": [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100],
+          "borderColor": "#94a3b8",
+          "borderDash": [4, 4],
+          "borderWidth": 1.5,
+          "pointRadius": 0,
+          "fill": false
+        },
+        {
+          "label": "Stimul Unic + Reversibilitate (Stagnare dacă S2 > 108 h)",
+          "data": [100, 74, 82, 93, 103, 113, 114, 112, 108, 104, 101, 100, 100],
+          "borderColor": "#0284c7",
+          "backgroundColor": "rgba(2, 132, 199, 0.12)",
+          "tension": 0.35,
+          "pointRadius": 3
+        },
+        {
+          "label": "Frecvență Optimă (S2 aplicat la 48 h pe vârful supracompensației -> +24%)",
+          "data": [100, 74, 82, 93, 103, 113, 88, 94, 106, 116, 123, 124, 120],
+          "borderColor": "#059669",
+          "borderWidth": 2.8,
+          "tension": 0.33,
+          "pointRadius": 4
+        },
+        {
+          "label": "Supraantrenament / NFOR–OTS (Stimuli prematuri la 24 h și 48 h fără refacere)",
+          "data": [100, 74, 82, 68, 79, 63, 67, 72, 60, 64, 66, 68, 69],
+          "borderColor": "#e11d48",
+          "borderDash": [6, 3],
+          "borderWidth": 2.4,
+          "tension": 0.3,
+          "pointRadius": 3
+        }
+      ]
+    },
+    "options": {
+      "responsive": true,
+      "interaction": { "mode": "index", "intersect": false },
+      "plugins": {
+        "title": { "display": true, "text": "Dinamica Supercompensării (0 – 120 ore): Progresie vs. Stagnare vs. Supraantrenament" }
+      },
+      "scales": {
+        "x": { "title": { "display": true, "text": "Timp post-antrenament (ore)" } },
+        "y": { "min": 55, "max": 130, "title": { "display": true, "text": "Capacitate funcțională (% față de baseline)" } }
+      }
+    }
+  }
+}

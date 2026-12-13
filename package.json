@@ -1,0 +1,38 @@
+{
+  "name": "somalab",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "SomaLab — Platformă educațională interactivă 3D și laborator de evaluare ANC (COR 342302 / 342303) pentru instructori și antrenori de fitness",
+  "license": "GPL-3.0-only AND CC-BY-NC-SA-4.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/prepare-offline-assets.mjs",
+    "dev": "astro dev",
+    "start": "astro dev",
+    "prebuild": "node scripts/prepare-offline-assets.mjs",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro check && ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "validate": "node scripts/validate-mdx-and-glossary.mjs",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "astro": "ASTRO_TELEMETRY_DISABLED=1 astro"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@astrojs/mdx": "^3.1.9",
+    "@astrojs/react": "^3.6.2",
+    "@astrojs/tailwind": "^5.1.2",
+    "@react-three/drei": "^9.117.3",
+    "@react-three/fiber": "^8.17.10",
+    "@tailwindcss/typography": "^0.5.15",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.169.0",
+    "@vite-pwa/astro": "<1.0.0",
+    "astro": "^4.16.18",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.17",
+    "three": "^0.169.0",
+    "typescript": "^5.7.2"
+  }
+}

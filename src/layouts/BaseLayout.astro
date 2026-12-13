@@ -1,0 +1,146 @@
+---
+import { getCollection } from 'astro:content';
+import { pwaInfo } from 'virtual:pwa-info';
+import '../styles/global.css';
+import ThemeToggle from '../components/ui/ThemeToggle';
+import SearchModal from '../components/ui/SearchModal';
+import SidebarProgressNav from '../components/ui/SidebarProgressNav';
+import { withBase } from '../lib/paths';
+
+export interface Props {
+  title: string;
+  description?: string;
+  hideSidebar?: boolean;
+}
+
+const {
+  title,
+  description = 'SomaLab — Anatomie funcțională, biomecanică și fiziologia efortului. Atlas 3D interactiv și simulator de acreditare ANC (COR 342302 / 342303).',
+  hideSidebar = false,
+} = Astro.props;
+
+const rawLessons = await getCollection('lessons');
+const navLessons = rawLessons
+  .sort((a, b) => a.data.moduleNumber - b.data.moduleNumber)
+  .map((entry) => ({
+    slug: entry.slug,
+    moduleNumber: entry.data.moduleNumber,
+    moduleId: `M${String(entry.data.moduleNumber).padStart(2, '0')}`,
+    title: entry.data.title,
+    estimatedMinutes: entry.data.estimatedMinutes,
+  }));
+
+const currentPath = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="ro" class="dark" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} | SomaLab</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0b1120" />
+    <link rel="icon" type="image/svg+xml" href={withBase('favicon.svg')} />
+    <link rel="apple-touch-icon" href={withBase('pwa-192x192.svg')} />
+    {pwaInfo && <Fragment set:html={pwaInfo.webManifest.linkTag} />}
+
+    <!-- Initialize Dark Mode by default without FOUC -->
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('somalab-theme');
+          var isDark = saved ? saved === 'dark' : true;
+          var root = document.documentElement;
+          if (isDark) {
+            root.classList.add('dark');
+            root.dataset.theme = 'dark';
+          } else {
+            root.classList.remove('dark');
+            root.dataset.theme = 'light';
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <!-- Top Technical Header -->
+    <header class="sticky top-0 z-30 h-14 border-b border-slate-200 dark:border-slate-800/90 bg-white/90 dark:bg-[#0b1120]/90 backdrop-blur-md">
+      <div class="mx-auto flex h-full max-w-[1600px] items-center justify-between gap-3 px-4">
+        <div class="flex items-center gap-3">
+          <a href={withBase('')} class="flex items-center gap-2.5 group">
+            <img
+              src={withBase('favicon.svg')}
+              alt="SomaLab Logo"
+              class="h-8 w-8 rounded-lg shadow-sm"
+            />
+            <div class="leading-none">
+              <div class="flex items-center gap-1.5">
+                <span class="text-base font-extrabold tracking-tight text-slate-900 dark:text-white group-hover:text-sky-400 transition-colors">
+                  SomaLab
+                </span>
+                <span class="hidden sm:inline-block rounded bg-sky-500/15 border border-sky-500/30 px-1.5 py-0.5 font-mono text-[10px] font-bold text-sky-600 dark:text-sky-300">
+                  COR 342302 / 342303
+                </span>
+              </div>
+              <span class="hidden md:block text-[11px] text-slate-500 dark:text-slate-400">
+                Anatomie funcțională, biomecanică și fiziologia efortului
+              </span>
+            </div>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <nav class="hidden xl:flex items-center gap-1 text-xs font-semibold text-slate-600 dark:text-slate-300 mr-2">
+            <a href={withBase('atlas/')} class="rounded-md px-2.5 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800">
+              Atlas 3D
+            </a>
+            <a href={withBase('evaluare/')} class="rounded-md px-2.5 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800">
+              Examen ANC
+            </a>
+            <a href={withBase('cazuri-practice/')} class="rounded-md px-2.5 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800">
+              Cazuri Practice
+            </a>
+            <a href={withBase('bibliografie/')} class="rounded-md px-2.5 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800">
+              Bibliografie
+            </a>
+          </nav>
+
+          <SearchModal client:load />
+          <ThemeToggle client:load />
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Laboratory Workspace -->
+    <div class="mx-auto flex w-full max-w-[1600px] flex-1">
+      {!hideSidebar && <SidebarProgressNav client:load lessons={navLessons} currentPath={currentPath} />}
+
+      <main class="min-w-0 flex-1 px-4 py-6 sm:px-6 lg:px-8">
+        <slot />
+      </main>
+    </div>
+
+    <!-- Footer with Open Access & Offline PWA Status -->
+    <footer class="border-t border-slate-200 dark:border-slate-800/80 bg-slate-100/60 dark:bg-[#090e1a] py-4 px-4 text-xs text-slate-500 dark:text-slate-400">
+      <div class="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-2">
+        <div>
+          <strong>SomaLab</strong> — Programă aliniată Standardelor Ocupaționale ANC (COR 342302 / 342303) • Mod Offline PWA Activ
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <a href={withBase('bibliografie/')} class="hover:text-sky-400 underline underline-offset-2">
+            Licențiere &amp; Surse Open Access (Cod: GPL-3.0 • Conținut: CC BY-NC-SA 4.0 • 3D: CC BY-SA 4.0)
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Service Worker Registration injected by @vite-pwa/astro -->
+    <script>
+      import { registerSW } from 'virtual:pwa-register';
+      registerSW({ immediate: true });
+    </script>
+  </body>
+</html>

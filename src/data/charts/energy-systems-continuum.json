@@ -1,0 +1,119 @@
+{
+  "chartId": "energy-systems-continuum",
+  "title": "Contribuția Procentuală a Sistemelor Energetice în Funcție de Durata Efortului Maximal (0 s – 30 min)",
+  "moduleReference": "M02 — Bioenergetică și Metabolismul Efortului (02-bioenergetica-si-metabolismul-efortului.mdx)",
+  "sources": [
+    "Manual Curs Instructor Fitness – Partea 1: Teorie (Cap. 4, Fig. 4.4 & Tabelele 4.1–4.5, PDF pp. 38–44)",
+    "OpenStax Anatomy & Physiology 2e – Cap. 10.3 & 24.2 (CC BY 4.0)",
+    "LibreTexts Exercise Physiology – Bioenergetics & Energy Continuum (CC BY 4.0)"
+  ],
+  "axes": {
+    "x": {
+      "key": "durationSeconds",
+      "label": "Durata efortului continuu maximal",
+      "unit": "secunde / minute",
+      "scaleHint": "categorical-non-linear (0 s – 1800 s)"
+    },
+    "y": {
+      "key": "contributionPct",
+      "label": "Contribuție relativă la resinteza ATP",
+      "unit": "%",
+      "min": 0,
+      "max": 100
+    }
+  },
+  "milestones": [
+    {
+      "durationSeconds": 6,
+      "label": "Vârf Putere Fosfagen (ATP-CP)",
+      "note": "Creatinkinaza acoperă >80% din fluxul ATP (ex. 1–3RM, sprint 40–60 m)."
+    },
+    {
+      "durationSeconds": 30,
+      "label": "Vârf Glicoliză Anaerobă (Test Wingate)",
+      "note": "PFK-1 și LDH la flux maxim (60% glicolitic, 20% ATP-CP, 20% oxidativ — 80% total anaerob)."
+    },
+    {
+      "durationSeconds": 120,
+      "label": "Punctul de Egalitate 50% Anaerob / 50% Aerob (2 min)",
+      "note": "Tranziția de la dominanța anaerobă la dominanța fosforilării oxidative mitocondriale."
+    },
+    {
+      "durationSeconds": 240,
+      "label": "Zona Putere Aerobă Maximală / Interval VO2max (4 min)",
+      "note": "65% oxidativ / 35% anaerob (durata totală a unui bloc Tabata 8 x 20s/10s)."
+    },
+    {
+      "durationSeconds": 1800,
+      "label": "Anduranță Aerobă Steady-State (30 min)",
+      "note": "95% fosforilare oxidativă (mix glucide + acizi grași liberi via CPT-I, în funcție de %VO2max)."
+    }
+  ],
+  "points": [
+    { "durationSeconds": 0, "label": "0 s", "atpCpPct": 100, "anaerobicGlycolysisPct": 0, "aerobicOxidativePct": 0, "anaerobicTotalPct": 100, "practicalExample": "Start exploziv / desprinderea barei (1RM)" },
+    { "durationSeconds": 2, "label": "2 s", "atpCpPct": 92, "anaerobicGlycolysisPct": 6, "aerobicOxidativePct": 2, "anaerobicTotalPct": 98, "practicalExample": "Săritură verticală / aruncare minge medicinală" },
+    { "durationSeconds": 5, "label": "5 s", "atpCpPct": 82, "anaerobicGlycolysisPct": 14, "aerobicOxidativePct": 4, "anaerobicTotalPct": 96, "practicalExample": "Serie forță maximală 1–2 repetări (@ >=92% 1RM)" },
+    { "durationSeconds": 10, "label": "10 s", "atpCpPct": 55, "anaerobicGlycolysisPct": 35, "aerobicOxidativePct": 10, "anaerobicTotalPct": 90, "practicalExample": "Serie forță 3–5 repetări / sprint 100 m (90% anaerob)" },
+    { "durationSeconds": 15, "label": "15 s", "atpCpPct": 40, "anaerobicGlycolysisPct": 47, "aerobicOxidativePct": 13, "anaerobicTotalPct": 87, "practicalExample": "Sprint scurt pe AirBike / Sled Push" },
+    { "durationSeconds": 20, "label": "20 s", "atpCpPct": 30, "anaerobicGlycolysisPct": 54, "aerobicOxidativePct": 16, "anaerobicTotalPct": 84, "practicalExample": "Un interval individual de lucru Tabata (20 s)" },
+    { "durationSeconds": 30, "label": "30 s", "atpCpPct": 20, "anaerobicGlycolysisPct": 60, "aerobicOxidativePct": 20, "anaerobicTotalPct": 80, "practicalExample": "Serie hipertrofie 8–10 repetări tempo controlat (80% anaerob)" },
+    { "durationSeconds": 45, "label": "45 s", "atpCpPct": 13, "anaerobicGlycolysisPct": 62, "aerobicOxidativePct": 25, "anaerobicTotalPct": 75, "practicalExample": "Serie hipertrofie 12–15 repetări la RIR 1 (arsură H+ maximă)" },
+    { "durationSeconds": 60, "label": "1 min", "atpCpPct": 8, "anaerobicGlycolysisPct": 62, "aerobicOxidativePct": 30, "anaerobicTotalPct": 70, "practicalExample": "Stație Bootcamp 60 s / Drop-set prelungit (70% anaerob)" },
+    { "durationSeconds": 90, "label": "1,5 min", "atpCpPct": 5, "anaerobicGlycolysisPct": 53, "aerobicOxidativePct": 42, "anaerobicTotalPct": 58, "practicalExample": "Interval anaerob-aerob 400–600 m" },
+    { "durationSeconds": 120, "label": "2 min", "atpCpPct": 4, "anaerobicGlycolysisPct": 46, "aerobicOxidativePct": 50, "anaerobicTotalPct": 50, "practicalExample": "Punctul de egalitate 50% Anaerob / 50% Aerob (800 m)" },
+    { "durationSeconds": 180, "label": "3 min", "atpCpPct": 3, "anaerobicGlycolysisPct": 38, "aerobicOxidativePct": 59, "anaerobicTotalPct": 41, "practicalExample": "Interval HIIT lung VO2max (3 min @ 90% FCmax)" },
+    { "durationSeconds": 240, "label": "4 min", "atpCpPct": 2, "anaerobicGlycolysisPct": 33, "aerobicOxidativePct": 65, "anaerobicTotalPct": 35, "practicalExample": "Protocol complet Tabata 4 min / 1500 m (65% aerob)" },
+    { "durationSeconds": 300, "label": "5 min", "atpCpPct": 2, "anaerobicGlycolysisPct": 26, "aerobicOxidativePct": 72, "anaerobicTotalPct": 28, "practicalExample": "Bloc cardio 5 min intercalat în Group Fitness" },
+    { "durationSeconds": 600, "label": "10 min", "atpCpPct": 1, "anaerobicGlycolysisPct": 14, "aerobicOxidativePct": 85, "anaerobicTotalPct": 15, "practicalExample": "Test Cooper / efort intens 10–12 min (85% aerob)" },
+    { "durationSeconds": 900, "label": "15 min", "atpCpPct": 1, "anaerobicGlycolysisPct": 9, "aerobicOxidativePct": 90, "anaerobicTotalPct": 10, "practicalExample": "Circuit continuu PHA / alergare la prag VT2" },
+    { "durationSeconds": 1200, "label": "20 min", "atpCpPct": 1, "anaerobicGlycolysisPct": 6, "aerobicOxidativePct": 93, "anaerobicTotalPct": 7, "practicalExample": "Sesiune Tempo la pragul lactat MLSS" },
+    { "durationSeconds": 1800, "label": "30 min", "atpCpPct": 1, "anaerobicGlycolysisPct": 4, "aerobicOxidativePct": 95, "anaerobicTotalPct": 5, "practicalExample": "Cardio continuu Zona 2–3 (95% aerob oxidativ)" }
+  ],
+  "chartJs": {
+    "type": "line",
+    "data": {
+      "labels": ["0 s", "2 s", "5 s", "10 s", "15 s", "20 s", "30 s", "45 s", "1 min", "1,5 min", "2 min", "3 min", "4 min", "5 min", "10 min", "15 min", "20 min", "30 min"],
+      "datasets": [
+        {
+          "label": "Sistemul Fosfagen (ATP-CP — Anaerob Alactacid %)",
+          "data": [100, 92, 82, 55, 40, 30, 20, 13, 8, 5, 4, 3, 2, 2, 1, 1, 1, 1],
+          "borderColor": "#f59e0b",
+          "backgroundColor": "rgba(245, 158, 11, 0.18)",
+          "fill": true,
+          "tension": 0.32,
+          "pointRadius": 3
+        },
+        {
+          "label": "Glicoliza Anaerobă (Anaerob Lactacid %)",
+          "data": [0, 6, 14, 35, 47, 54, 60, 62, 62, 53, 46, 38, 33, 26, 14, 9, 6, 4],
+          "borderColor": "#e11d48",
+          "backgroundColor": "rgba(225, 29, 72, 0.16)",
+          "fill": true,
+          "tension": 0.35,
+          "pointRadius": 3
+        },
+        {
+          "label": "Fosforilarea Oxidativă (Aerob Mitocondrial %)",
+          "data": [0, 2, 4, 10, 13, 16, 20, 25, 30, 42, 50, 59, 65, 72, 85, 90, 93, 95],
+          "borderColor": "#0284c7",
+          "backgroundColor": "rgba(2, 132, 199, 0.16)",
+          "fill": true,
+          "tension": 0.32,
+          "pointRadius": 3
+        }
+      ]
+    },
+    "options": {
+      "responsive": true,
+      "interaction": { "mode": "index", "intersect": false },
+      "plugins": {
+        "title": { "display": true, "text": "Continuumul Energetic: Contribuția % ATP-CP vs. Glicoliză vs. Oxidativ (0 s – 30 min)" },
+        "tooltip": { "enabled": true }
+      },
+      "scales": {
+        "x": { "title": { "display": true, "text": "Durata efortului maximal" } },
+        "y": { "min": 0, "max": 100, "title": { "display": true, "text": "Contribuție la resinteza ATP (%)" } }
+      }
+    }
+  }
+}

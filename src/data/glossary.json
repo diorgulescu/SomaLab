@@ -1,0 +1,842 @@
+[
+  {
+    "id": "pozitia-anatomica",
+    "term": "Poziția anatomică de referință (Positio anatomica / Standard Anatomical Position)",
+    "category": "directii_si_plane",
+    "definition": "Postura universală de raportare în anatomie: ortostatism (în picioare), privirea înainte, membrele superioare pe lângă trunchi cu palmele orientate anterior (în supinație) și picioarele paralele orientate înainte.",
+    "gymTranslation": "Este „punctul zero” al GPS-ului anatomic: indiferent dacă clientul stă culcat pe bancă la împins sau cu capul în jos la hiperextensii, „stânga/dreapta” sunt mereu ale clientului, iar palmele întoarse în față explică de ce bicepsul e pe fața anterioară și oasele antebrațului (radius și ulnă) sunt paralele, nu încrucișate.",
+    "relatedMeshNames": ["Radius.002", "Ulna.002", "Long head of biceps brachii", "Clavicle"]
+  },
+  {
+    "id": "anterior-posterior",
+    "term": "Anterior / Posterior (Ventralis / Dorsalis — Anterior / Posterior)",
+    "category": "directii_si_plane",
+    "definition": "Anterior (ventral) desemnează structurile situate spre fața frontală a corpului, iar posterior (dorsal) desemnează structurile situate spre spatele corpului în poziția anatomică.",
+    "gymTranslation": "„Lanțul anterior” înseamnă tot ce vezi în oglindă din față (pectorali, abdomen, cvadriceps), iar „lanțul posterior” înseamnă tot motorul din spate pe care îl lucrezi la îndreptări și ramat (trapez, marele dorsal, erectori spinali, fesieri, femurali, gambe).",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Rectus femoris muscle", "Latissimus dorsi muscle.002", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "superior-inferior",
+    "term": "Superior / Inferior (Cranialis / Caudalis — Superior / Inferior)",
+    "category": "directii_si_plane",
+    "definition": "Superior (cranial) indică o poziție mai apropiată de extremitatea cefalică (cap), iar inferior (caudal) indică o poziție mai apropiată de tălpi, de-a lungul axului vertical al trunchiului și capului.",
+    "gymTranslation": "Când vorbești despre fibrele „superioare” ale trapezului (ridică umerii la shrugs) față de fibrele „inferioare” ale trapezului (coboară omoplații la tracțiuni), folosești axa superior–inferior pe trunchi.",
+    "relatedMeshNames": ["Descending part of trapezius muscle", "Ascending part of trapezius muscle.002", "Atlas (C1)", "Sacrum"]
+  },
+  {
+    "id": "medial-lateral",
+    "term": "Medial / Lateral (Medialis / Lateralis — Medial / Lateral)",
+    "category": "directii_si_plane",
+    "definition": "Medial descrie o structură situată mai aproape de planul medio-sagital (linia de simetrie a corpului), iar lateral descrie o structură situată mai departe de această linie mediană.",
+    "gymTranslation": "La cvadriceps, „picătura” de lângă interiorul genunchiului este vastul medial, iar partea exterioară care dă lățime coapsei din față este vastul lateral. La fel, „genunchi căzuți spre interior” la genuflexiune înseamnă colaps medial (valgus).",
+    "relatedMeshNames": ["Vastus medialis muscle", "Vastus lateralis muscle", "Linea alba"]
+  },
+  {
+    "id": "proximal-distal",
+    "term": "Proximal / Distal (Proximalis / Distalis — Proximal / Distal)",
+    "category": "directii_si_plane",
+    "definition": "Termeni utilizați pe membre: proximal indică segmentul mai apropiat de rădăcina membrului (centura scapulară sau pelvină), iar distal indică segmentul mai îndepărtat de trunchi.",
+    "gymTranslation": "La flexia pentru biceps (biceps curl), capătul proximal al humerusului este sus în articulația umărului, iar capătul distal este jos la cot; încheietura mâinii este distală față de cot.",
+    "relatedMeshNames": ["Humerus.002", "Radius.002", "Femur.002", "Tibia.002"]
+  },
+  {
+    "id": "superficial-profund",
+    "term": "Superficial / Profund (Superficialis / Profundus — Superficial / Deep)",
+    "category": "directii_si_plane",
+    "definition": "Superficial desemnează structurile situate aproape de tegument (suprafața corpului), iar profund desemnează structurile situate în interior, sub straturile musculare sau fasciale externe.",
+    "gymTranslation": " „Pătrățelele” (dreptul abdominal) sunt un mușchi superficial pe care îl vezi la procent mic de grăsime, în timp ce transversul abdominal (centura naturală de haltere care stabilizează lombara la squat) este un mușchi profund, ascuns dedesubt.",
+    "relatedMeshNames": ["Rectus abdominis muscle", "Transversus abdominis muscle", "Brachialis muscle.002"]
+  },
+  {
+    "id": "ipsilateral-contralateral",
+    "term": "Ipsilateral / Contralateral (Ipsilateralis / Contralateralis)",
+    "category": "directii_si_plane",
+    "definition": "Ipsilateral se referă la structuri sau acțiuni situate pe aceeași jumătate (stângă sau dreaptă) a corpului, iar contralateral se referă la jumătatea opusă.",
+    "gymTranslation": "La fandarea bulgărească cu o singură ganteră: dacă lucrezi piciorul stâng și ții gantera în mâna stângă este încărcare ipsilaterală; dacă ții gantera în mâna dreaptă (opusă piciorului din față), este încărcare contralaterală și activează masiv fesierul mijlociu stâng pentru a nu te înclina.",
+    "relatedMeshNames": ["Gluteus medius muscle.002", "External abdominal oblique muscle", "Internal abdominal oblique muscle"]
+  },
+  {
+    "id": "unilateral-bilateral",
+    "term": "Unilateral / Bilateral (Unilateralis / Bilateralis)",
+    "category": "directii_si_plane",
+    "definition": "Unilateral implică participarea unui singur membru sau a unei singure hemicorpuri, în timp ce bilateral implică acțiunea simultană și simetrică a ambelor părți (stânga și dreapta).",
+    "gymTranslation": "Genuflexiunea clasică cu bara în spate este un exercițiu bilateral; ramatul cu o ganteră pe bancă sau presa la un singur picior sunt exerciții unilaterale excelente pentru a corecta asimetriile de forță stânga–dreapta.",
+    "relatedMeshNames": ["Rectus femoris muscle", "Latissimus dorsi muscle.002"]
+  },
+  {
+    "id": "axial-apendicular",
+    "term": "Schelet axial / Schelet apendicular (Skeleton axiale / Skeleton appendiculare)",
+    "category": "directii_si_plane",
+    "definition": "Scheletul axial (80 oase) formează axul central (craniu, coloană vertebrală, stern, coaste), iar scheletul apendicular (126 oase) cuprinde centurile (scapulară și pelvină) și oasele membrelor libere.",
+    "gymTranslation": "„Încărcarea axială” în sală (ex. bara grea pe spate la squat sau overhead press în picioare) înseamnă forță compresivă transmisă vertical direct pe coloana vertebrală (scheletul axial), spre deosebire de presa pentru picioare sau extensiile la aparat care încarcă predominant scheletul apendicular.",
+    "relatedMeshNames": ["Vertebra T12", "Vertebra L5", "Body of sternum", "Femur.002", "Humerus.002"]
+  },
+  {
+    "id": "planul-sagital",
+    "term": "Planul sagital (Planum sagittale / Sagittal Plane)",
+    "category": "directii_si_plane",
+    "definition": "Plan vertical orientat antero-posterior care împarte corpul în două părți: dreaptă și stângă (planul medio-sagital îl împarte în două jumătăți simetrice). Găzduiește mișcările de flexie și extensie.",
+    "gymTranslation": "Majoritatea exercițiilor clasice de sală se desfășoară în plan sagital (mișcare înainte–înapoi sau sus–jos văzută din profil): genuflexiuni, îndreptări, flexii biceps, extensii triceps la helcometru, mers și alergare pe bandă.",
+    "relatedMeshNames": ["Rectus femoris muscle", "Long head of biceps femoris", "Long head of biceps brachii", "Long head of triceps brachii"]
+  },
+  {
+    "id": "planul-frontal",
+    "term": "Planul frontal sau coronal (Planum frontale / Coronal Plane)",
+    "category": "directii_si_plane",
+    "definition": "Plan vertical perpendicular pe cel sagital, care împarte corpul într-o jumătate anterioară (față) și una posterioară (spate). Găzduiește mișcările de abducție, adducție și înclinare laterală.",
+    "gymTranslation": "Orice mișcare pe care o faci „în lateral” ca și cum ai aluneca între doi pereți de sticlă (față–spate): ridicări laterale cu gantere pentru deltoidul mijlociu, tracțiuni cu priză largă, fandări laterale (Cossack squat) sau înclinări laterale ale trunchiului.",
+    "relatedMeshNames": ["Acromial part of deltoid muscle", "Gluteus medius muscle.002", "Adductor longus.002", "Quadratus lumborum muscle"]
+  },
+  {
+    "id": "planul-transvers",
+    "term": "Planul transvers sau orizontal (Planum transversum / Transverse Plane)",
+    "category": "directii_si_plane",
+    "definition": "Plan orizontal paralel cu solul care împarte corpul într-o porțiune superioară și una inferioară. În acest plan au loc rotațiile axiale, pronația/supinația și abducția/adducția orizontală.",
+    "gymTranslation": "Planul răsucirilor și al „îmbrățișărilor”: fluturările la pec-deck sau la cabluri pentru piept, reverse flyes pentru deltoidul posterior, rotațiile de trunchi la cablu (woodchoppers) și exercițiul anti-rotație Pallof press.",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Scapular spinal part of deltoid muscle", "External abdominal oblique muscle"]
+  },
+  {
+    "id": "axa-medio-laterala",
+    "term": "Axa medio-laterală sau transversală (Axis transversalis / Medio-lateral Axis)",
+    "category": "directii_si_plane",
+    "definition": "Axă imaginară orizontală care străbate articulația de la stânga la dreapta, perpendiculară pe planul sagital, în jurul căreia se realizează mișcările de flexie și extensie.",
+    "gymTranslation": "Gândește-te la balamaua cotului la flexia cu bara (biceps curl) sau la axul genunchilor la leg extension: o tijă imaginară trece dintr-o parte în alta prin articulație, iar segmentul se rotește înainte–înapoi în jurul ei.",
+    "relatedMeshNames": ["Humerus.002", "Ulna.002", "Patella"]
+  },
+  {
+    "id": "axa-antero-posterioara",
+    "term": "Axa antero-posterioară sau sagitală (Axis sagittalis / Antero-posterior Axis)",
+    "category": "directii_si_plane",
+    "definition": "Axă imaginară orizontală care străbate corpul dinspre anterior spre posterior, perpendiculară pe planul frontal, în jurul căreia se produc abducția, adducția și înclinarea laterală.",
+    "gymTranslation": "Ca un ac de ceasornic prins în mijlocul umărului dinspre piept spre omoplat: brațul urcă și coboară prin lateral (abducție și adducție la ridicări laterale) rotindu-se în jurul acestei axe.",
+    "relatedMeshNames": ["Acromial part of deltoid muscle", "Supraspinatus muscle.002", "Scapula.002"]
+  },
+  {
+    "id": "axa-longitudinala",
+    "term": "Axa longitudinală sau verticală (Axis longitudinalis / Vertical Axis)",
+    "category": "directii_si_plane",
+    "definition": "Axă verticală orientată cranio-caudal (de sus în jos), perpendiculară pe planul transvers, în jurul căreia au loc mișcările de rotație internă/externă și rotație vertebrală.",
+    "gymTranslation": "Ca o frigăruie verticală care trece din creștetul capului până între călcâie (sau prin lungimea humerusului): când rotești trunchiul la cablu ori faci rotații externe pentru coafa rotatorilor cu cotul lipit de corp, te învârți în jurul axei longitudinale.",
+    "relatedMeshNames": ["Infraspinatus muscle.002", "Subscapularis muscle.002", "Vertebra T12"]
+  },
+  {
+    "id": "planul-scapular",
+    "term": "Planul scapular (Scaption Plane — 30°–45° anterior de planul frontal)",
+    "category": "directii_si_plane",
+    "definition": "Planul anatomic natural de orientare a omoplatului pe cutia toracică, situat la aproximativ 30°–45° anterior față de planul frontal pur.",
+    "gymTranslation": "Motivul pentru care la ridicările laterale și la împinsul cu gantere deasupra capului îți aduci coatele ușor în față (la ~30°), nu trase forțat la 90° fix în lateral: în plan scapular, capul humeral e perfect centrat în glenoidă și eviți ciupirea (impingementul) tendonului supraspinos.",
+    "relatedMeshNames": ["Scapula.002", "Supraspinatus muscle.002", "Acromial part of deltoid muscle", "Subacromial bursa"]
+  },
+  {
+    "id": "decubit-dorsal-ventral",
+    "term": "Decubit dorsal / Decubit ventral (Supine / Prone Position)",
+    "category": "directii_si_plane",
+    "definition": "Poziții orizontale ale corpului: decubit dorsal (supinație corporală) înseamnă culcat pe spate cu fața în sus, iar decubit ventral (pronație corporală) înseamnă culcat pe abdomen cu fața în jos.",
+    "gymTranslation": "În fișele de examen ANC nu vei scrie „culcat pe spate pe bancă la bench press”, ci „în decubit dorsal”; iar aparatul de flexii femurale culcat pe burtă (lying leg curl) se execută „în decubit ventral”.",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Long head of biceps femoris"]
+  },
+  {
+    "id": "palmar-plantar-dorsal",
+    "term": "Fața palmară și plantară / Fața dorsală (Palmaris, Plantaris / Dorsalis)",
+    "category": "directii_si_plane",
+    "definition": "Palmar desemnează fața anterioară a mâinii (palma), plantar desemnează talpa piciorului, iar dorsal desemnează dosul mâinii, respectiv partea superioară a labei piciorului.",
+    "gymTranslation": "Când rulezi o minge de masaj pe talpă detensionezi fascia plantară; când pui chingile (straps) pe bară, ele trec peste fața palmară a mâinii.",
+    "relatedMeshNames": ["Calcaneus", "Talus", "Tibialis anterior muscle.004"]
+  },
+  {
+    "id": "flexie",
+    "term": "Flexie (Flexio / Flexion)",
+    "category": "miscari_articulare",
+    "definition": "Mișcare în plan sagital (în jurul axei medio-laterale) care micșorează unghiul dintre două segmente osoase adiacente (excepție: la umăr, flexia este ridicarea brațului prin față).",
+    "gymTranslation": "La biceps curl îndoi cotul (flexia cotului), la leg curl îndoi genunchiul (flexia genunchiului), la crunch apropii sternul de bazin (flexia coloanei), iar la ridicări frontale cu gantera ridici brațul prin față (flexia umărului).",
+    "relatedMeshNames": ["Long head of biceps brachii", "Brachialis muscle.002", "Clavicular part of deltoid muscle", "Semitendinosus muscle"]
+  },
+  {
+    "id": "extensie-hiperextensie",
+    "term": "Extensie și Hiperextensie (Extensio / Extension & Hyperextension)",
+    "category": "miscari_articulare",
+    "definition": "Mișcare în plan sagital opusă flexiei, care mărește unghiul articular readucând segmentul spre poziția anatomică; depășirea poziției anatomice de referință se numește hiperextensie.",
+    "gymTranslation": "Îndreptarea genunchilor când te ridici din squat (extensia genunchiului), împingerea șoldului înainte la hip thrust/îndreptări (extensia șoldului) și îndreptarea cotului la pushdown la cablu (extensia cotului). Arcuirea exagerată a spatelui pe finalul îndreptării este hiperextensie lombară (eroare tehnică frecventă!).",
+    "relatedMeshNames": ["Gluteus maximus muscle.002", "Rectus femoris muscle", "Lateral head of triceps brachii", "Iliocostalis lumborum muscle"]
+  },
+  {
+    "id": "abductie",
+    "term": "Abducție (Abductio / Abduction)",
+    "category": "miscari_articulare",
+    "definition": "Mișcare în plan frontal (în jurul axei antero-posterioare) prin care un membru sau segment se îndepărtează de planul medio-sagital al corpului.",
+    "gymTranslation": "Ridicările laterale cu gantere îndepărtează brațele de trunchi (abducția umărului), iar aparatul „abductor machine” în care împingi coapsele în exterior lucrează fesierul mijlociu și mic (abducția șoldului).",
+    "relatedMeshNames": ["Acromial part of deltoid muscle", "Supraspinatus muscle.002", "Gluteus medius muscle.002", "Gluteus minimus muscle"]
+  },
+  {
+    "id": "adductie",
+    "term": "Adducție (Adductio / Adduction)",
+    "category": "miscari_articulare",
+    "definition": "Mișcare în plan frontal opusă abducției, prin care un membru sau segment se apropie de linia mediană (planul medio-sagital) a corpului.",
+    "gymTranslation": "Când tragi la helcometru cu priză largă (lat pulldown) sau faci tracțiuni și apropii coatele prin lateral de coaste, marele dorsal face adducția umărului. Aparatul în care strângi coapsele spre interior face adducția șoldului.",
+    "relatedMeshNames": ["Latissimus dorsi muscle.002", "Teres major muscle", "Adductor longus.002", "Adductor magnus.002", "Gracilis muscle.002"]
+  },
+  {
+    "id": "abductie-adductie-orizontala",
+    "term": "Abducție orizontală / Adducție orizontală (Horizontal Abduction / Horizontal Adduction)",
+    "category": "miscari_articulare",
+    "definition": "Mișcări ale brațului în plan transvers (cu umărul deja flectat/abductat la ~90°): adducția orizontală apropie brațul de linia mediană prin față, iar abducția orizontală îl duce spre spate.",
+    "gymTranslation": "La fluturări pentru piept la pec-deck sau cabluri (chest fly) faci adducție orizontală (mișcarea de îmbrățișare a unui copac); când întorci fața spre aparat și deschizi brațele în spate pentru deltoidul posterior (reverse pec-deck), faci abducție orizontală.",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Scapular spinal part of deltoid muscle", "Transverse part of trapezius muscle"]
+  },
+  {
+    "id": "rotatie-interna-externa",
+    "term": "Rotație internă (medială) / Rotație externă (laterală) (Rotatio interna / externa)",
+    "category": "miscari_articulare",
+    "definition": "Mișcare de pivotare a unui os lung (humerus sau femur) în jurul propriei axe longitudinale: rotația internă orientează fața anterioară a segmentului spre linia mediană, iar cea externă spre exterior.",
+    "gymTranslation": "Exercițiul clasic de încălzire la cablu cu cotul lipit de coaste și prosop sub braț: când tragi mânerul în afară lucrezi rotația externă a umărului (infraspinos + rotund mic). La genuflexiune, cue-ul „înșurubează tălpile în podea și împinge genunchii ușor în afară” activează rotația externă a șoldului.",
+    "relatedMeshNames": ["Infraspinatus muscle.002", "Teres minor muscle.002", "Subscapularis muscle.002", "Piriformis muscle"]
+  },
+  {
+    "id": "circumductie",
+    "term": "Circumducție (Circumductio / Circumduction)",
+    "category": "miscari_articulare",
+    "definition": "Mișcare complexă combinată (succesiune continuă de flexie, abducție, extensie și adducție) în care extremitatea distală a membrului descrie un cerc, iar segmentul descrie un con.",
+    "gymTranslation": "Rotirile ample de brațe sau de șolduri pe care le faci în partea dinamică a încălzirii articulare înainte de antrenament.",
+    "relatedMeshNames": ["Humerus.002", "Scapula.002", "Femur.002", "Hip bone.002"]
+  },
+  {
+    "id": "pronatie-supinatie",
+    "term": "Pronație / Supinație (Pronatio / Supinatio)",
+    "category": "miscari_articulare",
+    "definition": "Rotații specifice articulațiilor radio-ulnare: în pronație radiusul încrucișează ulna orientând palma posterior/în jos, iar în supinație radiusul revine paralel cu ulna orientând palma anterior/în sus.",
+    "gymTranslation": "Truc mnemotehnic clasic: în SUPinație ții un bol cu SUPă în palme (priză „underhand” la chin-ups și biceps curl clasic — bicepsul e și un supinator puternic!). În pronație palmele privesc în jos/înainte la tracțiuni clasice (pull-ups) sau împins la piept.",
+    "relatedMeshNames": ["Radius.002", "Ulna.002", "Superficial head of pronator teres", "Supinator.002", "Long head of biceps brachii"]
+  },
+  {
+    "id": "dorsiflexie",
+    "term": "Dorsiflexie (Dorsiflexio / Ankle Dorsiflexion)",
+    "category": "miscari_articulare",
+    "definition": "Mișcarea în articulația talocrurală (gleznă) în plan sagital prin care fața dorsală a labei piciorului se apropie de fața anterioară a tibiei (micșorând unghiul tibio-tarsian).",
+    "gymTranslation": "Capacitatea tibiei de a avansa peste vârfuri cu călcâiul lipit de sol în coborârea la genuflexiune! Dacă clientul are dorsiflexie limitată (sub ~30°–35°), fie i se ridică călcâiele, fie se apleacă excesiv de trunchi înainte (rezolvare temporară: discuri mici sub călcâie sau pantofi de haltere).",
+    "relatedMeshNames": ["Tibialis anterior muscle.004", "Talus", "Tibia.002"]
+  },
+  {
+    "id": "flexie-plantara",
+    "term": "Flexie plantară (Flexio plantaris / Plantarflexion)",
+    "category": "miscari_articulare",
+    "definition": "Mișcarea gleznei în plan sagital opusă dorsiflexiei, prin care vârful piciorului se orientează în jos (ridicarea pe vârfuri), acționată de complexul triceps sural.",
+    "gymTranslation": "Ridicările pe vârfuri pentru gambe (calf raises) sau împingerea explozivă în podea la sărituri și sprint: cu genunchiul întins domină gastrocnemianul, iar din șezut (cu genunchiul îndoit la 90°) domină solearul.",
+    "relatedMeshNames": ["Medial head of gastrocnemius", "Lateral head of gastrocnemius", "Soleus muscle", "Calcaneus"]
+  },
+  {
+    "id": "inversie-eversie",
+    "term": "Inversie / Eversie (Inversio / Eversio)",
+    "category": "miscari_articulare",
+    "definition": "Mișcări în articulația subtalară a piciorului: inversia orientează talpa (planta) medial (spre celălalt picior), iar eversia orientează talpa lateral (spre exterior).",
+    "gymTranslation": "Entorsa clasică de gleznă când calci strâmb pe marginea exterioară a pantofului este o inversie forțată. La squat, prăbușirea boltei plantare spre interior (picior plat funcțional) implică eversia calcaneului.",
+    "relatedMeshNames": ["Tibialis posterior muscle", "Fibularis longus muscle", "Talus", "Calcaneus"]
+  },
+  {
+    "id": "anteversie-retroversie-pelvina",
+    "term": "Anteversie pelvină / Retroversie pelvină (Anterior / Posterior Pelvic Tilt — APT / PPT)",
+    "category": "miscari_articulare",
+    "definition": "Basculări în plan sagital ale bazinului: în anteversie crestele iliace coboară anterior accentuând lordoza lombară; în retroversie bazinul basculează posterior aplatizând coloana lombară.",
+    "gymTranslation": "Anteversia exagerată (APT) este postura „de rață” a persoanelor care stau mult pe scaun (iliopsoas scurtat + abdomen/fesieri inhibați). Retroversia pelvină forțată pe fundul genuflexiunii este celebrul „butt wink” (bazinul se bagă sub tine și rotunjește lombara sub bară).",
+    "relatedMeshNames": ["Hip bone.002", "Sacrum", "Psoas major", "Rectus abdominis muscle", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "elevatie-depresie-scapulara",
+    "term": "Elevație scapulară / Depresie scapulară (Scapular Elevation / Depression)",
+    "category": "miscari_articulare",
+    "definition": "Alunecarea omoplatului pe grilajul costal în plan frontal: elevația ridică scapula superior (spre urechi), iar depresia o coboară inferior.",
+    "gymTranslation": "Ridicările din umeri cu gantere (dumbbell shrugs) sunt pură elevație scapulară (trapez superior + ridicătorul scapulei). Cue-ul „coboară umerii departe de urechi și bagă omoplații în buzunarele de la spate” la începutul unei tracțiuni sau la dips este depresie scapulară (trapez inferior + marele dorsal).",
+    "relatedMeshNames": ["Scapula.002", "Descending part of trapezius muscle", "Levator scapulae.002", "Ascending part of trapezius muscle.002"]
+  },
+  {
+    "id": "protractie-retractie-scapulara",
+    "term": "Protracție scapulară / Retracție scapulară (Scapular Protraction / Retraction)",
+    "category": "miscari_articulare",
+    "definition": "Protracția (abducția scapulară) îndepărtează omoplații de coloană alunecându-i antero-lateral pe coaste; retracția (adducția scapulară) apropie marginile mediale ale omoplaților de coloană.",
+    "gymTranslation": "La bench press îți fixezi baza prin retracție scapulară („strânge omoplații pe bancă”, lucrată și la orice ramat cu romboizii și trapezul mijlociu). La flotări (push-up plus), împingerea suplimentară a spatelui sus la finalul repetării este protracție scapulară și activează dințatul anterior.",
+    "relatedMeshNames": ["Scapula.002", "Serratus anterior muscle", "Rhomboid major muscle", "Transverse part of trapezius muscle"]
+  },
+  {
+    "id": "rotatie-superioara-inferioara-scapula",
+    "term": "Rotație superioară / Rotație inferioară a scapulei (Upward / Downward Rotation)",
+    "category": "miscari_articulare",
+    "definition": "Pivotarea omoplatului pe torace: în rotația superioară cavitatea glenoidă se orientează în sus pentru a permite ridicarea brațului deasupra capului; în rotația inferioară glenoida revine spre jos.",
+    "gymTranslation": "Spre deosebire de bench press (unde ții omoplații blocați), la împinsul deasupra capului (overhead press) omoplații TREBUIE lăsați să facă rotație superioară (cuplu de forțe trapez + dințat anterior), altfel humerusul lovește acromionul!",
+    "relatedMeshNames": ["Scapula.002", "Serratus anterior muscle", "Descending part of trapezius muscle", "Ascending part of trapezius muscle.002"]
+  },
+  {
+    "id": "inclinare-laterala",
+    "term": "Înclinare laterală a trunchiului (Lateroflexio / Lateral Spinal Flexion)",
+    "category": "miscari_articulare",
+    "definition": "Mișcare a coloanei vertebrale în plan frontal (în jurul axei antero-posterioare) prin care trunchiul sau gâtul se îndoaie spre dreapta sau spre stânga.",
+    "gymTranslation": "La mersul fermierului cu o singură ganteră grea (suitcase carry), scopul tău este ANTI-înclinarea laterală: pătratul lombar și oblicii de pe partea opusă lucrează izometric ca să țină coloana perfect verticală.",
+    "relatedMeshNames": ["Quadratus lumborum muscle", "External abdominal oblique muscle", "Internal abdominal oblique muscle"]
+  },
+  {
+    "id": "rotatie-axiala-coloana",
+    "term": "Rotație axială vertebrală (Axial Spinal Rotation)",
+    "category": "miscari_articulare",
+    "definition": "Răsucirea segmentelor coloanei vertebrale în plan transvers în jurul axei longitudinale; este amplă la nivel cervical și toracic (~35°), dar foarte restrânsă la nivel lombar (~5° total).",
+    "gymTranslation": "Detaliu biomecanic vital în sală: coloana lombară NU este construită să se răsucească amplu! Rotația la woodchoppers sau golf trebuie să vină din coloana toracică și din șolduri, în timp ce lombara rămâne stabilă.",
+    "relatedMeshNames": ["Vertebra T12", "Vertebra L5", "Multifidus lumborum muscle", "External abdominal oblique muscle"]
+  },
+  {
+    "id": "opozitie-repozitie-police",
+    "term": "Opoziție / Repoziție a policelui (Oppositio / Repositio pollicis)",
+    "category": "miscari_articulare",
+    "definition": "Mișcare în articulația în șa carpometacarpiană a policelui prin care vârful degetului mare vine în contact cu pulpa celorlalte patru degete (opoziție) sau revine în planul palmei (repoziție).",
+    "gymTranslation": "Diferența dintre o priză sigură închisă la bench press (degetul mare în opoziție înfășurat peste bară și degete) și periculoasa „suicide grip / thumbless grip” unde bara poate aluneca direct pe stern.",
+    "relatedMeshNames": ["Oblique head of adductor pollicis", "Radius.002"]
+  },
+  {
+    "id": "deviatie-radiala-ulnara",
+    "term": "Deviație radială / Deviație ulnară (Radial / Ulnar Deviation)",
+    "category": "miscari_articulare",
+    "definition": "Mișcări ale articulației radiocarpiene (încheietura mâinii) în plan frontal: înclinarea mâinii spre degetul mare (pe partea radiusului) sau spre degetul mic (pe partea ulnei).",
+    "gymTranslation": "Motivul pentru care o bară EZ (curbată) nu îți mai provoacă dureri de încheieturi la flexii biceps sau skullcrushers: bara dreaptă forțează încheietura în supinație și deviație ulnară sub greutate, pe când bara EZ o lasă într-un unghi neutru natural.",
+    "relatedMeshNames": ["Radius.002", "Ulna.002", "Extensor carpi radialis longus.002", "Humeral head of extensor carpi ulnaris"]
+  },
+  {
+    "id": "nutatie-contranutatie",
+    "term": "Nutație / Contranutație sacro-iliacă (Nutatio / Contranutatio)",
+    "category": "miscari_articulare",
+    "definition": "Micromișcări (1°–4°) ale osului sacru față de oasele coxale: în nutație baza sacrului se înclină antero-inferior crescând stabilitatea articulară sub sarcină; în contranutație se înclină invers.",
+    "gymTranslation": "Mecanismul intern de „autoblocare” al bazinului când ridici o halteră grea la îndreptări (deadlift): nutația sacrului tensionează ligamentele sacro-iliace ca să poți transfera sute de kilograme din picioare spre coloană.",
+    "relatedMeshNames": ["Sacrum", "Hip bone.002", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "valgus-varus",
+    "term": "Valgus / Varus articular (Genu valgum / Genu varum)",
+    "category": "miscari_articulare",
+    "definition": "Deviații în plan frontal ale unui segment distal: în valgus articulația deviază medial iar segmentul distal lateral (genunchi în „X”); în varus articulația deviază lateral (picioare în „O”).",
+    "gymTranslation": "„Valgusul dinamic de genunchi” este eroarea #1 pe care o corectezi la genuflexiuni și aterizări: genunchii „fug” spre interior la ridicare din cauza slăbiciunii abductorilor și rotatorilor externi ai șoldului (fesierul mijlociu), punând în pericol ligamentul încrucișat anterior (LIA).",
+    "relatedMeshNames": ["Femur.002", "Tibia.002", "Gluteus medius muscle.002"]
+  },
+  {
+    "id": "origine-musculara",
+    "term": "Origine musculară (Origo / Muscle Origin)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Capătul de prindere osoasă al unui mușchi scheletic care rămâne, în mod convențional, punctul fix (de regulă mai proximal sau mai medial) în timpul contracției standard.",
+    "gymTranslation": "Ancora mușchiului: de exemplu, pectoralul mare își are originea pe claviculă, stern și coaste, iar când se scurtează trage brațul spre piept. Însă în exercițiile cu lanț închis (tracțiuni, flotări) rolurile se pot inversa și inserția devine punctul fix!",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Clavicular head of pectoralis major muscle", "Body of sternum", "Clavicle"]
+  },
+  {
+    "id": "insertie-musculara",
+    "term": "Inserție musculară (Insertio / Muscle Insertion)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Capătul de prindere al mușchiului pe segmentul osos mobil (de regulă mai distal), care se deplasează spre origine atunci când fibrele musculare se contractă concentric.",
+    "gymTranslation": "Detaliu practic de aur: bicepsul brahial nu se inserează pe humerus, ci pe tuberozitatea RADIUSULUI (osul mobil al antebrațului) — de aceea când răsucești gantera cu degetul mic în sus la finalul flexiei (supinație), simți un vârf de contracție mult mai intens!",
+    "relatedMeshNames": ["Long head of biceps brachii", "Short head of biceps brachii", "Radius.002"]
+  },
+  {
+    "id": "tendon-aponevroza",
+    "term": "Tendon și Aponevroză (Tendo & Aponeurosis)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Structuri de țesut conjunctiv fibros dens ordonat (colagen de tip I) care ancorează mușchiul pe periostul osului: tendonul are formă cilindrică/cordon, iar aponevroza are formă de lamă lată aplatizată.",
+    "gymTranslation": "Cablurile de oțel care transmit forța mușchiului către oase și stochează energie elastică (ex. tendonul lui Ahile la sărituri sau linia albă abdominală). Atenție: mușchii sunt puternic vascularizați și cresc în câteva săptămâni, dar tendoanele au vascularizație slabă și au nevoie de luni întregi ca să se îngroașe — de aceea creșterile bruște de greutate dau tendinopatii!",
+    "relatedMeshNames": ["Linea alba", "Intertubercular tendon sheath", "Epicranial aponeurosis"]
+  },
+  {
+    "id": "ligament",
+    "term": "Ligament (Ligamentum / Ligament)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Bandă de țesut conjunctiv fibros dens (colagen și fibre de elastină) care leagă un os de alt os, stabilizând pasiv articulația, ghidând mișcarea și limitând amplitudinile excesive.",
+    "gymTranslation": "Nu confunda la examen: TENDONUL leagă mușchi de os (produce mișcare), LIGAMENTUL leagă os de os (oprește articulația să nu sară din loc, ex. ligamentele încrucișate la genunchi). Nu vrem niciodată să „întindem” plastic ligamentele prin stretching forțat, ci să întărim mușchii care le protejează!",
+    "relatedMeshNames": ["Femur.002", "Tibia.002", "Patella"]
+  },
+  {
+    "id": "fascie-miofascie",
+    "term": "Fascie și Epimisium (Fascia / Myofascial Network)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Rețea tridimensională continuă de țesut conjunctiv colagenic (endomisium în jurul fibrei, perimisium în jurul fasciculului, epimisium și fascie profundă în jurul mușchiului) bogată în mecanoreceptori.",
+    "gymTranslation": "„Costumul de neopren” intern care învelește și conectează lanțurile musculare (ex. fascia toraco-lombară în care se ancorează marele dorsal și fesierul opus). Când folosești foam roller-ul, nu „spargi noduri din fascie” mecanic (ar necesita sute de kg forță!), ci stimulezi receptorii nervoși din fascie să reducă tonusul muscular și senzația de rigiditate.",
+    "relatedMeshNames": ["Latissimus dorsi muscle.002", "Gluteus maximus muscle.002", "Transversus abdominis muscle"]
+  },
+  {
+    "id": "cartilaj-articular-hialin",
+    "term": "Cartilaj articular hialin (Cartilago articularis / Hyaline Articular Cartilage)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Țesut conjunctiv neted, avascular și aneural (fără vase de sânge și nervi), bogat în colagen tip II și proteoglicani, care acoperă capetele osoase în articulațiile sinoviale reducând frecarea.",
+    "gymTranslation": "Deoarece cartilajul NU are vase de sânge, el se hrănește ca un burete prin „pomparea” lichidului sinovial la comprimare și decomprimare! Exact de aceea cele 5–10 minute de încălzire articulară ciclică înainte de seturile grele lubrifiază și îngroașă temporar stratul protector al cartilajului.",
+    "relatedMeshNames": ["Costal cartilage of fifth rib", "Femur.002", "Patella"]
+  },
+  {
+    "id": "fibrocartilaj-menisc-disc",
+    "term": "Fibrocartilaj: Menisc și Disc intervertebral (Meniscus & Intervertebral Disc)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Țesut cartilaginos dens în fibre de colagen tip I specializat în absorbția șocurilor și congruența articulară: alcătuiește meniscurile genunchiului, simfiza pubiană și inelul fibros al discurilor intervertebrale.",
+    "gymTranslation": "Amortizoarele de șoc ale corpului: discul intervertebral are un nucleu gelatinos la mijloc și inele fibroase împrejur. Dacă ridici greutăți mari de jos cu lombara rotunjită (flexie + compresie), nucleul este împins posterior spre inelul fibros — mecanismul clasic al herniei de disc.",
+    "relatedMeshNames": ["Vertebra L4", "Vertebra L5", "Sacrum", "Tibia.002"]
+  },
+  {
+    "id": "articulatie-sinoviala-diartroza",
+    "term": "Articulație sinovială / Diartroză (Junctura synovialis / Diarthrosis)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Articulație liber mobilă caracterizată prin capsulă articulară fibroasă, membrană sinovială secretantă de lichid sinovial lubrifiant, cavitate articulară și suprafețe acoperite cu cartilaj hialin.",
+    "gymTranslation": "Toate articulațiile majore pe care le miști în sală: unele sunt „bilă-în-cupă” cu mobilitate maximă în 3 plane dar stabilitate mai mică (umărul, șoldul), iar altele sunt „balamale” cu un singur plan principal de mișcare (cotul, glezna).",
+    "relatedMeshNames": ["Humerus.002", "Scapula.002", "Femur.002", "Hip bone.002"]
+  },
+  {
+    "id": "bursa-sinoviala",
+    "term": "Bursă sinovială (Bursa synovialis)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Săculeț aplatizat căptușit cu membrană sinovială și plin cu o peliculă de lichid sinovial, interpus între os și tendon, mușchi sau piele pentru a elimina frecarea mecanică.",
+    "gymTranslation": "„Pernuța cu gel” antifrecare: bursa subacromială din umăr protejează tendonul supraspinos când ridici brațul. Dacă faci săptămâni la rând împinsuri cu tehnică deficitară și omoplații căzuți în față, această bursă se comprimă și se inflamează (bursită subacromială).",
+    "relatedMeshNames": ["Subacromial bursa", "Subdeltoid bursa", "Suprapatellar bursa", "Subtendinous calcaneal bursa"]
+  },
+  {
+    "id": "sarcomer",
+    "term": "Sarcomer (Sarcomerum / Sarcomere)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Unitatea structurală și funcțională contractilă elementară a fibrei musculare striate, delimitată de două membrane Z succesive (~2,0–2,2 µm lungime optimă în repaus).",
+    "gymTranslation": "Motorul microscopic al mușchiului: milioane de sarcomere înșirate în serie scurtează mușchiul. La o întindere moderată (lungime optimă), punțile dintre miozină și actină au suprapunere maximă și produci cea mai mare forță; dacă mușchiul e prea scurtat sau hiper-întins la extrem, forța activă scade.",
+    "relatedMeshNames": ["Vastus lateralis muscle", "Sternocostal head of pectoralis major muscle.006"]
+  },
+  {
+    "id": "miofibrile-actina-miozina",
+    "term": "Miofibrile: Actină și Miozină (Myofibrillae — Actin, Myosin & Titin)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Organite cilindrice contractile din fibra musculară alcătuite din miofilamente subțiri de actină (cu troponină și tropomiozină), miofilamente groase de miozină și filamente elastice gigant de titină.",
+    "gymTranslation": "Gândește-te la miozină ca la o echipă de vâslași care prind frânghia de actină și trag de ea consumând ATP (teoria filamentelor glisante). Titina este „arcul molecular” care oferă tensiune pasivă și semnalizează hipertrofia atunci când lucrezi mușchiul la lungimi mari (stretched position)!",
+    "relatedMeshNames": ["Long head of biceps brachii", "Long head of triceps brachii"]
+  },
+  {
+    "id": "fibre-musculare-tip-i-si-ii",
+    "term": "Fibre musculare Tip I (lente) vs. Tip IIa și IIx (rapide) (Slow- vs. Fast-Twitch Fibers)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Clasificare histochimică: fibrele Tip I (roșii, bogate în mitocondrii și mioglobină) sunt foarte rezistente la oboseală dar dezvoltă forță mică; fibrele Tip IIa (oxidativ-glicolitice) și Tip IIx (glicolitice pure) generează forță și viteză mari, dar obosesc rapid.",
+    "gymTranslation": "Solearul din gambă are ~80% fibre Tip I (de aceea merge toată ziua fără să obosească), pe când tricepsul sau femuralii au o pondere mare de fibre Tip II (explozive, cu cel mai mare potențial de creștere în volum la greutăți mari sau seturi duse aproape de eșec).",
+    "relatedMeshNames": ["Soleus muscle", "Lateral head of triceps brachii", "Long head of biceps femoris"]
+  },
+  {
+    "id": "agonist-motor-primar",
+    "term": "Agonist sau Motor primar (Prime Mover / Agonist)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Mușchiul sau grupul muscular principal care generează direct cuplul biomecanic responsabil de realizarea unei mișcări articulare date.",
+    "gymTranslation": "„Vedeta” exercițiului: la împinsul din culcat pe bancă (bench press), agonistul principal la nivelul umărului este pectoralul mare; la tracțiuni, agonistul este marele dorsal.",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Latissimus dorsi muscle.002"]
+  },
+  {
+    "id": "antagonist",
+    "term": "Antagonist (Antagonist Muscle)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Mușchiul situat de regulă pe fața opusă a articulației față de agonist, care are acțiune anatomică opusă și se relaxează controlat (inhibiție reciprocă) sau frânează mișcarea pe final.",
+    "gymTranslation": "Perechile în oglindă pe care se bazează „superset-urile antagoniste” (economisesc timp și cresc performanța): biceps ↔ triceps la cot, cvadriceps ↔ ischiogambieri la genunchi, piept ↔ spate superior (ramat).",
+    "relatedMeshNames": ["Long head of biceps brachii", "Long head of triceps brachii", "Rectus femoris muscle", "Semitendinosus muscle"]
+  },
+  {
+    "id": "sinergist",
+    "term": "Sinergist (Synergist Muscle)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Mușchi care asistă motorul primar (agonistul) în execuția mișcării sau anulează o componentă secundară nedorită a forței agonistului.",
+    "gymTranslation": "„Ajutoarele” din exercițiile compuse: la bench press, deltoidul anterior și tricepsul sunt sinergiști ai pectoralului mare; la tracțiuni, bicepsul, brahialul și brahioradialul sunt sinergiști ai marelui dorsal.",
+    "relatedMeshNames": ["Clavicular part of deltoid muscle", "Medial head of triceps brachii", "Brachialis muscle.002", "Brachioradialis muscle.002"]
+  },
+  {
+    "id": "stabilizator-fixator",
+    "term": "Stabilizator și Fixator (Stabilizer / Fixator)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Mușchi care se contractă predominant izometric pentru a imobiliza osul de origine al agonistului sau pentru a menține centrarea articulară pe parcursul mișcării.",
+    "gymTranslation": "Nu poți trage cu tunul dintr-o barcă gonflabilă: la ramatul din aplecat cu bara, erectorii spinali și abdomenul sunt stabilizatori ai coloanei, iar coafa rotatorilor stabilizează capul humeral în umăr în timpul oricărui împins.",
+    "relatedMeshNames": ["Transversus abdominis muscle", "Multifidus lumborum muscle", "Supraspinatus muscle.002", "Infraspinatus muscle.002"]
+  },
+  {
+    "id": "muschi-mono-vs-biarticular",
+    "term": "Mușchi monoarticular vs. biarticular (Uniarticular vs. Biarticular Muscle)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Mușchiul monoarticular traversează o singură articulație (ex. brahialul, vastul lateral, solearul), pe când mușchiul biarticular traversează două articulații și acționează asupra ambelor (ex. dreptul femural, ischiogambierii, gastrocnemianul, capul lung al bicepsului/tricepsului).",
+    "gymTranslation": "Secretul selecției inteligente de exerciții: dreptul femural traversează ȘI șoldul, ȘI genunchiul — la genuflexiune el se scurtează la un capăt și se întinde la celălalt, deci nu este stimulat optim; ca să îl crești la maximum ai nevoie și de extensii la aparat (leg extension) cu spătarul lăsat ușor pe spate!",
+    "relatedMeshNames": ["Rectus femoris muscle", "Vastus lateralis muscle", "Long head of triceps brachii", "Medial head of gastrocnemius"]
+  },
+  {
+    "id": "coafa-rotatorilor",
+    "term": "Coafa (manșeta) rotatorilor — SITS (Rotator Cuff Muscles)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Grupul celor patru mușchi scapulo-humerali profunzi — Supraspinos (abducție inițială), Infraspinos și Rotund mic (rotație externă), Subscapular (rotație internă) — ale căror tendoane fuzionează cu capsula umărului pentru centrare dinamică.",
+    "gymTranslation": "„Garda de corp” a umărului tău: deltoidul trage humerusul în sus, iar coafa rotatorilor îl ține presat și centrat în cupa omoplatului. Dacă sari peste munca pentru rotatorii externi (face pulls, rotații externe) dar împingi sute de kg la piept, dezechilibrul duce direct la dureri de umăr.",
+    "relatedMeshNames": ["Supraspinatus muscle.002", "Infraspinatus muscle.002", "Teres minor muscle.002", "Subscapularis muscle.002"]
+  },
+  {
+    "id": "cilindrul-core-pressione-intraabdominala",
+    "term": "Cilindrul Core și Presiunea Intra-Abdominală — PIA (Core Cylinder & Bracing)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Unitate funcțională tridimensională delimitată superior de diafragmă, inferior de planșeul pelvin, antero-lateral de transversul abdominal și oblici și posterior de multifizi/erectori, care rigidizează coloana lombară prin creșterea presiunii intra-abdominale.",
+    "gymTranslation": "„Bracing-ul” nu înseamnă să îți sugi burta (hollowing), ci să inspiri 360° în abdomen/flancuri și să încordezi peretele abdominal ca și cum ai urma să primești o lovitură în stomac — transformând trunchiul într-un cilindru presurizat indestructibil sub bara de squat sau deadlift.",
+    "relatedMeshNames": ["Diaphragm", "Transversus abdominis muscle", "Internal abdominal oblique muscle", "Multifidus lumborum muscle"]
+  },
+  {
+    "id": "cifoza-lordoza-scolioza",
+    "term": "Curburi vertebrale: Lordoză, Cifoză și Scolioză (Lordosis, Kyphosis, Scoliosis)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "În plan sagital, coloana sănătoasă are 4 curburi fiziologice: două lordoze (concavitate posterioară: cervicală și lombară) și două cifoze (convexitate posterioară: toracică și sacro-coccigiană). Hipercifoza/hiperlordoza sunt accentuări patologice în plan sagital, iar scolioza este o deviație în plan frontal însoțită de rotație vertebrală.",
+    "gymTranslation": "Atenție la capcana de la examenul ANC: „cifoza” și „lordoza” normale NU sunt boli, ci arcurile elastice naturale ale coloanei (cresc rezistența axială de ~10 ori față de o coloană dreaptă!). Doar exagerarea lor („hipercifoză” de birou / „hiperlordoză”) sau deviația în „S/C” văzută din spate (scolioză) sunt deviații posturale.",
+    "relatedMeshNames": ["Vertebra C7", "Vertebra T12", "Vertebra L3", "Sacrum"]
+  },
+  {
+    "id": "osteoblast-osteocit-osteoclast",
+    "term": "Remodelare osoasă și Legea lui Wolff (Osteoblasts, Osteoclasts & Wolff's Law)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "Osteocitele detectează stresul mecanic, osteoblastele sintetizează matrice osoasă nouă, iar osteoclastele rezorb osul vechi. Conform Legii lui Wolff, osul se remodelează și își crește densitatea minerală de-a lungul liniilor de forță mecanică la care este supus.",
+    "gymTranslation": "Explicația științifică pentru care antrenamentul cu greutăți este cel mai puternic medicament anti-osteoporoză: tracțiunea tendoanelor și compresia axială controlează osteoblastele să depună calciu și colagen exact acolo unde osul este solicitat.",
+    "relatedMeshNames": ["Femur.002", "Vertebra L3", "Hip bone.002"]
+  },
+  {
+    "id": "unghi-penatie",
+    "term": "Arhitectură musculară: Fusiform vs. Penat (Fusiform vs. Pennate Architecture)",
+    "category": "anatomie_musculo_scheletala",
+    "definition": "În mușchii fusiformi (ex. biceps, croitor) fibrele sunt paralele cu axul de tracțiune, favorizând viteza și amplitudinea; în mușchii penați (uni-, bi- sau multipenați, ex. drept femural, deltoid acromial) fibrele se inserează oblic pe tendon (unghi de penație), împachetând mai multe fibre pe secțiune fiziologică pentru forță maximă.",
+    "gymTranslation": "De aceea deltoidul mijlociu (multipenat) și cvadricepsul pot genera forțe uriașe pe distanțe scurte, în timp ce bicepsul și croitorul (fusiformi) sunt rapizi și se scurtează pe o cursă lungă.",
+    "relatedMeshNames": ["Sartorius muscle", "Acromial part of deltoid muscle", "Rectus femoris muscle"]
+  },
+  {
+    "id": "atp-adenozin-trifosfat",
+    "term": "ATP — Adenozin trifosfat (Adenosine Triphosphate)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Nucleotidul macroergic universal al celulei; hidroliza legăturii fosfat terminale (ATP → ADP + Pi + H+) catalizată de miozin-ATP-ază eliberează energia chimică direct utilizată pentru detașarea și rearmarea punților transversale acto-miozinice.",
+    "gymTranslation": "Singura „monedă cash” pe care mușchiul o acceptă ca să se contracte! Carbohidrații, grăsimile și creatina nu mișcă direct haltera — toate trei sunt doar metode prin care celula reîncarcă bateria de ATP, pentru că rezerva de ATP liber din mușchi ajunge doar pentru ~2 secunde de efort maximal.",
+    "relatedMeshNames": ["Vastus lateralis muscle", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "fosfocreatina-sistem-atp-cp",
+    "term": "Fosfocreatină și Sistemul fosfagen ATP-CP (Phosphocreatine / Alactic Anaerobic System)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Cale metabolică anaerobă alactică din sarcoplasmă în care enzima creatin-kinază (CK) transferă instantaneu gruparea fosfat de pe fosfocreatină (PCr) pe ADP pentru a resintetiza ATP, dominând eforturile maximale de 0–10/15 secunde.",
+    "gymTranslation": "Turbo-ul tău pentru un 1RM la squat, un set greu de 3–5 repetări sau un sprint de 60 m! De aceea suplimentarea cu 3–5 g/zi creatină monohidrat funcționează atât de bine: mărește depozitul intramuscular de fosfocreatină cu ~20% și îți dă 1–2 repetări în plus la seturile grele. Reîncărcarea PCr cere ~2–3 minute de pauză (85–95% refacere)!",
+    "relatedMeshNames": ["Gluteus maximus muscle.002", "Vastus lateralis muscle", "Sternocostal head of pectoralis major muscle.006"]
+  },
+  {
+    "id": "glicoliza-anaeroba-aeroba",
+    "term": "Glicoliză anaerobă (rapidă) vs. aerobă (lentă) (Anaerobic & Aerobic Glycolysis)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Secvență de 10 reacții enzimatice în citosol (enzima limitantă de viteză: fosfofructokinaza — PFK) care degradează o moleculă de glucoză (2 ATP net) sau o unitate glucozil din glicogen (3 ATP net) în 2 molecule de piruvat, reduse ulterior fie la lactat (glicoliză rapidă), fie oxidate în mitocondrie (glicoliză lentă).",
+    "gymTranslation": "Motorul principal al hipertrofiei clasice în sală! Orice set intens care durează între 20 și 90 de secunde (8–15 repetări controlate, drop-set-uri, circuite HIIT) merge masiv pe glicoliză rapidă și consumă glicogenul din mușchi.",
+    "relatedMeshNames": ["Rectus femoris muscle", "Sternocostal head of pectoralis major muscle.006", "Latissimus dorsi muscle.002"]
+  },
+  {
+    "id": "lactat-vs-acid-lactic",
+    "term": "Lactat vs. „Acid lactic” și Ionii H+ (Lactate Shuttle vs. Metabolic Acidosis)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "La pH-ul fiziologic (~7,0–7,4), în mușchi nu există „acid lactic” nedisociat, ci anionul lactat. Conversia piruvatului în lactat (prin lactat-dehidrogenază — LDH) consumă un proton H+ și regenerează NAD+, tamponând temporar acidoza și servind drept combustibil oxidativ pentru inimă și fibrele Tip I.",
+    "gymTranslation": "Demontează mitul #1 din vestiare: lactatul NU este un „gunoi toxic” și NU provoacă febra musculară de a doua zi (lactatul dispare din sânge în 30–60 minute după antrenament)! „Arsura” pe care o simți la repetarea 15 vine de la acumularea ionilor de hidrogen (H+ / scăderea pH-ului) rezultați din hidroliza masivă de ATP, iar lactatul este de fapt pompierul și combustibilul de reciclare!",
+    "relatedMeshNames": ["Vastus medialis muscle", "Vastus lateralis muscle"]
+  },
+  {
+    "id": "glicogen-muscular-hepatic",
+    "term": "Glicogen muscular și hepatic (Muscle & Liver Glycogen)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Polizaharid ramificat de stocare a glucozei (~300–500 g în musculatura scheletică și ~80–110 g în ficat), fiecare gram de glicogen legând osmotic aproximativ 3–4 g de apă intracelulară.",
+    "gymTranslation": "Rezervorul de benzină premium pentru antrenamente intense + explicația științifică pentru două fenomene din sală: (1) de ce mușchii par „plați” și pierzi 1,5–2 kg de apă în primele 4 zile de dietă keto/low-carb și (2) de ce glicogenul din bicepși poate fi folosit DOAR de bicepși (mușchiul nu are enzima glucozo-6-fosfatază ca să cedeze glucoză în sânge, doar ficatul poate!).",
+    "relatedMeshNames": ["Long head of biceps brachii", "Rectus femoris muscle"]
+  },
+  {
+    "id": "ciclul-krebs",
+    "term": "Ciclul Krebs / Ciclul acidului citric (Citric Acid Cycle / TCA Cycle)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Ciclu metabolic din matricea mitocondrială în care Acetil-CoA (provenită din piruvat, acizi grași sau aminoacizi) se condensează cu oxaloacetatul, generând echivalenți reducători (NADH și FADH2), GTP/ATP și CO2 eliminat prin respirație.",
+    "gymTranslation": "Centrala de procesare din mitocondrie: aici se întâlnesc și carbohidrații, și grăsimile arse în timpul cardio-ului sau între seturile de forță, pregătind electronii pentru producția masivă de ATP cu oxigen.",
+    "relatedMeshNames": ["Diaphragm", "Soleus muscle"]
+  },
+  {
+    "id": "fosforilare-oxidativa",
+    "term": "Fosforilare oxidativă și Lanțul transportor de electroni (Oxidative Phosphorylation & ETC)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Proces aerob situat pe membrana mitocondrială internă prin care NADH și FADH2 cedează electroni către oxigenul molecular (acceptorul final care formează apă), iar gradientul de protoni acționează ATP-sintaza (~30–32 ATP per moleculă de glucoză).",
+    "gymTranslation": "Deși e mai lent decât ATP-CP și glicoliza, sistemul oxidativ este un generator nuclear de anduranță: nu doar că îți susține alergarea sau bicicleta de 45 de minute, dar este EXACT sistemul care îți reîncarcă fosfocreatina în pauzele de 2 minute dintre seturile de genuflexiuni (de aceea un cardio bun te ajută să te recuperezi mai repede între seturile de sală!).",
+    "relatedMeshNames": ["Diaphragm", "Soleus muscle", "Medial head of gastrocnemius"]
+  },
+  {
+    "id": "beta-oxidare-lipoliza",
+    "term": "Lipoliză și Beta-oxidare mitocondrială (Lipolysis & Beta-Oxidation)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Lipoliza scindează trigliceridele adipoase în glicerol și acizi grași liberi; transportați în mitocondrie prin naveta carnitinei (CPT-I), acizii grași sunt secționați ciclic prin beta-oxidare în unități de Acetil-CoA (~106 ATP pentru o moleculă de palmitat).",
+    "gymTranslation": "Atenție la nuanța de nutriție și slăbire: LIPOLIZA doar eliberează grăsimea din celulă în sânge, dar dacă nu există deficit caloric ca să fie arsă în mitocondrii prin BETA-OXIDARE, ea se depune la loc! Procentual arzi cea mai multă grăsime la efort moderat (Zona 2, ~60–65% VO2max), dar slăbirea pe 24 h depinde de bilanțul energetic total.",
+    "relatedMeshNames": ["Soleus muscle", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "gluconeogeneza-ciclul-cori",
+    "term": "Gluconeogeneză și Ciclul Cori (Gluconeogenesis & Cori Cycle)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Sinteza hepatică de glucoză nouă din precursori neglucidici: lactat provenit din mușchi (Ciclul Cori), glicerol (din lipoliză) și aminoacizi glucogenici (în special alanină).",
+    "gymTranslation": "Sistemul de reciclare ficat–mușchi: lactatul produs de coapse la un set greu de presă ajunge prin sânge la ficat, unde este transformat înapoi în glucoză proaspătă (Ciclul Cori) și retrimis spre mușchi și creier.",
+    "relatedMeshNames": ["Vastus lateralis muscle", "Rectus femoris muscle"]
+  },
+  {
+    "id": "vo2max-consum-maxim-oxigen",
+    "term": "VO2max — Consumul maxim de oxigen (Maximal Oxygen Uptake)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Volumul maxim de oxigen pe care organismul îl poate prelua, transporta și utiliza la nivel celular într-un minut de efort maximal, exprimat relativ în ml/kg/min conform ecuației lui Fick: VO2max = Debit cardiac maxim × Diferența arterio-venoasă de O2.",
+    "gymTranslation": "„Cilindreea motorului” tău aerob și unul dintre cei mai puternici predictori clinici ai longevității! Un sedentar are ~30–35 ml/kg/min, un practicant fit de sală ~45–52 ml/kg/min, iar un alergător/ciclist de elită peste 75–85 ml/kg/min.",
+    "relatedMeshNames": ["Diaphragm", "Rectus femoris muscle"]
+  },
+  {
+    "id": "prag-lactat-lt1-lt2",
+    "term": "Pragul lactat și ventilator: LT1/VT1 și LT2/OBLA (Lactate & Ventilatory Thresholds)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "LT1 (~2 mmol/L) marchează prima creștere a lactatului peste nivelul bazal; LT2 / MLSS / OBLA (~4 mmol/L) reprezintă intensitatea maximă la care rata de apariție a lactatului în sânge egalează rata maximă de eliminare — peste acest prag acidoza crește exponențial.",
+    "gymTranslation": "Testul vorbirii pe banda de alergare: sub primul prag (VT1 / Zona 2) poți purta o conversație în propoziții complete; la al doilea prag (LT2/VT2) gâfâi puternic, poți rosti doar 1–2 cuvinte și știi că mai reziști la acel ritm doar câteva zeci de minute.",
+    "relatedMeshNames": ["Diaphragm", "Medial head of gastrocnemius", "Soleus muscle"]
+  },
+  {
+    "id": "epoc-datoria-de-oxigen",
+    "term": "EPOC — Consumul excesiv de oxigen post-efort (Excess Post-Exercise Oxygen Consumption)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Volumul suplimentar de oxigen consumat peste nivelul de repaus după încetarea efortului, necesar pentru resinteza ATP-CP, reoxigenarea mioglobinei (faza rapidă), termoreglare, oxidarea/conversia lactatului și repararea tisulară (faza lentă).",
+    "gymTranslation": "Celebrul „afterburn effect” după un antrenament greu de picioare sau HIIT: da, corpul continuă să ardă calorii suplimentare câteva ore după ce ai ieșit din sală ca să își readucă temperatura, hormonii și fosfocreatina la normal, însă valoarea reală este modestă (~6–15% din caloriile sesiunii, nu „500 kcal gratis” cum promit reclamele).",
+    "relatedMeshNames": ["Diaphragm", "Gluteus maximus muscle.002", "Rectus femoris muscle"]
+  },
+  {
+    "id": "unitate-motorie",
+    "term": "Unitate motorie (Motor Unit)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Unitatea funcțională neuromusculară formată dintr-un singur motoneuron alfa din coarnele anterioare ale măduvei spinării împreună cu toate fibrele musculare scheletice pe care le inervează (legea „totul sau nimic”).",
+    "gymTranslation": "Când „creierul aprinde întrerupătorul” unui motoneuron, TOATE fibrele conectate la el se contractă 100%. La mușchii ochiului o unitate motorie are 5–10 fibre pentru precizie milimetrică; la cvadriceps sau fesier o singură unitate motorie comandă 1.000–2.000 de fibre pentru forță brută!",
+    "relatedMeshNames": ["Lateral rectus muscle", "Vastus lateralis muscle", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "principiul-marimii-henneman",
+    "term": "Principiul mărimii al lui Henneman (Henneman's Size Principle)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Lege neurofiziologică conform căreia unitățile motorii sunt recrutate în ordine strict crescătoare a dimensiunii motoneuronului și a pragului de excitabilitate: mai întâi unitățile mici lente (Tip I), apoi, pe măsură ce forța cerută sau oboseala crește, unitățile mari de prag înalt (Tip IIa și IIx).",
+    "gymTranslation": "Explicația supremă pentru care poți face hipertrofie și cu 6 repetări grele (85% 1RM), și cu 15–20 repetări ușoare DUSE APROAPE DE EȘEC (RIR 0–2): la greutate mare unitățile de prag înalt (Tip II) intră de la prima repetare; la greutate mică ele intră abia la ultimele 4–5 repetări când fibrele lente au obosit!",
+    "relatedMeshNames": ["Soleus muscle", "Vastus lateralis muscle", "Sternocostal head of pectoralis major muscle.006"]
+  },
+  {
+    "id": "frecventa-descarcare-rate-coding",
+    "term": "Codarea frecvenței impulsurilor (Rate Coding)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Mecanismul prin care sistemul nervos central crește forța și viteza de dezvoltare a forței (RFD) după recrutarea unităților motorii, mărind frecvența potențialelor de acțiune (Hz) până la fuziunea contracției în tetanos complet.",
+    "gymTranslation": "Motivul pentru care un powerlifter de 75 kg poate ridica mult mai mult decât un culturist de 90 kg în primele săptămâni de program de forță: nu doar masa musculară contează, ci și cât de „rapid trage la foc automat” sistemul nervos în fibrele deja existente!",
+    "relatedMeshNames": ["Lateral head of triceps brachii", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "fus-neuromuscular-reflex-miotatic",
+    "term": "Fus neuromuscular și Reflexul miotatic (Muscle Spindle & Stretch Reflex)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Proprioceptor situat în paralel cu fibrele musculare extrafusale care detectează amplitudinea și viteza de alungire a mușchiului, declanșând reflexul miotatic (contracția reflexă de protecție a aceluiași mușchi).",
+    "gymTranslation": "Dacă faci stretching prin balansări bruște („arcuiri” necontrolate), fusul neuromuscular crede că mușchiul e pe cale să se rupă și îl contractă reflex împotriva ta! În schimb, pe fundul unei genuflexiuni dinamice, acest reflex miotatic se adaugă energiei elastice și te ajută să ieși „din groapă” (bounce controlat).",
+    "relatedMeshNames": ["Long head of biceps femoris", "Rectus femoris muscle"]
+  },
+  {
+    "id": "organ-tendinos-golgi",
+    "term": "Organul tendinos Golgi și Inhibiția autogenă (Golgi Tendon Organ — GTO)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Proprioceptor încapsulat situat în serie la joncțiunea mio-tendinoasă care monitorizează tensiunea mecanică din tendon; la tensiuni excesive declanșează relaxarea reflexă a agonistului (inhibiție autogenă).",
+    "gymTranslation": "„Siguranța electrică” din tendon și baza stretchingului PNF (contract–relax): când ții o contracție izometrică de 6–10 secunde înainte de a întinde femuralii, stimularea GTO și toleranța la întindere îți permit imediat după relaxare să câștigi câțiva centimetri buni de mobilitate.",
+    "relatedMeshNames": ["Semitendinosus muscle", "Semimembranosus muscle", "Intertubercular tendon sheath"]
+  },
+  {
+    "id": "hipertrofie-miofibrilara-vs-sarcoplasmatica",
+    "term": "Hipertrofie miofibrilară vs. sarcoplasmatică (Myofibrillar vs. Sarcoplasmic Hypertrophy)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Creșterea ariei secțiunii transversale a fibrei musculare prin adăugarea de noi proteine contractile actină–miozină în paralel (miofibrilară, dominantă pentru forță) și prin expansiunea volumului fluidului necontractil, glicogenului și enzimelor metabolice (sarcoplasmatică).",
+    "gymTranslation": "În realitate nu există un buton separat „100% doar una sau cealaltă”, dar antrenamentele grele (3–8 rep, 80–90% 1RM) maximizează densitatea miofibrilară și forța densă, pe când volumul mare cu repetări medii-mari (10–20 rep) adaugă pe lângă miofibrile și o capacitate superioară de stocare a glicogenului și apei intracelulare (aspectul „plin”).",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Long head of biceps brachii", "Vastus lateralis muscle"]
+  },
+  {
+    "id": "celule-satelit-mionuclei",
+    "term": "Celule satelit și „Memoria musculară” mionucleară (Satellite Cells & Myonuclear Domain)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Celule stem miogenice situate între sarcolemă și lamina bazală; activate de tensiunea mecanică și microleziuni, ele proliferează și donează nuclei noi fibrei musculare (care este multinucleată) pentru a susține sinteza proteică pe un volum citoplasmatic mai mare.",
+    "gymTranslation": "Secretul real al „memoriei musculare”: dacă te-ai antrenat 5 ani și faci o pauză de 6 luni, fibra se subțiază, dar mionucleii câștigați prin celulele satelit RĂMÂN mult timp în fibră — când revii în sală, refaci masa musculară de 3 ori mai repede decât un începător!",
+    "relatedMeshNames": ["Long head of biceps brachii", "Rectus femoris muscle"]
+  },
+  {
+    "id": "debit-cardiac-volum-bataie",
+    "term": "Debit cardiac și Volum-bătaie (Cardiac Output Q = SV × HR)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Debitul cardiac (Q, în L/min) este volumul de sânge pompat de ventriculul stâng într-un minut, egal cu produsul dintre frecvența cardiacă (HR, bătăi/min) și volumul-bătaie sistolic (SV, ml/bătaie); crește de la ~5 L/min în repaus la 20–35 L/min în efort maximal.",
+    "gymTranslation": "De ce o persoană antrenată aerob are pulsul de repaus 50–55 bpm față de 78 bpm la un sedentar? Pentru că inima ei s-a adaptat (hipertrofie ventriculară excentrică benignă) și pompează mult mai mult sânge la fiecare bătaie (volum-bătaie mare), deci nu mai trebuie să bată des în repaus!",
+    "relatedMeshNames": ["Body of sternum", "Fifth rib", "Diaphragm"]
+  },
+  {
+    "id": "manevra-valsalva-tensiune-arteriala",
+    "term": "Manevra Valsalva și Răspunsul presor (Valsalva Maneuver)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Expir forțat cu glota închisă care crește abrupt presiunea intratoracică și intra-abdominală pentru stabilizarea coloanei, dar comprimă venele cave, urmat de un vârf acut al tensiunii arteriale sistolice (peste 250–300 mmHg sub sarcini maximale) și risc de sincopă.",
+    "gymTranslation": "E excelentă pentru un powerlifter sănătos la un 1RM de squat, dar ESTE STRICT INTERZISĂ clienților hipertensivi, vârstnici, cardiaci sau femeilor însărcinate! Cu ei folosești regula de aur ANC: „Expiră continuu pe faza grea a ridicării (efort), nu ține respirația blocată!”.",
+    "relatedMeshNames": ["Diaphragm", "Transversus abdominis muscle"]
+  },
+  {
+    "id": "doms-febra-musculara",
+    "term": "DOMS — Febra musculară cu debut întârziat (Delayed Onset Muscle Soreness)",
+    "category": "fiziologie_si_metabolism",
+    "definition": "Sensibilitate dureroasă și rigiditate musculară care apare la 12–24 ore post-efort (cu vârf la 24–72 ore), cauzată de microtraumatismele mecanice ale liniilor Z sarcomerice (mai ales în contracții excentrice sau la exerciții noi) și de cascada inflamatorie locală ce sensibilizează nociceptorii.",
+    "gymTranslation": "Nu vine de la „acidul lactic” și NU este un indicator obligatoriu că antrenamentul a fost eficient! Ai febră mare când schimbi exercițiile sau accentuezi coborârea lentă în întindere (ex. îndreptări românești), dar după 2–3 săptămâni pe același program DOMS scade masiv (repeated bout effect), în timp ce mușchiul crește excelent!",
+    "relatedMeshNames": ["Long head of biceps femoris", "Sternocostal head of pectoralis major muscle.006"]
+  },
+  {
+    "id": "brat-al-momentului",
+    "term": "Brațul momentului / Brațul forței și rezistenței (Moment Arm)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Distanța perpendiculară (cea mai scurtă) dintre centrul de rotație al articulației (punctul de sprijin) și linia de acțiune a vectorului forței (gravitația la gantere sau cablul aparatului, respectiv linia de tracțiune a tendonului).",
+    "gymTranslation": "La flexia cu gantera în picioare, gantera cântărește tot 15 kg de jos până sus, dar unde e cel mai greu? Fix la mijloc (cot la 90°), pentru că acolo distanța orizontală dintre cot și ganteră (brațul momentului extern) este MAXIMĂ, iar jos și sus lângă umăr devine aproape zero!",
+    "relatedMeshNames": ["Long head of biceps brachii", "Humerus.002", "Radius.002"]
+  },
+  {
+    "id": "cuplu-de-forte-moment-articular",
+    "term": "Moment al forței (Torque) și Cuplu de forțe (Joint Torque & Force Couple)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Momentul forței (M = F × d, în N·m) este efectul rotator al unei forțe în jurul unei articulații. Un cuplu de forțe reprezintă doi sau mai mulți mușchi care trag în direcții liniare diferite, dar produc rotația aceluiași os în același sens.",
+    "gymTranslation": "Două aplicații directe: (1) dacă la îndreptări lași bara să plece la 10 cm în fața tibiilor, ai mărit brațul `d` și ai crescut enorm momentul de forfecare pe lombară; (2) trapezul superior, trapezul inferior și dințatul anterior formează un „cuplu de forțe” care rotește omoplatul în sus când împingi deasupra capului.",
+    "relatedMeshNames": ["Scapula.002", "Serratus anterior muscle", "Descending part of trapezius muscle", "Ascending part of trapezius muscle.002"]
+  },
+  {
+    "id": "parghii-biomecanice-i-ii-iii",
+    "term": "Pârghii osoase de gradul I, II și III (First-, Second-, and Third-Class Levers)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Sisteme mecanice os–articulație–mușchi clasificate după poziția la mijloc a elementelor: Gradul I are Sprijinul la mijloc (capul pe atlas — echilibru), Gradul II are Rezistența la mijloc (ridicarea pe vârfuri — avantaj de forță), iar Gradul III are Forța musculară la mijloc (flexia cotului — avantaj de viteză și amplitudine, dezavantaj de forță).",
+    "gymTranslation": "Trucul mnemotehnic pentru examenul ANC este **S – R – F** (ce stă la mijloc la gradul I, II, III): Sprijin (gâtul), Rezistență (gamba la calf raises — de aceea poți ridica ușor sute de kg pe vârfuri!), Forță (90% din mușchii corpului, ca bicepsul la cot: ca să ții o ganteră de 20 kg în palmă, tendonul bicepsului trage de fapt cu peste 140 kg aproape de cot!).",
+    "relatedMeshNames": ["Atlas (C1)", "Medial head of gastrocnemius", "Long head of biceps brachii", "Ulna.002"]
+  },
+  {
+    "id": "curba-forta-rezistenta",
+    "term": "Profilul de rezistență vs. Curba de forță (Resistance Profile vs. Strength Curve)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Curba de forță reprezintă capacitatea intrinsecă a mușchiului de a produce moment articular la diferite unghiuri, iar profilul de rezistență descrie cum variază momentul extern impus de greutate sau cablu pe parcursul aceleiași curse.",
+    "gymTranslation": "De ce fluturările cu gantere pe bancă sunt grele doar jos (în întindere) și complet „moarte” sus când ganterele ajung deasupra umerilor, pe când fluturările la cabluri mențin tensiune constantă pe toată cursa? Pentru că gravitația trage doar vertical în jos, în timp ce cablul îți schimbă profilul de rezistență de-a lungul unghiului în care trage!",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Acromial part of deltoid muscle"]
+  },
+  {
+    "id": "insuficienta-activa",
+    "term": "Insuficiență activă (Active Insufficiency)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Incapacitatea unui mușchi biarticular (sau multiarticular) de a mai dezvolta tensiune eficientă atunci când este scurtat simultan la nivelul ambelor articulații pe care le traversează (suprapunere excesivă a filamentelor de actină în sarcomer).",
+    "gymTranslation": "Testează chiar acum: întinde șoldul în spate și îndoaie genunchiul în aer (ca la leg curl din picioare fără sprijin) — simți imediat că femuralii „dau în crampă” și nu mai au forță! Sau încearcă să strângi pumnul la maximum cu încheietura deja îndoită complet în flexie palmară: degetele nu mai au putere. Asta este insuficiența activă!",
+    "relatedMeshNames": ["Long head of biceps femoris", "Semitendinosus muscle", "Rectus femoris muscle"]
+  },
+  {
+    "id": "insuficienta-pasiva",
+    "term": "Insuficiență pasivă (Passive Insufficiency)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Limitarea amplitudinii de mișcare într-o articulație cauzată de alungirea maximă simultană a unui mușchi antagonist biarticular peste ambele articulații pe care le traversează.",
+    "gymTranslation": "De ce la îndreptările românești (RDL) cu genunchii aproape drepți nu poți coborî bara până la podea fără să ți se rotunjească spatele, dar dacă îndoi genunchii ajungi jos ușor? Pentru că ischiogambierii sunt deja întinși la maximum și la genunchi, și la șold (insuficiență pasivă) și trag bazinul în retroversie dacă forțezi coborârea!",
+    "relatedMeshNames": ["Long head of biceps femoris", "Semimembranosus muscle", "Medial head of gastrocnemius"]
+  },
+  {
+    "id": "contractie-concentrica",
+    "term": "Contracție (acțiune) concentrică (Concentric Muscle Action / Miometric)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Regim dinamic de activare musculară în care momentul intern generat de mușchi depășește momentul rezistenței externe, determinând scurtarea fibrelor și apropierea inserției de origine (lucru mecanic pozitiv).",
+    "gymTranslation": "„Faza pozitivă” a oricărui exercițiu (pe care de regulă expiri): împingerea barei în sus de la piept la bench press, ridicarea din genuflexiune sau tragerea pieptului spre bară la tracțiuni.",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Rectus femoris muscle"]
+  },
+  {
+    "id": "contractie-excentrica",
+    "term": "Contracție (acțiune) excentrică (Eccentric Muscle Action / Plyometric)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Regim dinamic de frânare controlată în care rezistența externă depășește forța dezvoltată voluntar, iar mușchiul se alungește sub tensiune (capabil să susțină cu ~20–40% mai multă forță decât concentric, cu cost energetic mai mic și recrutare intensă a titinei).",
+    "gymTranslation": "„Faza negativă” (coborârea controlată în 2–3 secunde a barei pe piept sau coborârea din tracțiune): dacă lași greutățile să cadă liber pe gravitație pierzi jumătate din stimulul de hipertrofie și îți lovești articulațiile la capăt de cursă!",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Latissimus dorsi muscle.002", "Long head of biceps femoris"]
+  },
+  {
+    "id": "contractie-izometrica",
+    "term": "Contracție (acțiune) izometrică (Isometric Muscle Action)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Activare musculară statică în care momentul muscular intern este egal cu momentul rezistenței externe, fără modificarea unghiului articular și fără lucru mecanic extern (L = 0).",
+    "gymTranslation": "Planșa abdominală (plank), wall-sit-ul la perete, pauza de 2 secunde pe piept la paused bench press sau munca invizibilă a spatelui inferior și a prizelor în timpul unei serii de îndreptări românești.",
+    "relatedMeshNames": ["Rectus abdominis muscle", "Transversus abdominis muscle", "Iliocostalis lumborum muscle"]
+  },
+  {
+    "id": "ciclul-intindere-scurtare-ssc",
+    "term": "Ciclul întindere–scurtare — SSC (Stretch-Shortening Cycle)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Succesiune biomecanică și neurofiziologică rapidă formată dintr-o fază excentrică de pre-întindere, o fază scurtă de amortizare izometrică (<0,2 sec) și o contracție concentrică explozivă amplificată de energia elastică tendinoasă și reflexul miotatic.",
+    "gymTranslation": "Motivul pentru care sari mult mai sus dacă te lași rapid în jos înainte de desprindere (countermovement jump / pliometrie) față de o săritură plecată din pauză statică jos! La fel, o pauză de 2 secunde jos la squat anulează SSC-ul ca să testeze forța musculară pură.",
+    "relatedMeshNames": ["Medial head of gastrocnemius", "Soleus muscle", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "lant-cinetic-inchis-deschis",
+    "term": "Lanț cinetic închis vs. deschis — CKC / OKC (Closed vs. Open Kinetic Chain)",
+    "category": "biomecanica_si_metodica",
+    "definition": "În lanțul cinetic închis (CKC), extremitatea distală (talpa sau palma) este fixată pe o suprafață imobilă sau foarte grea, impunând mișcarea simultană a mai multor articulații; în lanțul deschis (OKC), segmentul distal se mișcă liber în spațiu.",
+    "gymTranslation": "Genuflexiunile, flotările și tracțiunile sunt exerciții în lanț închis (tălpile/palmele sunt fixe, corpul se mișcă); extensiile pentru cvadriceps la aparat (leg extension), fluturările și flexiile biceps sunt în lanț deschis (excelente pentru izolare țintită!).",
+    "relatedMeshNames": ["Rectus femoris muscle", "Gluteus maximus muscle.002", "Sternocostal head of pectoralis major muscle.006"]
+  },
+  {
+    "id": "ritm-scapulo-humeral",
+    "term": "Ritmul scapulo-humeral 2:1 (Scapulohumeral Rhythm)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Raportul cinematic coordonat al ridicării complete de 180° a brațului: după primele ~30° de stabilizare, pentru fiecare 2° de abducție/flexie în articulația glenohumerală (120°) se produce 1° de rotație superioară a scapulei pe torace (60°).",
+    "gymTranslation": "Dacă un client nu poate ridica brațele drept deasupra capului la overhead press fără să își arcuiască spatele lombar, verifică-i omoplatul și coloana toracică: umărul nu este o singură articulație, ci un dans 2:1 între humerus și omoplat!",
+    "relatedMeshNames": ["Scapula.002", "Humerus.002", "Serratus anterior muscle", "Descending part of trapezius muscle"]
+  },
+  {
+    "id": "1rm-repetare-maximala",
+    "term": "1RM — O repetare maximală (One-Repetition Maximum)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Sarcina externă maximă (în kg) pe care un subiect o poate deplasa pe întreaga amplitudine standardizată a unui exercițiu pentru o singură repetare corectă tehnic, fără asistență.",
+    "gymTranslation": "Etalonul intensității relative în programare (ex. 80% din 1RM ≈ o greutate cu care poți face ~7–8 repetări maxime). Cu clienții obișnuiți NU testezi 1RM direct cu greutate maximă pe bară (risc inutil!), ci îl estimezi în siguranță dintr-un set de 5–8 repetări prin formula Epley: `1RM ≈ Greutate × (1 + Repetări / 30)`.",
+    "relatedMeshNames": ["Gluteus maximus muscle.002", "Vastus lateralis muscle", "Sternocostal head of pectoralis major muscle.006"]
+  },
+  {
+    "id": "rir-repetari-in-rezerva",
+    "term": "RIR — Repetări în rezervă (Repetitions in Reserve)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Indicator de autoreglare a proximității față de eșecul muscular concentric momentant, reprezentând numărul estimat de repetări corecte tehnic pe care sportivul le-ar mai fi putut executa la oprirea setului.",
+    "gymTranslation": "Cel mai practic GPS al intensității în hipertrofie: `RIR 2` înseamnă că ai oprit seria la 10 repetări deși cu un pistol la tâmplă mai scoteai încă 2 repetări curate (12 ar fi fost eșecul `RIR 0`). Zona optimă pentru majoritatea seturilor de masă musculară este **RIR 1–3** (stimul maxim cu oboseală nervoasă controlată).",
+    "relatedMeshNames": ["Long head of biceps brachii", "Sternocostal head of pectoralis major muscle.006"]
+  },
+  {
+    "id": "rpe-rata-efortului-perceput",
+    "term": "RPE — Rata efortului perceput (Rating of Perceived Exertion — Borg / RIR-based)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Scală subiectivă validată de cuantificare a intensității efortului: în cardio se utilizează scala Borg 6–20 sau CR-10, iar în antrenamentul de forță scala 1–10 bazată pe RIR (`RPE = 10 − RIR`).",
+    "gymTranslation": "Conversia instantanee în sală: `RPE 10` = eșec maxim (0 repetări în rezervă); `RPE 9` = mai intră 1 repetare (`RIR 1`); `RPE 8` = mai intră 2 repetări (`RIR 2`); `RPE 7` = greutate rapidă/tehnică (`RIR 3`). Te salvează în zilele în care clientul a dormit prost și 80% pe hârtie se simte ca 95% în realitate!",
+    "relatedMeshNames": ["Rectus femoris muscle", "Latissimus dorsi muscle.002"]
+  },
+  {
+    "id": "volum-intensitate-frecventa",
+    "term": "Volum, Intensitate și Frecvență (Training Volume, Intensity & Frequency)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Cei trei parametri fundamentali ai dozajului: volumul cuantifică cantitatea totală de muncă (numărul de seturi efective pe grupă musculară/săptămână sau tonajul `Seturi × Rep × Kg`), intensitatea cuantifică încărcătura (% 1RM) sau efortul (RPE/RIR), iar frecvența numărul de ședințe pe săptămână.",
+    "gymTranslation": "Triunghiul programării: pentru hipertrofie, literatura modernă indică un reper excelent de **10–20 seturi grele (RIR 1–3) / grupă musculară / săptămână**, împărțite ideal în **2 ședințe pe săptămână** (ex. Upper/Lower de 4 zile bate aproape mereu un „Bro Split” în care lovești pieptul o singură dată pe săptămână cu 20 de seturi epuizante!).",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Latissimus dorsi muscle.002", "Rectus femoris muscle"]
+  },
+  {
+    "id": "tempo-executie-tut",
+    "term": "Tempo de execuție (4 cifre) și Timp sub tensiune — TUT (Execution Tempo & Time Under Tension)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Notație standardizată din 4 cifre (ex. `3-1-1-0`) care prescrie durata în secunde pentru: (1) faza excentrică, (2) pauza în poziția de întindere/jos, (3) faza concentrică și (4) pauza în poziția scurtată/sus; suma lor pe set definește timpul sub tensiune (TUT).",
+    "gymTranslation": "Atenție la ordinea primei cifre când citești un program profesional: prima cifră este MEREU **excentricul (coborârea)**, indiferent dacă exercițiul începe de sus sau de jos! La genuflexiune cu tempo `3-1-X-0`: cobori în 3 secunde, ții 1 secundă jos fără balans, împingi exploziv (`X`) în sus și nu stai blocat sus (`0`).",
+    "relatedMeshNames": ["Rectus femoris muscle", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "supracompensare-sra",
+    "term": "Supracompensare și Curba SRA (Supercompensation & Stimulus–Recovery–Adaptation)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Procesul homeostatic adaptativ în patru faze: (1) stimulul de antrenament induce oboseală acută și scăderea capacității, (2) refacerea readuce sistemul la bază, (3) supracompensarea ridică temporar performanța peste nivelul inițial, urmată de (4) involuție dacă nu apare un nou stimul.",
+    "gymTranslation": "Nu crești în cele 60 de minute petrecute în sală — în sală doar aplici stimulul și oboseala! Crești în următoarele 48–72 de ore (prin somn și proteine). Dacă te antrenezi prea des și prea mult fără refacere intri în supraantrenament; dacă lași 10 zile pauză între stimulări pierzi fereastra de supracompensare.",
+    "relatedMeshNames": ["Sternocostal head of pectoralis major muscle.006", "Vastus lateralis muscle"]
+  },
+  {
+    "id": "supraincarcare-progresiva",
+    "term": "Supraîncărcare progresivă (Progressive Overload)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Principiul metodic fundamental conform căruia, pentru a continua stimularea adaptărilor morfologice și neuromusculare, stresul de antrenament trebuie crescut sistematic pe măsură ce organismul se adaptează.",
+    "gymTranslation": "Nu înseamnă doar „pune încă 5 kg pe bară în fiecare săptămână cu prețul stricării formei”! Supraîncărcarea progresivă înseamnă și: +1 repetare cu aceeași greutate și aceeași formă (dublă progresie, ex. de la 3×8 la 3×12 înainte să mărești greutatea), +1 set, control excentric mai bun sau amplitudine mai completă.",
+    "relatedMeshNames": ["Latissimus dorsi muscle.002", "Gluteus maximus muscle.002"]
+  },
+  {
+    "id": "periodizare-macro-mezo-microciclu",
+    "term": "Periodizare: Macrociclu, Mezociclu, Microciclu și Deload (Periodization & Deload)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Organizarea planificată a antrenamentului în cicluri temporale: macrociclul (6–12 luni / sezon), mezociclul (bloc de 4–8 săptămâni cu obiectiv specific) și microciclul (de regulă 7 zile), incluzând săptămâni planificate de descărcare (deload) pentru disiparea oboselii cumulative.",
+    "gymTranslation": "Cum gândește un antrenor acreditat COR 342303: în loc să dai clientului „antrenamentul zilei la întâmplare”, construiești un mezociclu de 5 săptămâni în care crești treptat de la RIR 3 la RIR 1, urmat de săptămâna 6 de **Deload** (reduci seturile la jumătate ca articulațiile și sistemul nervos să își revină și să explodeze în blocul următor).",
+    "relatedMeshNames": ["Rectus femoris muscle", "Sternocostal head of pectoralis major muscle.006"]
+  },
+  {
+    "id": "tensiune-mecanica-stres-metabolic",
+    "term": "Tensiune mecanică și Stres metabolic (Mechanical Tension & Metabolic Stress)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Tensiunea mecanică (forța ridicată susținută pe sarcomerele fibrelor recrutate în timpul scurtării lente sau alungirii sub sarcină) este stimulul primar obligatoriu al mecanotransducției (calea mTORC1) pentru hipertrofie; stresul metabolic (acumulare de H+, Pi, lactat, hipoxie locală/pump) acționează ca stimul secundar sinergic.",
+    "gymTranslation": "„Pomparea” (pump-ul) și arsura simțite cu greutăți minuscule nu sunt suficiente singure dacă fibrele nu experimentează **tensiune mecanică mare** (adică repetări încetinite involuntar pe final de set, aproape de eșec, pe amplitudine completă în poziție întinsă)!",
+    "relatedMeshNames": ["Long head of biceps brachii", "Clavicular head of pectoralis major muscle"]
+  },
+  {
+    "id": "regresie-progresie-cueing",
+    "term": "Regresie, Progresie și Cueing extern vs. intern (Regression, Progression & Cueing)",
+    "category": "biomecanica_si_metodica",
+    "definition": "Regresia simplifică cerințele biomecanice/de stabilitate ale unui exercițiu pentru nivelul actual al clientului; progresia le crește. Cueing-ul reprezintă indicația verbală/tactilă scurtă: externă (orientată pe efectul în mediu, ideală pentru tehnică și forță) sau internă (orientată pe simțirea unui mușchi specific, utilă în izolare/hipertrofie).",
+    "gymTranslation": "Dacă un începător nu poate face o flotare pe podea, nu îl umilești, ci aplici o **regresie** (flotare cu mâinile pe o bancă înclinată). Iar la îndreptări, în loc să îi ții un discurs anatomic de 2 minute, îi dai un **cue extern** de 4 cuvinte: „Împinge podeaua departe de tine!” sau „Stoarce o portocală la subraț!”.",
+    "relatedMeshNames": ["Latissimus dorsi muscle.002", "Gluteus maximus muscle.002", "Serratus anterior muscle"]
+  }
+]

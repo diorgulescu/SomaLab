@@ -1,0 +1,101 @@
+================================================================================
+SOMALAB — DUAL LICENSING SPECIFICATION (CODE & EDUCATIONAL CONTENT)
+SPDX-License-Identifier: GPL-3.0-only AND CC-BY-NC-SA-4.0
+================================================================================
+
+Copyright (c) 2026 SomaLab Contributors
+
+Proiectul SomaLab utilizează un regim de licențiere dublă (Dual-License), care
+separă strict codul sursă software de conținutul educațional, diagramele
+științifice, bazele de date curriculare și modelele anatomice 3D derivate.
+
+--------------------------------------------------------------------------------
+PARTEA I — CODUL SURSĂ SOFTWARE: GNU General Public License v3.0 (GPL-3.0)
+--------------------------------------------------------------------------------
+
+Domeniu de aplicare (Software & Arhitectură Web):
+  - Componentele aplicației Astro, React și Three.js din `src/components/`,
+    `src/layouts/`, `src/lib/` și `src/pages/` (logica de interfață, motorul
+    WebGL, motoarele de evaluare și rutare);
+  - Stilurile și configurațiile din `src/styles/`, `astro.config.mjs`,
+    `tailwind.config.mjs`, `tsconfig.json` și `package.json`;
+  - Scripturile de procesare și automatizare din `scripts/` și `.github/`.
+
+Excepție explicită din domeniul GPL-3.0:
+  - Fișierele de conținut curricular din `src/content/`, seturile de date și
+    întrebările din `src/data/`, conținutul grafic anatomic din diagramele
+    educaționale, documentația din `docs/` și modelele 3D din `public/models/`
+    NU constituie cod sursă software sub GPL-3.0, ci sunt guvernate de
+    licențele de conținut specificate în Partea a II-a.
+
+Referință Standard GPL-3.0:
+  Codul sursă al platformei SomaLab este software liber: îl puteți redistribui
+  și/sau modifica în conformitate cu termenii licenței GNU General Public
+  License, publicată de Free Software Foundation, versiunea 3 a licenței
+  (GPL-3.0).
+
+  Acest program este distribuit în speranța că va fi util, dar FĂRĂ NICIO
+  GARANȚIE; fără chiar garanția implicită de VANDABILITATE sau ADECVARE PENTRU
+  UN ANUMIT SCOP.
+
+  Textul juridic oficial complet al licenței GNU General Public License v3.0
+  poate fi consultat la:
+    https://www.gnu.org/licenses/gpl-3.0.html
+    https://www.gnu.org/licenses/gpl-3.0.txt
+
+--------------------------------------------------------------------------------
+PARTEA A II-A — CONȚINUTUL EDUCAȚIONAL, DIAGRAMELE ȘI DERIVATELE 3D:
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0)
+--------------------------------------------------------------------------------
+
+Domeniu de aplicare (Resurse Educaționale Deschise & Date Științifice):
+  - Lecțiile și suporturile teoretice MDX din `src/content/lessons/`;
+  - Bazele de date de evaluare, graficele fiziologice și indexurile din
+    `src/data/` (`src/data/assessments/`, `src/data/charts/`,
+    `src/data/anatomy-catalog.json`);
+  - Reprezentările grafice și schemele anatomice/metabolice din diagramele
+    educaționale (`src/components/diagrams/`) și sinteza curriculară din `docs/`;
+  - Pachetul educațional integrat și metadatele asociate modelului 3D din
+    `public/models/anatomy.glb`, utilizate exclusiv în scop educațional și
+    necomercial, în deplină compatibilitate cu sursele OpenStax, LibreTexts,
+    World Health Organization (WHO) și Z-Anatomy / BodyParts3D.
+
+Notă de compatibilitate upstream pentru geometria 3D (`public/models/anatomy.glb`):
+  Geometria tridimensională propriu-zisă din `public/models/anatomy.glb` provine
+  din proiectele Z-Anatomy (CC BY-SA 4.0) și BodyParts3D / DBCLS (CC BY-SA 2.1
+  Japan). Redistribuirea individuală a fișierului `public/models/anatomy.glb`
+  și a nomenclaturii structurale derivate direct din Z-Anatomy rămâne supusă
+  termenilor licenței Creative Commons Attribution-ShareAlike 4.0 International
+  (https://creativecommons.org/licenses/by-sa/4.0/legalcode).
+
+Condiții principale CC BY-NC-SA 4.0 pentru conținutul SomaLab:
+  1. Atribuire (BY): Trebuie să acordați creditul corespunzător proiectului
+     SomaLab și autorilor surselor primare listate în `ATTRIBUTION.md`, să
+     furnizați un link către licență și să indicați dacă s-au efectuate
+     modificări.
+  2. Necomercial (NC): Nu puteți utiliza materialul educațional SomaLab în
+     scopuri comerciale (vânzare de cursuri, abonamente plătite sau produse
+     comerciale derivate).
+  3. Distribuire în condiții identice (SA): Dacă remixați, transformați sau
+     construiți pe baza conținutului educațional SomaLab, trebuie să distribuiți
+     contribuțiile dumneavoastră sub aceeași licență CC BY-NC-SA 4.0.
+
+  Textul juridic oficial complet al licenței CC BY-NC-SA 4.0 International
+  poate fi consultat la:
+    https://creativecommons.org/licenses/by-nc-sa/4.0/
+    https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+--------------------------------------------------------------------------------
+PARTEA A III-A — ATRIBUIRI SURSE TERȚE ȘI DECLINARE A RĂSPUNDERII
+--------------------------------------------------------------------------------
+
+1. Atribuirile complete (Title, Author, Source, License — TASL) pentru toate
+   sursele științifice și modelele Open Access integrate (OpenStax, LibreTexts,
+   Z-Anatomy, BodyParts3D, WHO, PAR-Q+ Collaboration și Standardele Ocupaționale
+   ANC) se regăsesc în fișierul `ATTRIBUTION.md` din rădăcina proiectului și pe
+   pagina publică `/bibliografie/`.
+2. Platforma SomaLab este un proiect strict educațional și necomercial. Nu este
+   afiliată și nu deține girul oficial al ANC, OpenStax, LibreTexts, OMS/WHO,
+   DBCLS sau Z-Anatomy. Informațiile prezentate nu constituie act medical,
+   diagnostic clinic, prescripție kinetoterapeutică sau dietetică medicală.

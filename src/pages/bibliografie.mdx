@@ -1,0 +1,130 @@
+---
+layout: ../layouts/MdxPageLayout.astro
+badge: CADRUL LEGAL • LICENȚIERE DUBLĂ • REPERE ȘTIINȚIFICE OPEN ACCESS (TASL)
+title: Bibliografie, Licențiere și Repere Științifice
+subtitle: Transparența surselor științifice Open Access, a modelelor anatomice tridimensionale, a ghidurilor clinice internaționale și a Standardelor Ocupaționale ANC integrate în laboratorul educațional SomaLab.
+description: Cadrul legal de licențiere dublă (GPL-3.0 și CC BY-NC-SA 4.0) și bibliografia completă Open Access a platformei SomaLab (OpenStax, LibreTexts, Z-Anatomy, BodyParts3D, WHO, PAR-Q+, ANC).
+---
+
+import { SafetyAlert } from '../components/mdx/Callouts';
+
+## Arhitectura de Licențiere Dublă SomaLab
+
+Pentru a proteja libertatea software-ului și, simultan, a respecta clauzele *ShareAlike* și *NonCommercial* ale tratatelor academice și ghidurilor internaționale integrate, proiectul **SomaLab** aplică un regim strict de **licențiere dublă** (detaliat în fișierele `LICENSE` și `ATTRIBUTION.md` din rădăcina repository-ului):
+
+1. **Codul sursă software (`src/`, `scripts/`, configurații Astro/Tailwind/PWA)** — distribuit sub **[GNU General Public License v3.0 (GPL-3.0)](https://www.gnu.org/licenses/gpl-3.0.html)**. Acoperă componentele Astro, React și Three.js (`<AnatomyViewer />`, `<QuizEngine />`, `<CaseSimulator />`), logica de stocare offline și scripturile de procesare glTF.
+2. **Conținutul educațional, diagramele și derivatele 3D (`src/content/`, `src/data/`, `public/models/`)** — distribuite în scop exclusiv educațional și necomercial sub **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/)**, asigurând compatibilitatea juridică integrală cu OpenStax, LibreTexts, World Health Organization (WHO) și Z-Anatomy / BodyParts3D.
+
+---
+
+## 1. Anatomie Funcțională & Fiziologia Efortului
+
+Baza teoretică a celor 12 module curriculare, valorile fiziologice de referință, metabolismul energetic celular și principiile de nutriție în efort provin din următoarele tratate universitare Open Access:
+
+### OpenStax — *Anatomy and Physiology 2e* (Rice University)
+- **Autori:** J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix (*OpenStax, Rice University*).
+- **Sursă oficială:** [https://openstax.org/details/books/anatomy-and-physiology-2e](https://openstax.org/details/books/anatomy-and-physiology-2e) (*Access for free at https://openstax.org*).
+- **Licență aplicată:** **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)** *(conținut adaptat și integrat în colecția educațională necomercială SomaLab, în compatibilitate cu licența primară OpenStax CC BY 4.0)*.
+- **Arie curriculară în SomaLab:** Osteologie, remodelare osoasă și artrologie (Cap. 6–9), ultrastructura sarcomerului și cuplajul excitație–contracție (Cap. 10–11), controlul neuromuscular și principiul mărimii al lui Henneman (Cap. 12–15), fiziologia cardiovasculară și respiratorie (Cap. 19–22), precum și căile metabolice energetice — sistemul fosfagen `ATP-CP`, glicoliza anaerobă/aerobă, ciclul Krebs, fosforilarea oxidativă și beta-oxidarea acizilor grași (Cap. 24).
+
+### LibreTexts Medicine — *Exercise Physiology & Human Nutrition*
+- **Autori:** Colectivul academic *LibreTexts Open Education Resource Project* (University of California, Davis și instituțiile universitare partenere).
+- **Sursă oficială:** [https://med.libretexts.org/](https://med.libretexts.org/)
+- **Licență:** **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)** / **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**.
+- **Arie curriculară în SomaLab:** Continuumul sistemelor energetice în funcție de durata și intensitatea efortului (`0 sec – 30+ min`), cinetica lactatului sanguin și pragurile ventilatorii (`VT1`/`LT1` și `VT2`/`OBLA`), datoria de oxigen post-efort (`EPOC`), relația Forță–Viteză, balanța energetică, necesarul de macronutrienți și protocoalele de hidratare/electroliți.
+
+---
+
+## 2. Atlas Anatomic 3D
+
+Modelul tridimensional interactiv încărcat local în `<AnatomyViewer />` (`public/models/anatomy.glb` — `826` structuri indexate: `426` mușchi, `210` oase și `190` structuri articulare/ligamente) și dicționarul anatomic trilingv din `src/data/anatomy-catalog.json` se bazează pe următoarele proiecte deschise:
+
+### Z-Anatomy — *Open Source Atlas of Human Anatomy*
+- **Autori:** **Gauthier Kervyn**, **Marcin Zielinski** și contribuitorii comunității Z-Anatomy.
+- **Sursă oficială:** [https://www.z-anatomy.com/](https://www.z-anatomy.com/)
+- **Licență:** **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)** (*Creative Commons Attribution-ShareAlike 4.0 International*).
+- **Adaptări realizate în SomaLab:** Extragerea automată a arborelui de noduri glTF 2.0, maparea bilingvă/trilingvă (limba română, *Terminologia Anatomica* în latină și engleză), gruparea pe regiuni anatomice și evidențierea sincronizată cu lecțiile MDX și explicațiile testelor grilă. Geometria 3D propriu-zisă din `public/models/anatomy.glb` își păstrează drepturile de partajare sub licența upstream **CC BY-SA 4.0**.
+
+### BodyParts3D (Database Center for Life Science — DBCLS)
+- **Autori:** **Database Center for Life Science (DBCLS)**, Research Organization of Information and Systems (ROIS), Japonia (*Mitsuhashi N., Fujieda K., Tamura T., Kawamoto S., Takagi T., Okubo K. — Nucleic Acids Research, 2009*).
+- **Sursă oficială:** [https://lifesciencedb.jp/bp3d/](https://lifesciencedb.jp/bp3d/)
+- **Licență:** **[CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en)** *(compatibilă cu CC BY-SA 4.0 International conform politicii oficiale Creative Commons ShareAlike)*.
+- **Notă de atribuire DBCLS:** *"BodyParts3D, © The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan."*
+
+### Optimizare Web glTF/Draco & Nomenclatură Standard
+- **Body Anatomy 3D Viewer (`body.glb`):** Pachet `.glb` comprimat Draco pentru WebGL de **hpfrei** ([https://github.com/hpfrei/body-anatomy-3d-viewer](https://github.com/hpfrei/body-anatomy-3d-viewer)) — **CC BY-SA 4.0**.
+- **Terminologia Anatomica (TA2):** *Federative International Programme for Anatomical Terminology (FIPAT / IFAA)* ([https://fipat.library.dal.ca/](https://fipat.library.dal.ca/)) — referință nomenclaturală pentru termenii anatomici latini.
+
+---
+
+## 3. Ghiduri de Sănătate & Screening
+
+Recomandările populaționale de dozaj al efortului fizic, triajul riscului cardiovascular înainte de antrenament și algoritmii de urgență în sala de fitness urmează ghidurile internaționale de mai jos:
+
+### World Health Organization (WHO) — *Guidelines on Physical Activity and Sedentary Behaviour (2020)*
+- **Autor:** **World Health Organization** (Organizația Mondială a Sănătății — Geneva, 2020).
+- **Sursă oficială:** [https://www.who.int/publications/i/item/9789240015128](https://www.who.int/publications/i/item/9789240015128)
+- **Licență:** **[CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/)** (*Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Intergovernmental Organization*).
+- **Arie curriculară în SomaLab:** Pragurile minime și optime de volum aerob săptămânal (`150–300 min` intensitate moderată sau `75–150 min` intensitate viguroasă), frecvența antrenamentului de forță (`minim 2 zile/săptămână`), clasificarea antropometrică a riscului cardiometabolic (`IMC`, circumferința taliei, `WHR`) și principiile alimentației echilibrate. *OMS nu este responsabilă pentru traducerea sau adaptarea educațională realizată în SomaLab.*
+
+### PAR-Q+ Collaboration (Warburton et al.)
+- **Autori:** **PAR-Q+ Collaboration** — *Darren E. R. Warburton, Norman Gledhill, Veronica K. Jamnik, Roy J. Shephard, Shannon S. D. Bredin*.
+- **Sursă oficială:** [https://eparmedx.com/](https://eparmedx.com/)
+- **Regim și rol:** Instrument clinic standardizat la nivel internațional pentru screeningul pre-participare la efort fizic (*The Physical Activity Readiness Questionnaire for Everyone — PAR-Q+* și *ePARmed-X+*). Utilizat în Modulul 05 și în simulatorul de studii de caz practice pentru formarea deprinderii de identificare a semnelor de alarmă (*red flags*) și de trimitere obligatorie la medic înaintea efortului.
+
+### European Resuscitation Council (ERC) — *Adult BLS & AED Guidelines*
+- **Autor:** European Resuscitation Council ([https://www.erc.edu/](https://www.erc.edu/)).
+- **Arie curriculară în SomaLab:** Protocolul standardizat de suport vital de bază la adult (`DRS-ABC`, raport compresii:ventilații `30:2`, ritm `100–120/min`, adâncime `5–6 cm`) și utilizarea defibrilatorului extern automat (`AED`/`DEA`) în spațiile sportive (Modulul 12).
+
+---
+
+## 4. Cadrul Național ANC
+
+Structura modulară a platformei, obiectivele de evaluare din banca de `180` de grile și deciziile din cele `12` studii de caz sunt aliniate la standardele naționale de formare profesională a adulților din România:
+
+### Autoritatea Națională pentru Calificări (ANC)
+- **Standarde Ocupaționale de referință:**
+  - **COR 342302 — Instructor de fitness**
+  - **COR 342303 — Antrenor de fitness**
+- **Instituție emitentă:** **Autoritatea Națională pentru Calificări (ANC)** — România ([https://www.anc.edu.ro/](https://www.anc.edu.ro/)).
+- **Regim juridic:** Standarde ocupaționale publice naționale. Acoperă competențele de planificare și conducere a ședințelor de fitness, demonstrare și corectare biomecanică (*cueing*), evaluare somatică și funcțională neinvazivă a beneficiarului, aplicare a normelor SSM și etică profesională.
+
+### Legislația Națională și Europeană Conexă
+- **Legea Educației Fizice și Sportului nr. 69/2000** și **Legea Securității și Sănătății în Muncă (SSM) nr. 319/2006** ([https://legislatie.just.ro/](https://legislatie.just.ro/));
+- **Legea nr. 256/2015** privind exercitarea profesiei de dietetician (delimitarea strictă între recomandările generale de alimentație sănătoasă OMS permise antrenorului și terapia medicală nutrițională rezervată medicului/dieteticianului autorizat);
+- **Legea nr. 310/2021** privind prevenirea și combaterea dopajului în sport — **Agenția Națională Anti-Doping (ANAD)** ([https://anad.gov.ro/](https://anad.gov.ro/));
+- **Regulamentul (UE) 2016/679 (GDPR — Art. 9)** privind prelucrarea cu consimțământ explicit a datelor referitoare la starea de sănătate din fișa clientului.
+
+---
+
+## Tabel Rezumativ al Licențelor
+
+| Componentă / Sursă Integrată | Autor / Instituție | Domeniu în SomaLab | Licență / Regim Juridic | Link Oficial |
+| :--- | :--- | :--- | :--- | :--- |
+| **SomaLab — Cod Sursă** (`src/`, `scripts/`) | Contribuitorii SomaLab | Arhitectură Astro, React, Three.js, PWA, UI | **GPL-3.0** | [gnu.org/licenses/gpl-3.0](https://www.gnu.org/licenses/gpl-3.0.html) |
+| **SomaLab — Conținut, Diagrame & Date** (`src/content/`, `src/data/`) | Contribuitorii SomaLab | Lecții MDX, diagrame SVG, grile și cazuri ANC | **CC BY-NC-SA 4.0** | [creativecommons.org/by-nc-sa/4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| **OpenStax — *Anatomy and Physiology 2e*** | J. Gordon Betts et al. (Rice University) | Anatomie funcțională, fiziologia efortului, metabolism celular | **CC BY-NC-SA 4.0** *(upstream CC BY 4.0)* | [openstax.org](https://openstax.org/details/books/anatomy-and-physiology-2e) |
+| **LibreTexts — *Exercise Physiology & Human Nutrition*** | LibreTexts Medicine Project | Fiziologia efortului, prag lactat, EPOC, nutriție | **CC BY-NC-SA 4.0** / **CC BY 4.0** | [med.libretexts.org](https://med.libretexts.org/) |
+| **Z-Anatomy** (`public/models/anatomy.glb`) | Gauthier Kervyn, Marcin Zielinski | Modelul anatomic 3D interactiv (826 structuri) | **CC BY-SA 4.0** | [z-anatomy.com](https://www.z-anatomy.com/) |
+| **BodyParts3D** | Database Center for Life Science (DBCLS) | Baza morfologică 3D primară | **CC BY-SA 2.1 Japan** | [lifesciencedb.jp/bp3d](https://lifesciencedb.jp/bp3d/) |
+| **WHO Guidelines on Physical Activity (2020)** | World Health Organization (OMS) | Volum efort săptămânal, sedentarism, IMC/WHR | **CC BY-NC-SA 3.0 IGO** | [who.int](https://www.who.int/publications/i/item/9789240015128) |
+| **PAR-Q+ & ePARmed-X+** | PAR-Q+ Collaboration (Warburton et al.) | Chestionar standardizat screening pre-efort | **Standard Clinic Educațional** | [eparmedx.com](https://eparmedx.com/) |
+| **Standarde Ocupaționale COR 342302 & 342303** | Autoritatea Națională pentru Calificări (ANC) | Competențe Instructor & Antrenor de fitness | **Document Public Normativ (RO)** | [anc.edu.ro](https://www.anc.edu.ro/) |
+
+---
+
+## Notă Privind Caracterul Exclusiv Educațional și Limitele de Competență
+
+<SafetyAlert title="Platformă Exclusiv Educațională și Necomercială — Declinare a Răspunderii Medicale și Instituționale">
+  <ul className="list-disc pl-5 space-y-1.5">
+    <li>
+      <strong>Scop strict educațional și necomercial:</strong> Platforma <strong>SomaLab</strong> este dezvoltată exclusiv ca resursă educațională deschisă (OER) și laborator interactiv de studiu pentru persoanele care se pregătesc în vederea certificării ca instructor sau antrenor de fitness. Comercializarea conținutului distribuit sub licența <strong>CC BY-NC-SA 4.0</strong> este strict interzisă.
+    </li>
+    <li>
+      <strong>Lipsa afilierii oficiale (No Endorsement):</strong> SomaLab este un proiect educațional independent și nu reprezintă un portal oficial al Autorității Naționale pentru Calificări (ANC), OpenStax (Rice University), LibreTexts, Organizației Mondiale a Sănătății (WHO), PAR-Q+ Collaboration, DBCLS sau Z-Anatomy. Niciuna dintre aceste instituții nu girează și nu poartă răspunderea pentru adaptările didactice din platformă.
+    </li>
+    <li>
+      <strong>Delimitare față de actul medical:</strong> Informațiile anatomice, metabolice, biomecanice și nutriționale din SomaLab nu constituie consult medical, diagnostic clinic, tratament kinetoterapeutic de recuperare sau dietetică medicală. Orice persoană cu răspuns pozitiv la triajul PAR-Q+ sau cu simptomatologie acută trebuie îndrumată obligatoriu către medicul specialist.
+    </li>
+  </ul>
+</SafetyAlert>

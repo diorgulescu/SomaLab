@@ -1,0 +1,91 @@
+{
+  "chartId": "force-velocity-curve",
+  "title": "Relația Forță – Viteză (Curba A.V. Hill) și Curba Puterii Mecanice (Excentric – Izometric – Concentric)",
+  "moduleReference": "M03 & M04 — Fiziologia Contracției și Biomecanică (03-fiziologia-efortului-control-neuromuscular-adaptari.mdx)",
+  "sources": [
+    "Manual Curs Instructor Fitness – Partea 1: Teorie (Cap. 3.6, Fig. 3.8 Curba Hill, PDF pp. 36–37)",
+    "Manual Curs Instructor Fitness – Partea 2: Practică (Cap. 9.2 Excentric 110–120% 1RM, PDF p. 179)",
+    "LibreTexts Exercise Physiology – Force-Velocity & Power-Velocity Relationships (CC BY 4.0)"
+  ],
+  "equations": {
+    "hillConcentric": "(F + a) * (v + b) = (F_iso + a) * b",
+    "mechanicalPower": "P = F * v (maxim la ~30–35% din F_iso și ~30–35% din v_max)",
+    "eccentricReserve": "F_ecc_max ≈ 1,20 – 1,30 * F_iso (datorită rezistenței mecanice a punților transversale și elasticității pasive a titinei)"
+  },
+  "axes": {
+    "x": {
+      "key": "velocityPctVmax",
+      "label": "Viteza de modificare a lungimii musculare (- Excentric / 0 Izometric / + Concentric)",
+      "unit": "% v_max",
+      "min": -100,
+      "max": 100
+    },
+    "yLeft": {
+      "key": "forcePctIsometric",
+      "label": "Forța musculară relativă (% din Forța Maximală Izometrică F_iso)",
+      "unit": "% F_iso",
+      "min": 0,
+      "max": 135
+    },
+    "yRight": {
+      "key": "concentricPowerPctMax",
+      "label": "Puterea mecanică concentrică (% din P_max)",
+      "unit": "% P_max",
+      "min": 0,
+      "max": 105
+    }
+  },
+  "points": [
+    { "velocityPctVmax": -100, "label": "-100% (Excentric rapid)", "contractionRegime": "excentric", "forcePctIsometric": 130, "concentricPowerPctMax": null, "trainingZoneRo": "Frânare pliometrică / aterizare adâncă (tensiune pasivă titină maximă)" },
+    { "velocityPctVmax": -75, "label": "-75% (Excentric)", "contractionRegime": "excentric", "forcePctIsometric": 127, "concentricPowerPctMax": null, "trainingZoneRo": "Decelerare balistică" },
+    { "velocityPctVmax": -50, "label": "-50% (Excentric mediu)", "contractionRegime": "excentric", "forcePctIsometric": 123, "concentricPowerPctMax": null, "trainingZoneRo": "Negativă supramaximală controlată (110–120% 1RM cu spotteri)" },
+    { "velocityPctVmax": -25, "label": "-25% (Excentric lent)", "contractionRegime": "excentric", "forcePctIsometric": 116, "concentricPowerPctMax": null, "trainingZoneRo": "Fază excentrică 3–4 s în hipertrofie" },
+    { "velocityPctVmax": -10, "label": "-10% (Excentric f. lent)", "contractionRegime": "excentric", "forcePctIsometric": 108, "concentricPowerPctMax": null, "trainingZoneRo": "Cedere excentrică aproape de izometrie" },
+    { "velocityPctVmax": 0, "label": "0% (Izometric v=0)", "contractionRegime": "izometric", "forcePctIsometric": 100, "concentricPowerPctMax": 0, "trainingZoneRo": "Contracție izometrică maximală (MVC = 100% F_iso; lucru mecanic extern L = 0)" },
+    { "velocityPctVmax": 10, "label": "+10% (Forță max.)", "contractionRegime": "concentric", "forcePctIsometric": 78, "concentricPowerPctMax": 56, "trainingZoneRo": "Forță maximală 1–3RM (@ 88–100% 1RM concentric; viteză lentă involuntar)" },
+    { "velocityPctVmax": 20, "label": "+20% (Hipertrofie grea)", "contractionRegime": "concentric", "forcePctIsometric": 58, "concentricPowerPctMax": 84, "trainingZoneRo": "Forță–Hipertrofie 5–8RM (tensiune mecanică ridicată pe fibrele IIx)" },
+    { "velocityPctVmax": 33, "label": "+33% (Vârf Putere P_max)", "contractionRegime": "concentric", "forcePctIsometric": 42, "concentricPowerPctMax": 100, "trainingZoneRo": "PUTERE MECANICĂ MAXIMĂ (Jump Squat cu halteră / aruncări @ 30–45% 1RM)" },
+    { "velocityPctVmax": 50, "label": "+50% (Putere-Viteză)", "contractionRegime": "concentric", "forcePctIsometric": 26, "concentricPowerPctMax": 94, "trainingZoneRo": "Viteză-Putere / Kettlebell Swing exploziv" },
+    { "velocityPctVmax": 75, "label": "+75% (Viteză)", "contractionRegime": "concentric", "forcePctIsometric": 10, "concentricPowerPctMax": 54, "trainingZoneRo": "Pliometrie reactivă / Med-Ball Slam rapid" },
+    { "velocityPctVmax": 100, "label": "+100% (v_max fără sarcină)", "contractionRegime": "concentric", "forcePctIsometric": 0, "concentricPowerPctMax": 0, "trainingZoneRo": "Viteză maximă de scurtare fără rezistență externă (timp insuficient pt. cuplarea punților)" }
+  ],
+  "chartJs": {
+    "type": "line",
+    "data": {
+      "labels": ["-100%", "-75%", "-50%", "-25%", "-10%", "0% (Izometric)", "+10%", "+20%", "+33% (P_max)", "+50%", "+75%", "+100% (v_max)"],
+      "datasets": [
+        {
+          "label": "Forța Musculară (% F_izometric)",
+          "data": [130, 127, 123, 116, 108, 100, 78, 58, 42, 26, 10, 0],
+          "borderColor": "#e11d48",
+          "backgroundColor": "rgba(225, 29, 72, 0.14)",
+          "yAxisID": "y",
+          "tension": 0.34,
+          "pointRadius": 4
+        },
+        {
+          "label": "Puterea Mecanică Concentrică (% P_max = F × v)",
+          "data": [null, null, null, null, null, 0, 56, 84, 100, 94, 54, 0],
+          "borderColor": "#0284c7",
+          "backgroundColor": "rgba(2, 132, 199, 0.14)",
+          "borderDash": [6, 3],
+          "yAxisID": "y1",
+          "tension": 0.36,
+          "pointRadius": 4
+        }
+      ]
+    },
+    "options": {
+      "responsive": true,
+      "interaction": { "mode": "index", "intersect": false },
+      "plugins": {
+        "title": { "display": true, "text": "Curba Forță–Viteză (Hill) și Fereastra de Putere Mecanică Maximă" }
+      },
+      "scales": {
+        "x": { "title": { "display": true, "text": "Viteza de contracție (% v_max: negativ = Excentric | 0 = Izometric | pozitiv = Concentric)" } },
+        "y": { "type": "linear", "position": "left", "min": 0, "max": 140, "title": { "display": true, "text": "Forță (% F_izometric)" } },
+        "y1": { "type": "linear", "position": "right", "min": 0, "max": 110, "grid": { "drawOnChartArea": false }, "title": { "display": true, "text": "Putere Concentrică (% P_max)" } }
+      }
+    }
+  }
+}

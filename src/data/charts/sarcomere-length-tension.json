@@ -1,0 +1,104 @@
+{
+  "chartId": "sarcomere-length-tension",
+  "title": "Curba Tensiune – Lungime a Sarcomerului (Tensiune Activă Actomiozinică, Pasivă Titină și Totală)",
+  "moduleReference": "M01 & M03 — Ultrastructura Sarcomerului și Mușchii Biarticulari (01-anatomie-functionala-aparat-locomotor.mdx)",
+  "sources": [
+    "Manual Curs Instructor Fitness – Partea 1: Teorie (Cap. 3.4 & 3.6 Relația lungime-tensiune, PDF pp. 22–25, 36)",
+    "OpenStax Anatomy & Physiology 2e – Cap. 10.3 & 10.4: Sarcomere Length-Tension Relationship (CC BY 4.0)",
+    "Gordon, Huxley & Julian (1966) / LibreTexts Exercise Physiology (CC BY 4.0)"
+  ],
+  "axes": {
+    "x": {
+      "key": "sarcomereLengthUm",
+      "label": "Lungimea sarcomerului (µm) și % din lungimea de repaus (L0 = 2,10 µm)",
+      "unit": "µm"
+    },
+    "y": {
+      "key": "tensionPctMaxActive",
+      "label": "Tensiune relativă (% din tensiunea izometrică activă maximă)",
+      "unit": "%",
+      "min": 0,
+      "max": 150
+    }
+  },
+  "physiologicalZones": [
+    {
+      "rangeUm": "1,25 – 1,75 µm (60% – 83% L0)",
+      "zoneNameRo": "Insuficiență Activă (Scurtare Excesivă)",
+      "mechanismRo": "Filamentele subțiri de actină din jumătățile opuse se încalecă reciproc, iar filamentele groase de miozină lovesc liniile Z.",
+      "gymExampleRo": "Gastrocnemianul la Seated Calf Raise (genunchi la 90°) sau ischiogambierii la Hip Thrust cu genunchiul flectat."
+    },
+    {
+      "rangeUm": "2,00 – 2,25 µm (95% – 107% L0; in-vivo până la ~120%)",
+      "zoneNameRo": "Platoul Optim de Suprapunere",
+      "mechanismRo": "Număr maxim posibil de punți transversale între capetele de miozină și situsurile active ale actinei.",
+      "gymExampleRo": "Poziția de forță maximă la jumătatea cursei sau la ischiogambierii pre-întinși din șold în Seated Leg Curl."
+    },
+    {
+      "rangeUm": "2,40 – 3,65 µm (115% – 174% L0)",
+      "zoneNameRo": "Ramura Descendentă Activă + Creșterea Exponențială a Tensiunii Pasive (Titina)",
+      "mechanismRo": "Suprapunerea actină–miozină scade spre zero, dar proteina gigantică Titina și colagenul perimisial preiau tensiunea pasivă elastică, stimulând sarcomerogeneza în serie (hipertrofia mediată de alungire!).",
+      "gymExampleRo": "Poziția de jos la Romanian Deadlift (RDL), Overhead Triceps Extension sau Incline Dumbbell Curl."
+    }
+  ],
+  "points": [
+    { "sarcomereLengthUm": 1.25, "pctRestingLength": 60, "label": "1,25 µm (60%)", "activeTensionPct": 12, "passiveTensionPct": 0, "totalTensionPct": 12 },
+    { "sarcomereLengthUm": 1.45, "pctRestingLength": 69, "label": "1,45 µm (69%)", "activeTensionPct": 44, "passiveTensionPct": 0, "totalTensionPct": 44 },
+    { "sarcomereLengthUm": 1.65, "pctRestingLength": 79, "label": "1,65 µm (79%)", "activeTensionPct": 74, "passiveTensionPct": 0, "totalTensionPct": 74 },
+    { "sarcomereLengthUm": 1.85, "pctRestingLength": 88, "label": "1,85 µm (88%)", "activeTensionPct": 90, "passiveTensionPct": 0, "totalTensionPct": 90 },
+    { "sarcomereLengthUm": 2.00, "pctRestingLength": 95, "label": "2,00 µm (95%)", "activeTensionPct": 100, "passiveTensionPct": 1, "totalTensionPct": 101 },
+    { "sarcomereLengthUm": 2.15, "pctRestingLength": 102, "label": "2,15 µm (Optim)", "activeTensionPct": 100, "passiveTensionPct": 3, "totalTensionPct": 103 },
+    { "sarcomereLengthUm": 2.25, "pctRestingLength": 107, "label": "2,25 µm (107%)", "activeTensionPct": 99, "passiveTensionPct": 6, "totalTensionPct": 105 },
+    { "sarcomereLengthUm": 2.50, "pctRestingLength": 119, "label": "2,50 µm (119%)", "activeTensionPct": 82, "passiveTensionPct": 16, "totalTensionPct": 98 },
+    { "sarcomereLengthUm": 2.80, "pctRestingLength": 133, "label": "2,80 µm (133%)", "activeTensionPct": 59, "passiveTensionPct": 34, "totalTensionPct": 93 },
+    { "sarcomereLengthUm": 3.10, "pctRestingLength": 148, "label": "3,10 µm (148%)", "activeTensionPct": 37, "passiveTensionPct": 60, "totalTensionPct": 97 },
+    { "sarcomereLengthUm": 3.40, "pctRestingLength": 162, "label": "3,40 µm (162%)", "activeTensionPct": 16, "passiveTensionPct": 95, "totalTensionPct": 111 },
+    { "sarcomereLengthUm": 3.65, "pctRestingLength": 174, "label": "3,65 µm (174%)", "activeTensionPct": 0, "passiveTensionPct": 138, "totalTensionPct": 138 }
+  ],
+  "chartJs": {
+    "type": "line",
+    "data": {
+      "labels": ["1,25 µm (60%)", "1,45 µm", "1,65 µm (79%)", "1,85 µm", "2,00 µm", "2,15 µm (Optim)", "2,25 µm", "2,50 µm (119%)", "2,80 µm", "3,10 µm", "3,40 µm", "3,65 µm (174%)"],
+      "datasets": [
+        {
+          "label": "Tensiune Activă (Punți Actină–Miozină %)",
+          "data": [12, 44, 74, 90, 100, 100, 99, 82, 59, 37, 16, 0],
+          "borderColor": "#e11d48",
+          "backgroundColor": "rgba(225, 29, 72, 0.14)",
+          "fill": true,
+          "tension": 0.3,
+          "pointRadius": 4
+        },
+        {
+          "label": "Tensiune Pasivă Elastică (Titină + Țesut Conjunctiv %)",
+          "data": [0, 0, 0, 0, 1, 3, 6, 16, 34, 60, 95, 138],
+          "borderColor": "#0284c7",
+          "borderDash": [5, 4],
+          "fill": false,
+          "tension": 0.35,
+          "pointRadius": 3
+        },
+        {
+          "label": "Tensiune Totală (Activă + Pasivă %)",
+          "data": [12, 44, 74, 90, 101, 103, 105, 98, 93, 97, 111, 138],
+          "borderColor": "#059669",
+          "borderWidth": 2.5,
+          "fill": false,
+          "tension": 0.32,
+          "pointRadius": 3
+        }
+      ]
+    },
+    "options": {
+      "responsive": true,
+      "interaction": { "mode": "index", "intersect": false },
+      "plugins": {
+        "title": { "display": true, "text": "Curba Tensiune–Lungime a Sarcomerului: Activă, Pasivă (Titină) și Totală" }
+      },
+      "scales": {
+        "x": { "title": { "display": true, "text": "Lungimea sarcomerului (µm / % din L0)" } },
+        "y": { "min": 0, "max": 150, "title": { "display": true, "text": "Tensiune (% din maximul activ izometric)" } }
+      }
+    }
+  }
+}

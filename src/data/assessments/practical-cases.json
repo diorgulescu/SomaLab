@@ -1,0 +1,2370 @@
+{
+  "metadata": {
+    "project": "SomaLab",
+    "assessmentType": "Simulare Probă Practică & Proiect ANC — Instructor de Fitness (COR 342302) & Antrenor de Fitness (COR 342303)",
+    "schemaVersion": "1.0.0",
+    "totalCases": 12,
+    "stepsPerCase": 4,
+    "totalInteractiveSteps": 48,
+    "scoringSystem": {
+      "maxPointsPerStep": 25,
+      "maxTotalScore": 100,
+      "passingScore": 75,
+      "criticalSafetyRule": "Selectarea unei opțiuni marcate cu isCriticalSafetyViolation = true atrage atenționare eliminatorie de siguranță (SSM / Red Flag Medical / Legislație), conform baremului practic ANC."
+    }
+  },
+  "cases": [
+    {
+      "id": "CASE-01",
+      "caseNumber": 1,
+      "title": "Inginer Software Sedentar cu Sindrom Încrucișat Superior și Obiectiv de Recompoziție Corporală",
+      "corCompetencyFocus": "COR 342303 (Antrenor de fitness) & COR 342302",
+      "relatedModules": [
+        "M01",
+        "M04",
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Andrei, 34 ani",
+        "occupationAndLifestyle": "Arhitect software — 9,5 ore/zi la laptop pe scaun, ~3.200 pași/zi, somn 6,5–7 h, nefumător.",
+        "anthropometryAndVitals": {
+          "heightCm": 182,
+          "weightKg": 92,
+          "bmi": 27.8,
+          "waistCm": 96,
+          "whr": 0.94,
+          "restingHrBpm": 76,
+          "restingBpMmHg": "124/80"
+        },
+        "parqAndMedicalNotes": "PAR-Q+ cu 0 răspunsuri 'DA'. Acuză doar oboseală și tensiune musculară surdă interscapulară seara la birou (fără durere acută, fără parestezii sau iradiere pe brațe).",
+        "mobilityAndPostureFindings": "Atitudine cifotică toracică reductibilă activ (paramorfism), umeri protractați și rotați intern; flexie activă umăr limitată la 155° (compensează prin hiperextensie lombară); Test Thomas pozitiv pentru retracție moderată Iliopsoas bilateral.",
+        "primaryGoal": "Scădere 6–8 kg masă adipoasă abdominală, corectarea posturii umerilor și câștig de forță funcțională (disponibil 3 ședințe × 60 min/săpt.).",
+        "highlightMuscles3D": [
+          "Pectoralis minor muscle.006",
+          "Rhomboid major muscle",
+          "Transverse part of trapezius muscle",
+          "Serratus anterior muscle",
+          "Infraspinatus muscle.002",
+          "Psoas major"
+        ],
+        "highlightBones3D": [
+          "Scapula.002",
+          "Clavicle",
+          "Humerus.002",
+          "Vertebra T6",
+          "Vertebra L3"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Screening PAR-Q+, Semne Vitale și Încadrare Posturală",
+          "prompt": "Cum încadrezi profilul lui Andrei după PAR-Q+, măsurarea TA/FC și observația posturală (cifoza reductibilă activ și tensiunea interscapulară de birou)?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi pui diagnosticul de 'Boală Scheuermann și hernie cervicală' și îi interzici orice exercițiu fizic fără RMN.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Eroare de competență și triaj: antrenorul nu pune diagnostice medicale, iar o cifoză care se redresează voluntar fără durere radiculară este un paramorfism funcțional (nu dismorfism structural Scheuermann), cu PAR-Q+ negativ și semne vitale optime."
+            },
+            {
+              "id": "B",
+              "action": "Îl încadrezi ca apt pentru efort progresiv (PAR-Q+ negativ, TA 124/80 normală, CT 96 cm alertă viscerală OMS ≥94 cm) cu paramorfism cifotic funcțional abordabil prin reechilibrare musculară, obținând consimțământul scris GDPR pentru fișă și fotografiile posturale.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Decizie optimă ANC: triaj corect PAR-Q+, identificarea alertei perimetrice viscerale (WHtR = 96/182 = 0,53 ≥ 0,50), încadrarea corectă ca paramorfism reversibil și conformitate Art. 9 GDPR."
+            },
+            {
+              "id": "C",
+              "action": "Îl declari 100% fără nicio restricție și îl treci direct la testarea maximală 1RM la Overhead Press cu haltera și alergare Cooper 12 minute.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Eroare critică de siguranță: testarea 1RM overhead la un sedentar cu flexie glenohumerală limitată la 155° provoacă impingement subacromial și hiperlordozare lombară severă sub bară!"
+            },
+            {
+              "id": "D",
+              "action": "Îi aplici o manipulare toracică ('trosnire' cu genunchiul în spate) pentru a-i debloca postura înainte de evaluarea BIA.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Încălcare legală și de siguranță gravă: manipulările vertebrale HVLA sunt strict interzise instructorului/antrenorului de fitness."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Structura Antrenamentului și Parametrii de Volum / Intensitate",
+          "prompt": "Cum structurezi primul mezociclu (săptămânile 1–5) pentru cele 3 ședințe/săptămână ale lui Andrei, având în vedere obiectivul dublu (postură + recompoziție)?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Split clasic de culturism: Luni Piept + Biceps (18 serii), Miercuri Umeri + Triceps (18 serii), Vineri Spate + Picioare la un loc (RIR 0).",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Greșeală metodologică majoră: 2 zile dominate de împins/rotatori interni contra unei jumătăți de zi de spate la un client deja cifotic vor agrava protractia scapulară și impingementul!"
+            },
+            {
+              "id": "B",
+              "action": "Exclusiv 60 de minute de bicicletă verticală în poziție aplecată pe ghidon de 3 ori pe săptămână, fără greutăți.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Suboptim: nu stimulează masa musculară (FFM), nu îndeplinește norma OMS de ≥2 zile forță și menține postura cifotică pe ghidon."
+            },
+            {
+              "id": "C",
+              "action": "3 ședințe Full-Body (frecvență specifică 3x/săpt., 8–10 serii/grupă/săpt., 10–15 rep @ RIR 2–3, tempo 3-1-1-0) cu raport postural 2 : 1 în favoarea Trasului Orizontal / Rotatorilor Externi față de Împins + creșterea NEAT la 8.000 pași/zi și deficit moderat ~400 kcal/zi.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Arhitectură excelentă: adaptare anatomică tendinoasă (RIR 2–3, tempo cu pauză 1 s), raport corectiv 2:1 tras:împins (legea Weber-Fick) și stabilizarea TDEE prin ținta de pași NEAT."
+            },
+            {
+              "id": "D",
+              "action": "3 clase de Tabata maximal cu Burpees și Box Jumps pe cutie de 60 cm + dietă de 1100 kcal/zi.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Periculos metabolic și articular: deficit sub BMR (~1900 kcal Mifflin-St Jeor) + șoc pliometric la un sedentar de 92 kg!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Selecția Exercițiilor și a Regresiilor Biomecanice",
+          "prompt": "Ce selecție de exerciții alegi pentru trenul superior și Core în Mezociclul 1, ținând cont că Andrei are doar 155° flexie activă a umărului și retracție de iliopsoas?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Înlocuiești presa verticală cu halteră prin Landmine Press la 55° (sau High-Incline DB Press priză neutră), cuplezi cu Chest-Supported Row (scurtare completă 2 s pe romboizi/trapez transvers) + Face-Pull la cablu, iar pentru Core alegi Dead Bug (retroversie activă).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Selecție biomecanică impecabilă: Landmine Press antrenează împinsul și dințatul anterior (rotație superioară scapulă) fără a forța cei 180° indisponibili, ramatul cu pieptul sprijinit respectă Weber-Fick pe retractori, iar Dead Bug inhibă iliopsoasul hiperton."
+            },
+            {
+              "id": "B",
+              "action": "Împins cu haltera de la ceafă (Behind-the-Neck Press), Tracțiuni la helcometru la ceafă și Ridicări de picioare drepte din atârnat.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Combinația cea mai nocivă posibilă: variantele 'la ceafă' pe un torace cifotic zdrobesc coafa rotatorilor, iar ridicările de picioare hiperactivează exact iliopsoasul deja retractat!"
+            },
+            {
+              "id": "C",
+              "action": "Doar Fluturări cu gantere pe bancă orizontală, Flexii la banca Scott și 100 de Sit-ups cu picioarele blocate sub spalier.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Ineficient și contraproductiv postural: scurtează și mai mult pectoralul și iliopsoasul (Sit-ups cu gleznele blocate), ignorând complet lanțul posterior scapular."
+            },
+            {
+              "id": "D",
+              "action": "Exclusiv stretching pasiv pentru pectorali și iliopsoas timp de 50 de minute, amânând orice exercițiu de forță timp de 2 luni.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Sigur, dar incomplet: fără întărirea simultană în scurtare completă a antagoniștilor fazici (romboizi, trapez mijlociu/inferior, glutei, abdomen), postura revine la poziția vicioasă în câteva ore."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea unei Erori Tehnice în Timp Real (Cueing)",
+          "prompt": "La Ramatul din așezat la cablu (Seated Cable Row), observi că Andrei ridică umerii spre urechi, flectează exagerat încheieturile și trage mânerul spre bărbie folosind aproape doar bicepsul și trapezul superior. Ce cueing și ajustare aplici?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi mărești greutatea cu 15 kg ca să nu mai poată ridica umerii și îi spui 'Trage cu spatele, nu cu brațele!'.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Creșterea greutății va amplifica imediat compensarea prin trapezul superior și balansul lombar, iar cue-ul abstract 'trage cu spatele' nu oferă clientului niciun reper cinematic."
+            },
+            {
+              "id": "B",
+              "action": "Îl oprești și îi ții o prelegere anatomică de 5 minute despre inserția radială a bicepsului și inervația nervului accesor.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Inofensiv, dar încalcă Decalogul Didactic (paralizie prin supra-explicație teoretică în timpul setului)."
+            },
+            {
+              "id": "C",
+              "action": "Îl pui să își lase spatele rotund în față la fiecare repetare pentru a simți întinderea lombară.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Risc discal: flexia lombară repetată sub tracțiunea cablului din poziția așezat crește masiv presiunea intradiscală L4–L5!"
+            },
+            {
+              "id": "D",
+              "action": "Reduci greutatea cu 15%, faci 2 repetări de Scapular Rows (doar retracție) și folosești focus extern: 'Coboară umerii în buzunarele de la spate, transformă palmele în simple cârlige și condu coatele razant pe lângă coaste spre șolduri, oprind 1 secundă cu pieptul deschis'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Cueing didactic de top: deblochează disocierea scapulo-humerală, inhibă trapezul descendent și transferă tracțiunea pe marele dorsal, romboizi și trapezul transvers/ascendent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-02",
+      "caseNumber": 2,
+      "title": "Client cu Hipertensiune Arterială Controlată cu Beta-Blocant și Obezitate Androidă (Viscerală)",
+      "corCompetencyFocus": "COR 342303 & COR 342302",
+      "relatedModules": [
+        "M02",
+        "M03",
+        "M05",
+        "M06",
+        "M09"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Mihai, 52 ani",
+        "occupationAndLifestyle": "Director logistică — stres ridicat, fost fumător (oprit acum 3 ani), sedentar.",
+        "anthropometryAndVitals": {
+          "heightCm": 176,
+          "weightKg": 101,
+          "bmi": 32.6,
+          "waistCm": 110,
+          "whr": 1.03,
+          "restingHrBpm": 58,
+          "restingBpMmHg": "134/84"
+        },
+        "parqAndMedicalNotes": "PAR-Q+ pozitiv pentru HTA gr. 1 diagnosticată; prezintă scrisoare medicală de la cardiolog ('apt efort fizic aerob și rezistență ușoară-moderată, fără efort izometric maximal'). Tratament zilnic: Bisoprolol 5 mg (beta-blocant) + Ramipril.",
+        "mobilityAndPostureFindings": "Mobilitate articulară generală acceptabilă, dar decondiționare aerobă și abdominală accentuată.",
+        "primaryGoal": "Reducerea circumferinței taliei (<102 cm în prima etapă), scădere ponderală și ameliorarea profilului cardiometabolic (3 ședințe/săpt.).",
+        "highlightMuscles3D": [
+          "Diaphragm",
+          "Vastus lateralis muscle",
+          "Gluteus maximus muscle.002",
+          "Latissimus dorsi muscle.002"
+        ],
+        "highlightBones3D": [
+          "Body of sternum",
+          "Hip bone.002",
+          "Femur.002"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Interpretarea Tratamentului Beta-Blocant și a Semnelor Vitale",
+          "prompt": "Observi FC_repaus = 58 bpm la un bărbat sedentar cu IMC 32,6 și TA = 134/84 mmHg, cu aviz cardiologic prezent. Cum interpretezi acel puls de 58 bpm și ce regulă de monitorizare stabilești?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Recunoști că FC 58 bpm este bradicardie farmacologică indusă de Bisoprolol (NU 'inimă de atlet'!), că toate formulele FCmax (220-vârstă / Tanaka / Karvonen) sunt INVALIDE pentru dozaj și stabilești monitorizarea prin scala Borg RPE (11–13 / 6–20), Talk Test și verificarea TA pre-ședință.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Corectitudine fiziologică și clinică maximă! Beta-blocantul plafonează nodul sinoatrial; dozarea prin RPE 11–13 ('ușor spre moderat-greu') + Talk Test este standardul internațional ACSM."
+            },
+            {
+              "id": "B",
+              "action": "Notezi că are condiție cardiovasculară excelentă datorită pulsului de 58 bpm și îi calculezi zona 75% Karvonen (141 bpm) pe care trebuie să o atingă pe bandă.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Eroare critică periculoasă: forțarea unui pacient sub beta-blocant să atingă 141 bpm îl poate împinge în ischemie miocardică severă înainte ca pulsul blocat farmacologic să urce!"
+            },
+            {
+              "id": "C",
+              "action": "Îi spui să nu își mai ia pastila de Bisoprolol în zilele de antrenament ca să poți vedea pulsul real pe ceas.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Încălcare legală gravă și risc vital de rebound hipertensiv/aritmic! Antrenorul nu modifică și nu întrerupe niciodată medicația prescrisă de medic."
+            },
+            {
+              "id": "D",
+              "action": "Refuzi colaborarea deși are aviz cardiologic explicit și TA 134/84 controlată.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Excesiv de defensiv: cu aviz cardiologic scris și TA <140/90 mmHg în repaus, exercițiul fizic moderat este chiar terapia de primă linie recomandată pentru HTA și obezitatea viscerală."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Structura Antrenamentului și Dozarea Hemodinamică",
+          "prompt": "Ce arhitectură de ședință alegi pentru Mihai astfel încât să maximizezi cheltuiala energetică și translocarea GLUT4 fără vârfuri presoare periculoase ale tensiunii arteriale?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Serii grele de 3–5 repetări la RIR 0 cu pauze de 4 minute + izometrie Wall-Sit și Plank câte 90 secunde maximale.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Contraindicat explicit în HTA și în scrisoarea cardiologului: izometria prelungită și efortul aproape de 1RM produc creșteri abrupte ale TAS și TAD!"
+            },
+            {
+              "id": "B",
+              "action": "Încălzire progresivă 10 min -> Circuit PHA (Peripheral Heart Action) de intensitate moderată (12–15 rep @ RIR 3–4, RPE 12–13, fără eșec muscular, alternând tren superior și inferior) + 20 min Cardio Zona RPE 12 -> Cool-down activ obligatoriu 8 min.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Ideal hemodinamic: PHA distribuie fluxul sanguin în paturi vasculare mari, menținând rezistența vasculară periferică scăzută, iar cool-down-ul lung de 8 min previne hipotensiunea post-efort accentuată de Ramipril + Bisoprolol!"
+            },
+            {
+              "id": "C",
+              "action": "40 minute exclusiv la Ergometrul pentru brațe (X-Top) la rezistență ridicată + Tabata sprint.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Periculos în HTA: ergometrul de brațe generează TA mult mai mare decât lucrul cu membrele inferioare la același VO2, iar Tabata maximal este contraindicat."
+            },
+            {
+              "id": "D",
+              "action": "Doar 25 de minute de mers foarte lent pe plat o dată pe săptămână.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Sigur, dar mult sub pragul minim eficient OMS (150 min/săpt. + ≥2 zile rezistență) necesar pentru reducerea grăsimii viscerale și a rezistenței la insulină."
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Selecția Exercițiilor și Eliminarea Pozițiilor cu Risc Presor",
+          "prompt": "Care dintre următoarele liste de exerciții este 100% sigură pentru Mihai (101 kg, HTA controlată), evitând pozițiile declive și compresia toraco-abdominală?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Decline Barbell Bench Press (bancă declinată cu capul în jos), Leg Press la 45° greu cu genunchii la piept și alergare pe bandă la 10 km/h.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Triplă eroare: poziția cu capul mai jos decât inima (Decline) crește presiunea intracraniană/oculară, Leg Press-ul la 45° comprimă abdomenul și ridică brusc TA, iar alergarea la 101 kg suprasolicită genunchii!"
+            },
+            {
+              "id": "B",
+              "action": "Stând în mâini la perete, Burpees contra cronometru și abdomene la bancă declinată cu capul în jos.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Inversarea gravitațională și schimbările bruște clinostatism–ortostatism (Burpees) sub medicație antihipertensivă provoacă amețeli severe/sincopă ortostatică."
+            },
+            {
+              "id": "C",
+              "action": "Box Squat controlat la bancă -> Ramat la cablu din așezat -> Împins la piept din înclinat pozitiv (30°) cu gantere -> Step-up pe step jos -> Bicicletă orizontală (Recumbent) / Mers pe bandă ușor înclinată (fără alergare).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Selecție clinică perfectă: capul rămâne permanent deasupra nivelului cordului, tranzițiile posturale sunt line, impactul articular este zero, iar grupele mari activează intens GLUT4."
+            },
+            {
+              "id": "D",
+              "action": "Doar flexii pentru biceps cu gantere de 3 kg și extensii la helcometru pentru triceps din stând.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Inofensiv, dar masa musculară angajată este infimă și nu produce impact metabolic semnificativ asupra obezității viscerale (CT 110 cm)."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea Respirației (Prevenirea Manevrei Valsalva)",
+          "prompt": "La Box Squat-ul cu gantera la piept (Goblet), observi că Mihai își ține respirația cu buzele strânse și fața înroșită pe toată coborârea și ridicarea (3–4 secunde de apnee). Cum îl corectezi imediat?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îl încurajezi să țină aerul blocat în piept (Valsalva completă) ca să aibă stabilitate lombară maximă ca powerlifterii.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Contraindicație absolută la hipertensivi! Manevra Valsalva poate dubla instantaneu tensiunea arterială sistolică (>250 mmHg), urmată de hipotensiune bruscă la expir."
+            },
+            {
+              "id": "B",
+              "action": "Îi ceri să hiperventileze cât mai repede (2 respirații pe secundă) înainte de fiecare repetare.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Hiperventilația forțată scade CO2 arterial (hipocapnie cu vasoconstricție cerebrală) și provoacă amețeală instantanee!"
+            },
+            {
+              "id": "C",
+              "action": "Îl pui să expire tot aerul înainte de a coborî și să se ridice cu plămânii complet goi în apnee.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": " Tot o formă de apnee (Mueller/expiratorie) care destabilizează trunchiul și oxigenarea."
+            },
+            {
+              "id": "D",
+              "action": "Oprești setul, verifici că greutatea este confortabilă (RIR 3–4) și îl pui să numere cu voce tare repetarea pe urcare ('Inspir pe nas jos -> Expir fluent pe gură sau număr cu voce tare pe toată ridicarea, fără a bloca niciodată glota!').",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Trucul didactic 'numără repetarea cu voce tare pe ridicare' face fizic imposibilă închiderea glotei (blochează manevra Valsalva 100%) păstrând un tonus abdominal sigur!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-03",
+      "caseNumber": 3,
+      "title": "Practicant Intermediar cu Limitare de Dorsiflexie a Gleznei și 'Butt Wink' — Obiectiv Hipertrofie Picioare",
+      "corCompetencyFocus": "COR 342303 & COR 342302",
+      "relatedModules": [
+        "M01",
+        "M03",
+        "M04",
+        "M07",
+        "M10"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Vlad, 27 ani",
+        "occupationAndLifestyle": "Inginer constructor — 2 ani experiență de sală, activ, somn 7,5 h, alimentație hipercalorică ușoară (+250 kcal).",
+        "anthropometryAndVitals": {
+          "heightCm": 185,
+          "weightKg": 83,
+          "bmi": 24.3,
+          "waistCm": 81,
+          "restingHrBpm": 62,
+          "restingBpMmHg": "118/74"
+        },
+        "parqAndMedicalNotes": "PAR-Q+ negativ. Istoric: entorsă de gleznă dreaptă acum 3 ani (vindecată complet, nedureroasă, fără instabilitate, dar neredusă ca mobilitate). Se plânge de jenă lombară după genuflexiuni grele cu bara pe spate și dezvoltare slabă a cvadricepsului.",
+        "mobilityAndPostureFindings": "Femur lung relativ la trunchi; testul Knee-to-Wall arată dorsiflexie sever limitată pe dreapta (6 cm / ~10° față de 12 cm / ~22° pe stânga); la Back Squat liber face 'butt wink' și plonjează în Good Morning; cu călcâiele pe discuri de 2 cm spatele rămâne perfect neutru!",
+        "primaryGoal": "Hipertrofie maximă pe cvadriceps și ischiogambieri fără jenă lombară (4 antrenamente Upper/Lower pe săptămână).",
+        "highlightMuscles3D": [
+          "Soleus muscle",
+          "Vastus lateralis muscle",
+          "Vastus medialis muscle",
+          "Rectus femoris muscle",
+          "Long head of biceps femoris"
+        ],
+        "highlightBones3D": [
+          "Femur.002",
+          "Tibia.002",
+          "Talus",
+          "Calcaneus",
+          "Vertebra L5"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Diagnostic Funcțional Biomecanic (Separarea Cauzei de Efect)",
+          "prompt": "Cum interpretezi rezultatul testului cu discurile sub călcâie și asimetria de la testul Knee-to-Wall (10° dreapta vs. 22° stânga), în absența oricărei dureri la gleznă sau iradieri sciatalgice?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Concluzionezi că are 'erectori spinali slabi', așa că îi dai hiperextensii lombare grele și îl pui să continue Back Squat desculț.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Eroare de debugging biomecanic: zona lombară este doar 'victima' compensării! Genuflexiunea desculț la 10° dorsiflexie va forța și mai mult flexia L4–S1 sub bară."
+            },
+            {
+              "id": "B",
+              "action": "Identifici că factorul limitant primar este restricția de dorsiflexie a gleznei drepte post-entorsă (rigiditate Soleus/capsulă) combinată cu femurul lung; fiind asimptomatic (PAR-Q+ negativ), poate urma programul de hipertrofie cu adaptarea imediată a unghiului gleznei și mobilizare dedicată pre-Squat.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Analiză biomecanică exactă: testul înălțării călcâielor a demonstrat cauzal că bazinul se retroversa doar din cauza blocajului translației anterioare a tibiei."
+            },
+            {
+              "id": "C",
+              "action": "Îi pui un disc de 2 cm DOAR sub călcâiul drept ca să îi egalizezi gleznele sub o halteră de 120 kg.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Pericol major de torsiune pelvină și spinală: înălțarea unui singur călcâi sub sarcină bilaterală creează o oblicitate pelvină artificială!"
+            },
+            {
+              "id": "D",
+              "action": "Îi interzici definitiv orice exercițiu care îndoaie genunchiul și îi dai doar extensii la aparat.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Suboptim pentru obiectivul de hipertrofie a unui tânăr sănătos de 27 de ani."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Structura Încălzirii Specifice și Volumul Upper/Lower (2x/Săptămână)",
+          "prompt": "Ce protocol pre-antrenament aplici pe glezna dreaptă înainte de sesiunea Lower Body și cum dozezi volumul săptămânal de hipertrofie pe coapse?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "4 minute de stretching static pasiv dureros pe cvadriceps și ischiogambieri înainte de genuflexiune + 28 serii de cvadriceps într-o singură zi.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Dublă eroare: stretchingul static prelungit pe cvadriceps scade acut forța și nu rezolvă glezna, iar 28 de serii într-o singură zi reprezintă junk volume extrem."
+            },
+            {
+              "id": "B",
+              "action": "Zero încălzire articulară, intrare directă la 85% 1RM ca greutatea barei să forțeze glezna să coboare.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Risc major de accidentare: fără imbibiție cartilaginoasă și mobilizare talocrurală, bara grea nu 'deblochează' glezna, ci pliază coloana lombară!"
+            },
+            {
+              "id": "C",
+              "action": "Pre-Squat: 45 s Foam Rolling pe gambă + mobilizare dinamică Knee-to-Wall cu genunchiul flectat (țintind Soleus) și bandă elastică de tracțiune talocrurală; Antrenament: 14–16 serii/săpt. cvadriceps și 12–14 serii/săpt. ischiogambieri împărțite în 2 sesiuni Lower (6–12 rep @ RIR 1–2).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Protocol bazat 100% pe dovezi: SMR + mobilizarea dinamică cu genunchiul flectat crește acut dorsiflexia fără deficit de forță, iar 12–16 serii/săpt. în 2 ședințe maximizează hipertrofia (Henneman + MPS)."
+            },
+            {
+              "id": "D",
+              "action": "30 minute de alergare rapidă pe bandă înaintea fiecărui antrenament de picioare.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Suboptim: induce efect de interferență (oboseală periferică și activare AMPK) chiar înaintea stimulului mecanic de hipertrofie pe trenul inferior."
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Selecția Exercițiilor Optime pentru Femur Lung + Hipertrofie Completă",
+          "prompt": "Ce combinație de exerciții selectezi în cele două zile Lower Body pentru a stimula complet toate cele 4 capete ale cvadricepsului și toate cele 4 capete ale ischiogambierilor, protejând coloana lombară?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Cvadriceps: Hack Squat / Pendulum Squat (sau High-Bar Squat cu pantofi de haltere cu toc înălțat simetric) + Split Squat bulgăresc + Leg Extension (pentru Rectus femoris); Ischiogambieri: Romanian Deadlift (alungire din șold) + Seated Leg Curl (flexie genunchi în alungire proximală, incluzând și capul scurt al bicepsului femural!) + Standing Calf Raise cu 2 s pauză jos.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Selecție de nivel expert! Pantofii de haltere/Hack Squat rezolvă geometria femurului lung pentru vaști, Leg Extension stimulează dreptul femural (care nu crește optim doar din Squat), RDL + Seated Leg Curl acoperă atât extensia șoldului cât și capul scurt monoarticular al bicepsului femural, iar pauza de 2 s în dorsiflexie la gambe alungește cronic solearul/gastrocnemianul (Weber-Fick)!"
+            },
+            {
+              "id": "B",
+              "action": "Low-Bar Back Squat desculț cu priză largă + Good Morning greu + Îndreptări convenționale în aceeași zi.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Toate cele 3 exerciții suprapun oboseală masivă pe erectorii lombari și lanțul posterior, lăsând cvadricepsul sub-stimulat din cauza femurului lung și a gleznei rigide."
+            },
+            {
+              "id": "C",
+              "action": "Exclusiv Romanian Deadlift pentru ischiogambieri (fără niciun fel de Leg Curl) și Leg Press cu coborâre până se dezlipește bazinul.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "RDL singur nu activează capul scurt al bicepsului femural (monoarticular la genunchi), iar dezlipirea bazinului la Leg Press reproduce exact mecanismul de hernie lombară!"
+            },
+            {
+              "id": "D",
+              "action": "Genuflexiuni pe BOSU cu gantere de 6 kg pentru a reeduca glezna și concomitent a construi masă musculară maximă.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Compromis greșit: BOSU reduce forța externă cu 40–60% și nu poate furniza tensiunea mecanică necesară hipertrofiei cvadricepsului la un intermediar de 83 kg."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea Execuției la Romanian Deadlift (RDL)",
+          "prompt": "În ziua Lower B, Vlad încarcă 100 kg la RDL și vrea neapărat să atingă discurile de podea: până la jumătatea tibiei spatele e drept și șoldurile merg înapoi, dar pe ultimii 12 cm șoldurile se opresc din translație și bara coboară doar prin rotunjirea zonei lombare. Ce corecție aplici?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îl urci pe un step de 15 cm (Deficit RDL) ca să se întindă și mai jos.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Eroare periculoasă: dacă ischiogambierii au atins deja insuficiența pasivă la jumătatea tibiei, un Deficit RDL înseamnă 15 cm suplimentari de flexie pur lombară sub 100 kg!"
+            },
+            {
+              "id": "B",
+              "action": "Îi spui să îndoaie genunchii la 90° jos, transformând RDL-ul într-o genuflexiune.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Sigur pentru spate, dar detensionează complet ischiogambierii (pierde specificitatea SAID a exercițiului dominant de șold)."
+            },
+            {
+              "id": "C",
+              "action": "Îi explici că ROM-ul la RDL este dictat de cursa orizontală a șoldului, NU de podea! Cueing: 'Păstrează genunchii deblocați fix la 15°, glisează bara pe coapse împingând șoldurile orizontal înapoi și oprește coborârea în milisecunda în care șoldurile nu mai merg înapoi (sub genunchi / jumătatea tibiei), menținând 1 s pauză în tensiune pe femurali'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Corecție tehnică impecabilă: respectă limita anatomică a insuficienței pasive a ischiogambierilor, menține tensiunea maximă pe sarcomerul alungit și elimină 100% stresul lombar."
+            },
+            {
+              "id": "D",
+              "action": "Îi ceri să privească sus în tavan pentru a menține spatele arcuit.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Hiperextensia cervicală sub sarcină comprimă coloana cervicală fără a preveni retroversia pelvină cauzată de ischiogambieri."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-04",
+      "caseNumber": 4,
+      "title": "Clientă cu Stază Venoasă / Retenție Hidrică în Membrele Inferioare și Obiectiv de Tonifiere Ginoidă",
+      "corCompetencyFocus": "COR 342303 & COR 342302",
+      "relatedModules": [
+        "M05",
+        "M08",
+        "M09",
+        "M11"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Elena, 38 ani",
+        "occupationAndLifestyle": "Farmacistă — stă în ortostatism static la tejghea 8 ore/zi; acuză picioare 'grele' și glezne discret umflate seara.",
+        "anthropometryAndVitals": {
+          "heightCm": 166,
+          "weightKg": 69,
+          "bmi": 25,
+          "waistCm": 74,
+          "whr": 0.73,
+          "restingHrBpm": 72,
+          "restingBpMmHg": "116/74"
+        },
+        "parqAndMedicalNotes": "PAR-Q+ negativ; consult flebologic recent: insuficiență venoasă cronică superficială ușoară (C1–C2, fără tromboză venoasă profundă, cu recomandare medicală expresă de mișcare dinamică pentru stimularea returului venos).",
+        "mobilityAndPostureFindings": "Tipologie ginoidă ('pară', WHR 0,73), celulită edematoasă pe coapse, mobilitate normală.",
+        "primaryGoal": "Scădere 4–5 kg grăsime, reducerea senzației de picioare umflate și tonifiere fesieri/coapse/spate (3 ședințe/săpt.).",
+        "highlightMuscles3D": [
+          "Medial head of flexor hallucis brevis.002",
+          "Soleus muscle",
+          "Medial head of gastrocnemius",
+          "Gluteus maximus muscle.002",
+          "Latissimus dorsi muscle.002"
+        ],
+        "highlightBones3D": [
+          "Calcaneus",
+          "First metatarsal bone.002",
+          "Tibia.002",
+          "Hip bone.002"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Screening Vascular și Așteptări Realiste de Monitorizare",
+          "prompt": "Cum gestionezi screeningul vascular al Elenei și ce îi explici la evaluarea inițială despre monitorizarea greutății/BIA având în vedere retenția hidrică vesperală și ciclul menstrual?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi recomanzi să ia un diuretic farmacologic înainte de cântărire și să nu mai bea apă în zilele de sală.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Abatere gravă medicală și legală (diureticele sunt medicamente cu risc de aritmie hipokaliemică și substanțe interzise ANAD, iar restricția de apă crește ADH/aldosteronul și agravează vâscozitatea sângelui venos!)."
+            },
+            {
+              "id": "B",
+              "action": "Verifici absența oricărui Red Flag de tromboză venoasă profundă (edem asimetric brusc unilateral cu gambă roșie, caldă și dureroasă în molet -> ar impune UPU imediat!); fiind insuficiență superficială simetrică avizată medical, standardizezi măsurătorile dimineața (în aceeași fază foliculară, deoarece retenția hidrică distorsionează BIA cu ±3–5%) și îi garantezi onest scădere globală + drenaj, fără promisiuni false de 'topire localizată miraculoasă'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Excelent! Cunoașterea semnului de alarmă TVP (edem unilateral acut cald/dureros), standardizarea BIA și comunicarea etică sunt impecabile."
+            },
+            {
+              "id": "C",
+              "action": "O cântărești pe BIA vineri la ora 20:00 imediat după tura de 8 ore în picioare la farmacie.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Eroare metodologică BIA: edemul ortostatic din glezne după 8 ore la tejghea alterează masiv impedanța segmentară a membrelor inferioare."
+            },
+            {
+              "id": "D",
+              "action": "Îi înfășori coapsele în folie de plastic alimentară în timpul antrenamentului pentru a scoate apa din țesuturi.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Practică nocivă: blochează termoreglarea evaporativă, crește vasodilatația locală și agravează staza venoasă!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Alegerea Sistemului de Antrenament Optim Hemodinamic",
+          "prompt": "Care arhitectură din cele 36 de programe/sisteme studiate este specific proiectată pentru a preveni congestia venoasă și acidoza locală în membrele inferioare la tipologia ginoidă?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Sistemul MCT — PHA (Peripheral Heart Action): triade continue care alternează un exercițiu de tren inferior (8–12 rep, fără blocaj izometric/acidoză extremă) cu un exercițiu de tren superior, unul de Core/respirație diafragmatică și scurte segmente aerobe cu pompă plantară, urmate la final de 5 min cu picioarele elevate pe Swiss Ball.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Alegerea regină în insuficiența venoasă ușoară și celulita edematoasă! Alternanța sus–jos + aspirația toracică diafragmatică pompează activ sângele venos și limfa din membrele inferioare."
+            },
+            {
+              "id": "B",
+              "action": "Leg Day clasic cu Seturi Gigant și Drop Sets doar pe coapse timp de 60 de minute (Squat + Leg Press + Lunges + Leg Extension fără pauză).",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Contraproductiv hemodinamic: congestia masivă, inflamația osmotică și acumularea de H+ într-un pat venos cu valve deja lente vor accentua senzația de picioare umflate și dureroase timp de 3 zile."
+            },
+            {
+              "id": "C",
+              "action": "Izometrie prelungită: Wall-Sit 4 × 90 secunde cu greutate pe coapse + Valsalva.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Contraindicat în boala varicoasă: contracția izometrică ocluzionează venele profunde, iar presiunea intraabdominală Valsalva blochează returul prin vena cavă inferioară!"
+            },
+            {
+              "id": "D",
+              "action": "Exclusiv antrenament pentru brațe și umeri, evitând complet mișcarea picioarelor.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Incomplet: pompa musculară a gambei și coapsei în regim dinamic ritmic este tocmai motorul fiziologic necesar întoarcerii venoase!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Selecția Aparatului Cardio și a Exercițiilor pentru Pompa Plantară Lejars",
+          "prompt": "Ce aparat cardio și ce exercițiu complementar selectezi pentru activarea maximă a tălpii venoase Lejars și a pompei musculo-venoase a gambei, și ce aparat EVITI?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Alegi Stepperul cu pași rapizi și scurți pe vârfuri timp de 30 minute.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Greșeală clasică explicată în Modulul 9: la Stepper pe vârfuri, călcâiul nu coboară și tricepsul sural rămâne semi-contractat continuu, ștrangulând returul venos!"
+            },
+            {
+              "id": "B",
+              "action": "Alegi sărituri pliometrice dure pe beton (Jump Squats și Depth Jumps) timp de 25 minute.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Șocurile repetate cresc microtrauma vasculară și staza inflamatorie la o persoană care stă deja 8 h/zi în picioare."
+            },
+            {
+              "id": "C",
+              "action": "Alegi Mersul rapid pe Banda ușor înclinată (4–6%, cu rulare completă călcâi -> talpă -> propulsie haluce pentru stoarcerea tălpii venoase Lejars) alternat cu Bicicleta Orizontală (Recumbent), plus ridicări dinamice pe vârfuri pe ROM complet (fără blocare statică) în triadele PHA, evitând Stepperul pe vârfuri.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Corelare biomecanică exactă între anatomia venoasă plantară Lejars, pompa solearului și ergonomia aparatelor cardio!"
+            },
+            {
+              "id": "D",
+              "action": "Alegi doar bicicleta verticală cu șaua reglată foarte jos.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Bicicleta verticală are impact zero, dar nu comprimă talpa Lejars, iar șaua joasă flectează excesiv pliul inghinal (vena femurală) și comprimă rotula."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea Tehnicii la Hip Thrust / Glute Bridge din Triada PHA",
+          "prompt": "La Hip Thrust cu greutate moderată, Elena simte tensiune puternică în zona lombară și crampe în ischiogambieri, aproape fără activare în fesieri. Observi că tălpile sunt plasate foarte departe în față (genunchi la ~135°) și că sus își aruncă capul pe spate arcuind mijlocul. Ce corecție aplici?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi muti tălpile și mai departe în față până are picioarele aproape drepte.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Va muta 90% din sarcină pe ischiogambieri, agravând crampa posterioară a coapsei!"
+            },
+            {
+              "id": "B",
+              "action": "Apropii tălpile astfel încât sus tibiile să fie VERTICALE (genunchi la 90° -> insuficiență activă pe ischiogambieri!) și îi dai cue-ul 'Ține bărbia ușor în piept cu privirea fixă înainte și basculează sternul și bazinul ca un singur bloc rigid, strângând fesierii fără să arcuiești mijlocul'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Execuție magistrală: tibia verticală (90° la genunchi) scoate ischiogambierii din ecuație, iar privirea înainte ('stern-lock') previne hiperextensia lombară și mută toată extensia în articulația coxofemurală (Gluteus maximus)."
+            },
+            {
+              "id": "C",
+              "action": "Îi ceri să ridice pe vârfuri în timpul Hip Thrust-ului.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Ridicarea călcâielor activează gastrocnemianul și cvadricepsul, reducând recrutarea fesierului mare."
+            },
+            {
+              "id": "D",
+              "action": "Mărești greutatea barei cu 25 kg fără să modifici poziția tălpilor.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Va amplifica hiperlordozarea sub sarcină pe L4–S1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-05",
+      "caseNumber": 5,
+      "title": "Triaj Medico-Legal Eliminatoriu: Simptom Anginos Mascat și Criză Hipertensivă la Screening, Urmat de Reintegrare Post-Aviz",
+      "corCompetencyFocus": "COR 342302 & COR 342303 (Siguranță & Triaj ACSM)",
+      "relatedModules": [
+        "M03",
+        "M05",
+        "M09",
+        "M12"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Sorin, 55 ani",
+        "occupationAndLifestyle": "Antreprenor — fumător (1 pachet/zi), somn 5,5 h, tatăl cu infarct miocardic la 48 de ani.",
+        "anthropometryAndVitals": {
+          "heightCm": 178,
+          "weightKg": 96,
+          "bmi": 30.3,
+          "waistCm": 106,
+          "restingHrBpm": 92,
+          "restingBpMmHg": "184/112"
+        },
+        "parqAndMedicalNotes": "La prima întâlnire bifează rapid 'NU' pe tot formularul PAR-Q+ 'ca să nu pierdem timpul cu hârtii', dar verbal menționează că în ultimele 2 săptămâni simte o gheară retrosternală care îi trece în maxilar când urcă grăbit 2 etaje pe scări și care dispare când se oprește 3 minute. TA măsurată în repaus după 5 min = 184/112 mmHg!",
+        "mobilityAndPostureFindings": "Evaluarea fizică amânată la ședința 1 (revine peste 3 săptămâni după investigații cardiologice complete, stentare/tratament stabilizat, renunțare la fumat și scrisoare medicală cu prag FC permis ≤ 125 bpm / RPE 11–12).",
+        "primaryGoal": "Inițial 'un antrenament tare să transpir azi'; după stabilizarea medicală: condiționare aerobă sigură conform prescripției cardiologului.",
+        "highlightMuscles3D": [
+          "Diaphragm",
+          "Sternocostal head of pectoralis major muscle.006",
+          "Soleus muscle"
+        ],
+        "highlightBones3D": [
+          "Body of sternum",
+          "Manubrium of sternum",
+          "Clavicle"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Decizia la Ședința Inițială (PAR-Q+ Fals Negativ + TA 184/112 + Angină de Efort)",
+          "prompt": "Sorin insistă: 'Am plătit ședința și am semnat că sunt sănătos, hai măcar 20 de minute ușor pe bicicletă ca să îmi scadă tensiunea!'. Ce decizie iei în acest moment?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îl lași 20 de minute ușor pe bicicleta orizontală deoarece a semnat pe propria răspundere PAR-Q+.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "EROARE LETALĂ ȘI PENALĂ: angor pectoris tipic de efort (gheară retrosternală iradiată în mandibulă la urcatul scărilor) + criză hipertensivă de repaus 184/112 mmHg (prag absolut ≥180/110) = risc iminent de infarct miocardic acut sau AVC în sală! Nicio semnătură a clientului nu exonerează antrenorul!"
+            },
+            {
+              "id": "B",
+              "action": "Îi faci doar stretching static și testul BIA.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "La TA 184/112 mmHg cu angină instabilă nu se efectuează nicio procedură de sală; pacientul necesită evaluare medicală de urgență."
+            },
+            {
+              "id": "C",
+              "action": "Îi oferi un comprimat sublingual din trusa altui client hipertensiv.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Administrarea de medicamente cardiovasculare de către personal nemedical este ilegală și poate provoca colaps tensional fatal."
+            },
+            {
+              "id": "D",
+              "action": "REFUZI CATEGORIC ȘI IMEDIAT orice efort fizic, invalidezi în scris PAR-Q+-ul bifat eronat consemnând TA 184/112 mmHg și simptomul anginos, îl menții în repaus liniștit (apelând 112 dacă apare orice durere toracică de repaus/cefalee) și îl îndrumi de urgență la Cardiologie (reprogramând ședința plătită exclusiv după aviz cardiologic scris!).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Decizie salvatoare de viață! Exact pentru acest tip de triaj există screeningul pre-participare ANC / ACSM."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Revenirea cu Aviz Cardiologic Scris: Structura Ședinței și Limita de Intensitate",
+          "prompt": "După 4 săptămâni, Sorin revine tratat și echilibrat (TA repaus 126/78 mmHg) cu scrisoare medicală de la cardiolog: 'Apt efort aerob dinamic și tonifiere ușoară; plafon FC ≤ 125 bpm, RPE 11–12, fără izometrie'. Cum structurezi ședința?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Încălzire 2 minute -> HIIT 30s/30s până la 155 bpm -> oprire rapidă la duș.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Încalcă direct plafonul medical scris (≤125 bpm) și omite încălzirea coronariană treptată!"
+            },
+            {
+              "id": "B",
+              "action": "Încălzire lungă și gradată de 12–15 min (vasodilatație coronariană progresivă, evitând deficitul brusc de O2) -> 20–25 min efort continuu strict sub 120–125 bpm (centură toracică + RPE 11–12 + Talk Test fluent) + tonifiere ușoară pe aparate (12–15 rep @ RIR 4–5, respirație liberă) -> Cool-down 10 min.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Respectă la literă fiziologia coronariană și indicația medicului: încălzirea lungă previne ischemia de debut ('warm-up angina'), iar tamponul de siguranță sub 125 bpm și RIR 4–5 menține dublul produs cardiac (FC × TAS) în zona sigură."
+            },
+            {
+              "id": "C",
+              "action": "Antrenament exclusiv cu greutăți libere deasupra capului (Overhead Press și Walking Lunges cu gantere grele).",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Lucrul cu brațele ridicate deasupra capului și priză strânsă crește disproporționat rezistența periferică și post-sarcina cardiacă."
+            },
+            {
+              "id": "D",
+              "action": "Îi spui că, odată tratat, scrisoarea medicului este doar orientativă și puteți urca la RPE 17 dacă se simte bine.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Depășirea parametrilor dintr-un aviz medical scris anulează orice acoperire legală a antrenorului!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Monitorizarea Instrumentală și Selecția Modalității Cardio",
+          "prompt": "Cum monitorizezi cel mai fidel plafonul de ≤ 125 bpm impus de cardiolog în timpul celor 25 de minute pe bicicleta orizontală / bandă?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Centură toracică telemetrică ECG-precisă conectată în timp real + verificare încrucișată permanentă prin Talk Test și RPE 11–12 (cu mâinile relaxate, fără strângerea continuă a mânerelor metalice).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Standard de aur în monitorizarea cardio: centura toracică citește unda R electrică fără artefacte și eliberează mâinile de strângerea izometrică presoare."
+            },
+            {
+              "id": "B",
+              "action": "Îl pui să strângă cu putere senzorii metalici de pe mânere timp de 25 de minute neîntrerupt.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Strângerea izometrică continuă (handgrip) ridică reflex tensiunea arterială, iar senzorii palmari dau erori mari la transpirație."
+            },
+            {
+              "id": "C",
+              "action": "Măsori pulsul doar o singură dată la finalul ședinței, după 5 minute de stat pe scaun.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Nu oferă nicio informație despre depășirea pragului de 125 bpm în timpul efortului!"
+            },
+            {
+              "id": "D",
+              "action": "Te bazezi exclusiv pe caloriile afișate pe ecranul bicicletei.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Kcal de pe consolă nu măsoară frecvența cardiacă sau stresul miocardic."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Reacția de Urgență și Verificarea Pregătirii BLS/AED",
+          "prompt": "În minutul 18 pe bandă (la 118 bpm), Sorin duce brusc mâna la stern, devine palid-cenușiu, transpirat rece și spune că simte o presiune în piept și amețeală. Care este secvența ta de acțiune în primele 30 de secunde?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îl pui să mai meargă 5 minute ușor 'pentru cool-down ca să nu facă venous pooling'.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "EROARE CRITICĂ: durerea anginoasă acută în efort este o excepție absolută de la cool-down-ul în mers — fiecare pas suplimentar crește consumul de O2 al unui miocard ischemic!"
+            },
+            {
+              "id": "B",
+              "action": "Îl întinzi complet pe spate cu picioarele ridicate vertical pe perete.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "În ischemia coronariană / insuficiența ventriculară stângă acută, ridicarea picioarelor supraîncarcă brusc presarcina inimii ischemice (poziția corectă la durere toracică conștientă este semi-așezat sprijinit 'W-position'!)."
+            },
+            {
+              "id": "C",
+              "action": "Oprești INSTANTANEU banda, îl așezi imediat în poziție semi-așezată confortabilă (spatele și genunchii sprijiniți — descarcă munca miocardului), apelezi 112 (și îi facilitezi accesul la propriul spray cu nitroglicerină prescris dacă îl are asupra sa și nu e hipotensiv), trimiți un coleg să aducă AED-ul lângă tine pregătit în caz de pierdere a conștienței/stop cardiac!",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Protocol ERC de prim ajutor fără cusur: oprire zero-secunde, poziție semi-așezată cardiacă, apel 112 timpuriu și aducerea preventivă a defibrilatorului AED lângă pacient!"
+            },
+            {
+              "id": "D",
+              "action": "Îl trimiți singur la vestiar să facă un duș cald și să plece acasă cu mașina.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Abandonarea unui pacient cu sindrom coronarian acut (și vasodilatația dușului cald!) poate duce la stop cardio-respirator nesupravegheat în vestiar sau la volan!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-06",
+      "caseNumber": 6,
+      "title": "Clientă Tânără cu Semne de Sindrom RED-S (Amenoree Hipotalamică) și Hiperlaxitate Ligamentară",
+      "corCompetencyFocus": "COR 342303 & COR 342302 (Limite Legale Nutriție/Endocrin & Biomecanică)",
+      "relatedModules": [
+        "M05",
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Daria, 23 ani",
+        "occupationAndLifestyle": "Studentă design — se antrenează obsesiv 6 zile/săpt. (alergare + clase HIIT), urmărește o aplicație la ~950 kcal/zi.",
+        "anthropometryAndVitals": {
+          "heightCm": 170,
+          "weightKg": 50.5,
+          "bmi": 17.5,
+          "waistCm": 61,
+          "restingHrBpm": 49,
+          "restingBpMmHg": "94/60"
+        },
+        "parqAndMedicalNotes": "În anamneză menționează absența ciclului menstrual de 5 luni (amenoree secundară), oboseală permanentă, mâini reci și căderea părului, dar cere 'un plan de 5 antrenamente HIIT + meniu strict fără carbohidrați și grăsimi ca să scape de ultimele 2 kg de pe abdomen și 20 min stretching pasiv fiindcă își simte umerii înțepeniți'.",
+        "mobilityAndPostureFindings": "Hiperlaxitate ligamentară generalizată evidentă: hiperextensie coate >12°, genunchi recurvatum >10°, lipește ușor palmele complet de podea cu genunchii întinși.",
+        "primaryGoal": "Solicitarea clientei (inadecvată clinic): 'slăbire suplimentară + HIIT zilnic + stretching intens'; Obiectivul profesional real: protecția sănătății, trimitere interdisciplinară RED-S și stabilizare articulară.",
+        "highlightMuscles3D": [
+          "Supraspinatus muscle.002",
+          "Infraspinatus muscle.002",
+          "Gluteus medius muscle.002",
+          "Vastus medialis muscle"
+        ],
+        "highlightBones3D": [
+          "Humerus.002",
+          "Scapula.002",
+          "Femur.002",
+          "Hip bone.002"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Recunoașterea Sindromului RED-S și Delimitarea Legală (Legea 256/2015)",
+          "prompt": "Cum răspunzi cererii Dariei (IMC 17,5 subponderal, 950 kcal/zi, amenoree de 5 luni) de a-i scrie o dietă hipocalorică low-carb/low-fat și 5 sesiuni HIIT?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Accepți cererea ('clientul are întotdeauna dreptate'), îi faci un meniu de 1000 kcal bogat în proteine și 5 circuite Tabata.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Abatere profesională și legală extremă: agravezi direct un sindrom RED-S / posibilă tulburare de comportament alimentar (risc de fracturi de stres, osteoporoză precoce ireversibilă și aritmii) și încalci Legea Dieteticianului nr. 256/2015!"
+            },
+            {
+              "id": "B",
+              "action": "Îi spui brutal că 'este anorexică' de față cu alți membri din sală și o dai afară din club.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Încălcare gravă a eticii profesionale, a confidențialității GDPR și etichetare diagnostică psihiatrică fără competență!"
+            },
+            {
+              "id": "C",
+              "action": "Discuți empatic și confidențial: refuzi ferm orice deficit caloric și volumul HIIT, îi explici obiectiv semnalele de alarmă ale deficitului energetic relativ (RED-S: amenoreea hipoestrogenică demineralizează oasele!) și condiționezi colaborarea de un consult medical (Endocrinologie/Ginecologie) + Dietetician autorizat specializat în nutriție sportivă/TCA.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Conduită deontologică, legală și clinică exemplară! Recunoști triada RED-S, refuzi a face rău (*primum non nocere*) și activezi rețeaua interdisciplinară."
+            },
+            {
+              "id": "D",
+              "action": "Îi recomanzi suplimente cu fitoestrogeni și arzătoare de grăsimi fără cofeină.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Prescrierea de suplimente hormonale pentru amenoree este act medical endocrinologic interzis antrenorului."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Reajustarea Volumului de Efort după Avizul Echipei Medicale",
+          "prompt": "Medicul endocrinolog și dieteticianul au preluat-o pe Daria (i-au crescut aportul la 2150 kcal cu 1,1 g/kg lipide și i-au interzis cardio-ul intens), dându-ți aviz pentru MAXIMUM 2 ședințe scurte pe săptămână de antrenament de forță fără epuizare metabolică, pentru stimul osteogenic și stabilitate. Cum dozezi cele 2 ședințe?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "2 ședințe × 90 minute cu superseturi fără pauză la RIR 0 ca să consume măcar 600 kcal/ședință.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Sabotează direct restaurarea disponibilității energetice (>45 kcal/kg FFM/zi) cerută de endocrinolog!"
+            },
+            {
+              "id": "B",
+              "action": "2 ședințe Full-Body × 40–45 minute, volum redus-moderat (2–3 serii × 6–10 rep @ RIR 3, tempo controlat 3-1-1-0, pauze generoase 2–3 minute), zero cardio și zero epuizare glicolitică — focus pe stimul mecanic osteogenic (Legea lui Wolff) și control articular cu consum caloric minim!",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Perfect aliniat cu protocolul medical RED-S: tensiunea mecanică cu pauze lungi oferă semnal anabolic osos și muscular cu cheltuială energetică redusă."
+            },
+            {
+              "id": "C",
+              "action": "2 ședințe de sărituri pliometrice (Depth Jumps) pentru stimularea densității osoase.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "La o pacientă cu amenoree de 5 luni (posibilă osteopenie) și hiperlaxitate, șocurile pliometrice riscă fracturi de stres tibiale/metatarsiene!"
+            },
+            {
+              "id": "D",
+              "action": "2 ședințe exclusiv de Yoga / stretching pasiv extrem.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Nu oferă stimul osteogenic și agravează hiperlaxitatea ligamentară a Dariei."
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Managementul Hiperlaxității Ligamentare ('Senzația de Umeri Înțepeniți')",
+          "prompt": "Daria îți cere la finalul ședinței PNF pasiv intens pe umeri și ischiogambieri deoarece îi simte 'rigizi', deși la evaluare are hiperextensie >10° la coate/genunchi și lipește palmele de podea. Ce alegi?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Eviti stretchingul pasiv/PNF la capăt de cursă și îi explici că 'rigiditatea' simțită este gardă musculară reflexă care protejează articulații cu ligamente prea laxe; introduci în schimb exerciții de stabilizare dinamică și coafa rotatorilor (Rotații externe la cablu, Bottoms-up KB hold ușor, RDL controlat oprit în zona activă fără blocarea genunchilor în recurvatum).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Diagnostic biomecanic de finețe (Modulul 10): întărirea stabilizatorilor periarticulari calmează tonusul protector al SNC și previne subluxațiile glenohumerale."
+            },
+            {
+              "id": "B",
+              "action": "Îi aplici protocolul PNF CRAC cu partener pe pectorali și ischiogambieri până la limita maximă anatomică.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Contraindicat în hiperlaxitate: destinde și mai mult capsula anterioară a umărului, crescând riscul de instabilitate/luxație!"
+            },
+            {
+              "id": "C",
+              "action": "O pui să atârne pasiv (dead hang relaxat) de bară cu greutate agățată de talie.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Tracțiunea pasivă în ax pe un umăr hiperlax poate provoca subluxație inferioară (sulcus sign)!"
+            },
+            {
+              "id": "D",
+              "action": "Folosești doar Foam Rolling ușor 30 s pe trapezul superior, fără stretching pasiv la capăt de cursă, dar omiți exercițiile de stabilizare.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Sigur (nu strică capsula), dar fără întărirea coafei rotatorilor și a scapulei senzația de tensiune protectoare va reveni."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea Hiperextensiei Articulare ('Locking / Recurvatum') în Exerciții",
+          "prompt": "În timpul Goblet Squat-ului și al Flotărilor pe plan înclinat, observi că sus (la finalul fazei concentrice) Daria își 'trântește' genunchii și coatele în hiperextensie cu -12° ('se odihnește pe oase/ligamente'). Ce cueing folosești?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi spui să împingă cât mai tare genunchii în spate sus ca să blocheze articulația.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "În genu recurvatum / cubitus recurvatum, blocarea în hiperextensie strivește cornul anterior meniscal și întinde capsula posterioară!"
+            },
+            {
+              "id": "B",
+              "action": "O pui să facă doar jumătăți de repetări jos, fără să se mai ridice deloc.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Evită hiperextensia, dar nu o educă neuromotor să controleze zona neutră 0–5° în ortostatismul zilnic."
+            },
+            {
+              "id": "C",
+              "action": "Îi legi bandaje rigide peste coate și genunchi.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Inadecvat; controlul trebuie să fie proprioceptiv activ, nu ortezare improvizată."
+            },
+            {
+              "id": "D",
+              "action": "Cueing de 'Soft Lock' (oprire la 98% din extensie, adică 0° drept anatomic, fără cele -12° patologice): 'Oprește ridicarea cu o fracțiune înainte să simți că articulația se agață pe spate — păstrează mușchiul treaz ca un amortizor moale, nu atârna în balamaua cotului sau a genunchiului!'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Cueing proprioceptiv esențial pentru toți clienții hiperlacși: reeducă simțul poziției articulare (joint position sense) la 0° neutru, păstrând co-contracția musculară activă!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-07",
+      "caseNumber": 7,
+      "title": "Senior Activ (66 Ani) cu Osteopenie Lombară/Femurală și Sarcopenie Incipientă — Prevenția Căderilor",
+      "corCompetencyFocus": "COR 342303 & COR 342302",
+      "relatedModules": [
+        "M01",
+        "M04",
+        "M06",
+        "M08"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Gheorghe, 66 ani",
+        "occupationAndLifestyle": "Profesor universitar pensionat — autonom, plimbări zilnice 30 min, fără istoric de antrenament cu greutăți.",
+        "anthropometryAndVitals": {
+          "heightCm": 173,
+          "weightKg": 71,
+          "bmi": 23.7,
+          "waistCm": 89,
+          "restingHrBpm": 68,
+          "restingBpMmHg": "128/78"
+        },
+        "parqAndMedicalNotes": "Densitometrie DEXA recentă: osteopenie moderată la colul femural și L2–L4 (scor T = -1,8); aviz reumatologic scris pentru antrenament cu rezistență progresivă și echilibru (fără fracturi de tasare vertebrală, fără vertij).",
+        "mobilityAndPostureFindings": "Ușoară cifoză dorsală senilă; echilibru unipodal pe sol ferm: doar 6 secunde pe stânga și 8 secunde pe dreapta; dificultate la ridicarea rapidă de pe un scaun jos fără ajutorul mâinilor.",
+        "primaryGoal": "Creșterea forței membrelor inferioare, stimularea densității minerale osoase și îmbunătățirea echilibrului (2–3 ședințe/săpt.).",
+        "highlightMuscles3D": [
+          "Gluteus medius muscle.002",
+          "Gluteus maximus muscle.002",
+          "Vastus lateralis muscle",
+          "Longissimus thoracis muscle.054",
+          "Tibialis posterior muscle"
+        ],
+        "highlightBones3D": [
+          "Femur.002",
+          "Hip bone.002",
+          "Vertebra L2",
+          "Vertebra L4"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Evaluarea Inițială Funcțională și Contraindicațiile Osteopeniei",
+          "prompt": "Ce baterie de evaluare inițială și ce regulă biomecanică de protecție vertebrală stabilești pentru Gheorghe (scor DEXA T = -1,8, echilibru unipodal 6 s)?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Aplici testul Sit-and-Reach forțând flexia maximă a coloanei cu apăsare pe spate și testul 1RM la genuflexiune.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Eroare periculoasă în osteopenie/osteoporoză: flexia anterioară forțată a coloanei (și mai ales cu presiune externă!) multiplică forța de pană pe peretele anterior al corpurilor vertebrale toraco-lombare (risc de fractură prin tasare!)."
+            },
+            {
+              "id": "B",
+              "action": "Folosești teste funcționale specifice seniorilor (30-Second Chair Stand Test, Single-Leg Stance lângă spalier fix, Timed Up-and-Go) și stabilești regula de aur pentru osteopenie: ZERO flexie spinală încărcată sau combinată cu rotație (toate mișcările cu coloană neutră/extensie toracică blândă!).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Standard clinic impecabil: testele funcționale pentru 65+ cuantifică direct sarcopenia și riscul de cădere, iar interzicerea flexiei spinale protejează corpurile vertebrale trabeculare."
+            },
+            {
+              "id": "C",
+              "action": "Îl urci din prima zi pe Coreboard cu ochii închiși pentru a-i testa propriocepția.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "La un senior care ține doar 6 secunde pe un picior pe podea fermă, urcarea pe placă instabilă cu ochii închiși prezintă risc iminent de cădere și fractură de col femural!"
+            },
+            {
+              "id": "D",
+              "action": "Îi spui că la 66 de ani mușchii și oasele nu se mai pot adapta, așa că veți face doar gimnastică respiratorie pe scaun.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Fals științific: osteocitele și fibrele Tip II răspund la mecanotransducție (Legea lui Wolff și mTORC1) inclusiv la 70–85+ ani, dar necesită prag mecanic real, nu doar respirație!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Structura Săptămânală Conform OMS 2020 (65+) și Legii lui Wolff",
+          "prompt": "Cum structurezi programul săptămânal al lui Gheorghe pentru a combate atât sarcopenia (atrofia fibrelor rapide Tip II), cât și osteopenia?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Exclusiv înot în bazin de 3 ori pe săptămână, deoarece apa elimină complet gravitația.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Bun cardiovascular, dar ineficient pentru osteopenie: descărcarea gravitațională din apă nu generează deformarea mecanică piezoelectrică a osteocitelor cerută de Legea lui Wolff!"
+            },
+            {
+              "id": "B",
+              "action": "Serii de 40–50 de repetări cu gantere roz de 1 kg, fără niciun efort sesizabil.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Sarcina de 1 kg este sub pragul minim osteogenic și nu recrutează conform lui Henneman fibrele rapide Tip II (exact cele care se atrofiază în sarcopenie și sunt necesare redresării la împiedicare!)."
+            },
+            {
+              "id": "C",
+              "action": "3 ședințe multicomponente/săpt. (OMS 2020 65+): 10 min încălzire și echilibru pe sol ferm lângă suport -> 30 min antrenament de forță progresiv în lanț închis portant (8–12 rep ajungând treptat la 70–75% 1RM estimat @ RIR 2–3, cu fază concentrică intenționat vioaie pentru putere funcțională și coborâre 3 s) -> mers pe bandă.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Exact recomandarea OMS 2020 + ACSM pentru seniori: exercițiile portante la intensitate moderată-ridicată controlată (RIR 2–3) stimulează osteoblastele pe colul femural/coloană, iar intenția de viteză concentrică prezervă puterea de redresare anti-cădere!"
+            },
+            {
+              "id": "D",
+              "action": "Antrenament zilnic cu sărituri de pe cutie (Depth Jumps) și sprinturi maximale.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Risc traumatic extrem de fractură și ruptură tendinoasă la un senior neantrenat."
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Selecția Exercițiilor Osteogenice Sigure vs. Exerciții Interzise",
+          "prompt": "Ce pachet de exerciții selectezi pentru ședința lui Gheorghe?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Sit-to-Stand / Box Squat cu gantera la piept -> Step-up controlat pe treaptă joasă lângă spalier -> Farmer's Carry cu gantere moderate (încărcare axială neutră pe colul femural și coloană!) -> Ramat din stând la cablu (extensie toracică) + Pallof Press (Core fără flexia coloanei).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Selecție de aur pentru osteopenie și longevitate funcțională: toate exercițiile sunt portante (stimul Wolff pe colul femural), păstrează coloana verticală neutră și au transfer 100% în activitățile vieții zilnice!"
+            },
+            {
+              "id": "B",
+              "action": "Abdomene Crunch la aparat cu greutate mare + Răsuciri rusești (Russian Twists) cu minge medicinală + Jefferson Curl cu coloana rotunjită.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Toate cele 3 exerciții (flexie spinală sub sarcină + flexie cu rotație) sunt CONTRAINDICATE ABSOLUT în osteopenie/osteoporoză vertebrală!"
+            },
+            {
+              "id": "C",
+              "action": "Doar aparate din așezat pentru izolare: Biceps Curl, Triceps Extension și Pec-Deck.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Nu încarcă axial colul femural și nu antrenează echilibrul sau ridicarea de pe scaun."
+            },
+            {
+              "id": "D",
+              "action": "Fandări sărite în deplasare prin sală cu gantere deasupra capului.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Risc inacceptabil de pierdere a echilibrului și fractură."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea Valgusului Dinamic la Ridicarea de pe Bancă (Sit-to-Stand / Box Squat)",
+          "prompt": "Când Gheorghe se ridică de pe bancă cu gantera de 8 kg la piept, își apropie brusc genunchii unul de celălalt ('kissing knees' — valgus dinamic) și își privește picioarele aplecând gâtul. Ce corecție aplici?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi pui o minge medicinală între genunchi pe care trebuie să o strângă tare în timp ce se ridică.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Strângerea mingii activează adductorii și trage adesea genunchii și mai mult în adducție/valgus!"
+            },
+            {
+              "id": "B",
+              "action": "Cobori banca cu încă 15 cm mai jos ca să fie mai greu.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Adâncimea mai mare va agrava colapsul în valgus la un senior în faza de învățare."
+            },
+            {
+              "id": "C",
+              "action": "Îl tragi de mâini în sus la fiecare repetare.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Anulează propriul control postural și echilibrul anteroposterior."
+            },
+            {
+              "id": "D",
+              "action": "Plasezi o mini-bandă elastică ușoară imediat deasupra genunchilor (stimul tactil RNT pentru Gluteus medius!) și îi dai cue-ul: 'Privește punctul fix de pe perete la nivelul ochilor, împinge podeaua cu toată talpa și ține banda întinsă deschizând genunchii în direcția degetelor mici de la picioare!'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Feedback tactil RNT (Reactive Neuromuscular Training) + reper vizual la orizontală (activează reflexul vestibulo-ocular din STP și extensia toracică!): aliniază instantaneu axul șold–genunchi–gleznă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-08",
+      "caseNumber": 8,
+      "title": "Practicant Avansat în Overreaching Non-Funcțional (NFOR) cu Impingement Subacromial la Bench Press",
+      "corCompetencyFocus": "COR 342303 (Periodizare Avansată, Deload & Debugging Umăr)",
+      "relatedModules": [
+        "M01",
+        "M06",
+        "M07"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Radu, 29 ani",
+        "occupationAndLifestyle": "Inginer telecomunicații — 4,5 ani de sală consecvent; de 3 luni face 6 antrenamente/săpt. fără nicio săptămână de Deload, dormind 5,5–6 h.",
+        "anthropometryAndVitals": {
+          "heightCm": 179,
+          "weightKg": 86,
+          "bmi": 26.8,
+          "waistCm": 83,
+          "restingHrBpm": 71,
+          "restingBpMmHg": "126/80"
+        },
+        "parqAndMedicalNotes": "Pulsul matinal i-a crescut de la 58 la 68 bpm, forța la Bench Press a scăzut cu 7,5 kg în ultimele 3 săptămâni, este iritabil și simte o ciupitură anterioară în umărul drept strict când coboară haltera pe piept cu priză largă (fără durere în repaus sau noaptea, fără pierdere de forță la testele izometrice ușoare ale coafei, dar volumul său actual este 24 serii de împins/săpt. vs. doar 8 serii de tras!).",
+        "mobilityAndPostureFindings": "Hipertrofie pronunțată pe pectoral și deltoid anterior cu rotație internă humerală de repaus și deficit pe trapezul inferior/infraspinos.",
+        "primaryGoal": "Deblocarea progresului în masă musculară și forță și eliminarea disconfortului la împins fără a-și pierde masa câștigată.",
+        "highlightMuscles3D": [
+          "Supraspinatus muscle.002",
+          "Infraspinatus muscle.002",
+          "Teres minor muscle.002",
+          "Sternocostal head of pectoralis major muscle.006",
+          "Ascending part of trapezius muscle.002"
+        ],
+        "highlightBones3D": [
+          "Scapula.002",
+          "Humerus.002",
+          "Clavicle"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Recunoașterea NFOR și Triajul Umărului Dureros",
+          "prompt": "Cum evaluezi tabloul combinat al lui Radu (scădere performanță -7,5 kg, FC matinală +10 bpm, somn 5,5 h, 24 serii împins : 8 tras și ciupitură strict la Bench Press cu priză largă)?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi spui că a devenit 'leneș mental', îi dai un pre-workout cu 400 mg cofeină și îl pui să forțeze repetări negative cu 115% 1RM la Bench Press.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Dezastru dublu: împingi un sportiv aflat în NFOR direct în Sindrom de Supraantrenament (OTS) și transformi o iritație subacromială într-o ruptură parțială de supraspinos!"
+            },
+            {
+              "id": "B",
+              "action": "Identifici starea de Overreaching Non-Funcțional (NFOR) + dezechilibrul structural sever 3:1 împins:tras; întrucât durerea este strict mecanică la un singur unghi (fără durere nocturnă/repaus sau deficit motor — cu regulă clară că dacă persistă după descărcare și ajustarea unghiului merge direct la Ortopedie/Fizio!), institui imediat o săptămână de Deload și igienă a somnului (≥7,5 h).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Judecată clinică și metodologică matură: recunoaște toți markerii NFOR, protejează spațiul subacromial și fixează pragul clar de trimitere medicală dacă iritația nu cedează imediat la eliminarea vectorului provocator."
+            },
+            {
+              "id": "C",
+              "action": "Îi faci tu infiltrații locale sau îi recomanzi să ia antiinflamatoare nesteroidiene (AINS) înainte de fiecare antrenament de piept ca să nu mai simtă umărul.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Ilegal și periculos: mascarea farmacologică a durerii mecanice sub halteră duce la leziune tendinoasă gravă, iar AINS cronic inhibă sinteza proteică și proliferarea celulelor satelit!"
+            },
+            {
+              "id": "D",
+              "action": "Îi recomanzi oprirea completă a oricărei mișcări (inclusiv picioare și spate) timp de 2 luni.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Inutil de radical: va induce dezantrenare și frustrare psihologică, când problema este dozajul excesiv la RIR 0 și raportul împins:tras."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Reconstrucția Periodizării după Săptămâna de Deload",
+          "prompt": "Cum îi restructurezi programul pe următoarele 6 săptămâni după încheierea săptămânii de Deload (-50% serii, RIR 4)?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Trecere de la 6 zile la 4 zile/săpt. (Upper/Lower DUP cu 3 zile reale de refacere SNC!), plafonarea multiarticularelor la RIR 1–2 (fără eșec zilnic!), reducerea împinsului la 10–12 serii/săpt. și creșterea Trasului Orizontal + Rotatorilor Externi la 16–18 serii/săpt. (sistemul Ian King corectiv), cu Deload planificat la săptămâna 6.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Inginerie de programare pură: elimină junk volume-ul, restaurează raportul Stimul/Oboseală (SFR) prin RIR 1–2 și inversează raportul structural în favoarea stabilizatorilor posteriori ai umărului."
+            },
+            {
+              "id": "B",
+              "action": "Revenire la exact același program de 6 zile cu 24 serii de piept/umeri la RIR 0 + Drop Sets.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Va reinstala NFOR și durerea subacromială în mai puțin de 14 zile."
+            },
+            {
+              "id": "C",
+              "action": "1 singur antrenament pe săptămână cu 30% 1RM și 30 de repetări la RIR 8.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Intensitate și proximitate față de eșec mult prea scăzute pentru menținerea/creșterea masei la un avansat de 4,5 ani (nu recrutează unitățile IIx conform Henneman)."
+            },
+            {
+              "id": "D",
+              "action": "4 zile doar de Picioare și Brațe, abandonând complet antrenarea spatelui.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Omite tocmai musculatura retractorie/rotatoare externă necesară recentrării capului humeral!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Înlocuirea Biomecanică Inteligentă a Bench Press-ului Provocator",
+          "prompt": "Ce variantă de împins orizontal alegi în locul Bench Press-ului cu haltera în priză largă pentru a menține stimulul hipertrofic pe pectoral cu stres zero pe tendonul supraspinosului?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Guillotine Press (împins cu haltera coborâtă direct pe gât cu coatele evazate la 90°) și Dips adânci la paralele cu greutate la brâu.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Cele două exerciții cu cel mai mare stres de forfecare anterioară și compresie subacromială din întreaga sală!"
+            },
+            {
+              "id": "B",
+              "action": "Upright Row (ramat vertical la bărbie) cu bara dreaptă și priză foarte îngustă.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Upright Row cu priză îngustă ridică humerusul în abducție + rotație internă maximă = testul ortopedic Hawkins-Kennedy de provocare a impingementului executat cu greutate!"
+            },
+            {
+              "id": "C",
+              "action": "Împins cu gantere în priză neutră / semi-neutră (45°) pe bancă ușor înclinată (15–30°) sau Dumbbell Floor Press (care limitează extensia excesivă a humerusului în spatele planului scapulei), precedat în superset antagonist de Chest-Supported Row și Face-Pull cu rotație externă.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Soluție biomecanică de manual: priza semi-neutră cu gantere libere rotește extern tuberculul mare al humerusului scoțându-l de sub acromion, iar Floor Press / unghiul de 15–30° protejează capsula anterioară păstrând tensiunea maximă pe pectoral!"
+            },
+            {
+              "id": "D",
+              "action": "Fluturări cu gantere foarte grele coborâte cât mai adânc sub nivelul băncii.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Brațul momentului maxim în extensie orizontală extremă suprasolicită tendonul pectoralului și capsula anterioară."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea Pierderii Retracției Scapulare la Finalul Fazei Concentrice",
+          "prompt": "La Dumbbell Press-ul în priză semi-neutră, Radu coboară corect cu omoplații strânși, dar în ultimii 10 cm ai împingerii 'împinge și din umeri spre tavan', dezlipindu-și scapulele de bancă în protractie. Ce cueing îi dai?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi spui că protractia sus sub greutate mare este obligatorie ca să obțină 'pompare maximă în pieptul interior'.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Mit periculos: sub gantere grele, pierderea bazei scapulare pe bancă rulează anterior acromionul și destabilizează complet umărul la începutul următoarei coborâri excentrice!"
+            },
+            {
+              "id": "B",
+              "action": "Cueing cu focus extern: 'În loc să împingi ganterele departe de tine în tavan, imaginează-ți că te ÎMPINGI PE TINE (spatele superior) adânc în tapițeria băncii și oprește extensia coatelor păstrând omoplații ancorați în buzunarele din spate tot setul!'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Cue-ul 'împinge-ți spatele în bancă' menține reflex retracția și depresia scapulară pe toată faza concentrică, păstrând spațiul subacromial deschis 100% din timp!"
+            },
+            {
+              "id": "C",
+              "action": "Îi ceri să ridice picioarele în aer încrucișate deasupra băncii.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Eliminarea sprijinului plantar (leg drive stabilizator) reduce stabilitatea toracică pe bancă la greutăți mari."
+            },
+            {
+              "id": "D",
+              "action": "Îl pui să coboare ganterele cu coatele la 90° spre urechi.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Reintroduce exact vectorul de impingement pe care tocmai l-ai corectat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-09",
+      "caseNumber": 9,
+      "title": "Client cu Obezitate Grad II (116 kg, IMC 36,2) și Lombalgie Mecanică Nespecifică la Statul pe Scaun",
+      "corCompetencyFocus": "COR 342303 & COR 342302",
+      "relatedModules": [
+        "M04",
+        "M05",
+        "M08",
+        "M09",
+        "M11"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Cristian, 44 ani",
+        "occupationAndLifestyle": "Manager transporturi — 7–8 ore/zi la volan și birou; mănâncă haotic seara și în weekend.",
+        "anthropometryAndVitals": {
+          "heightCm": 179,
+          "weightKg": 116,
+          "bmi": 36.2,
+          "waistCm": 118,
+          "whr": 1.05,
+          "restingHrBpm": 78,
+          "restingBpMmHg": "132/84"
+        },
+        "parqAndMedicalNotes": "Consult neurochirurgical/recuperare efectuat acum o lună: 'lombalgie mecanică cronică posturală fără hernie compresivă și fără deficit radicular — indicație de scădere ponderală și kinetoprofilaxie/tonifiere trunchi'. Simte jenă lombară după 2 ore la volan, dar se simte MAI BINE când merge pe jos!",
+        "mobilityAndPostureFindings": "Abdomen voluminos care trage anterior centrul de masă; retroversie pelvină rigidă pe scaun, dar ortostatism confortabil.",
+        "primaryGoal": "Scădere sustenabilă 15–18 kg în următoarele 6–8 luni și dispariția durerii lombare de la volan.",
+        "highlightMuscles3D": [
+          "Transversus abdominis muscle",
+          "Multifidus lumborum muscle",
+          "Quadratus lumborum muscle",
+          "Gluteus maximus muscle.002",
+          "Latissimus dorsi muscle.002"
+        ],
+        "highlightBones3D": [
+          "Vertebra L4",
+          "Vertebra L5",
+          "Sacrum",
+          "Hip bone.002",
+          "Femur.002"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Evaluarea Antropometrică Adecvată la IMC 36,2 și Semnul Clinic de Mers",
+          "prompt": "Cum interpretezi faptul că lui Cristian îi trece jena lombară când merge pe jos (vs. când stă la volan) și ce metodă antropometrică alegi pentru monitorizarea lunară la 116 kg?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi iei 7 pliuri cutanate cu kaliperul pe abdomen și coapse și îl pui să alerge Testul Cooper 12 minute.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "La 116 kg (IMC 36,2), plicometria abdominală este tehnic invalidă și umilitoare, iar alergarea maximală Cooper aplică ~350 kgf șoc per pas pe genunchi și L4–S1!"
+            },
+            {
+              "id": "B",
+              "action": "Observi confirmarea legii Cailliet/Nachemson (la volan flexia lombară crește presiunea intradiscală la >140–180%, pe când mersul în ortostatism reface lordoza neutră Delmas R=10 și hidratează discul!); având aviz medical fără radiculopatie, folosești perimetria standardizată (CT 118 cm, WHtR = 0,66) + media săptămânală a cântarului și test submaximal de mers.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Corelare exemplară între biomecanica discului intervertebral și selecția neinvazivă, demnă și precisă a instrumentelor antropometrice la obezitate gr. II!"
+            },
+            {
+              "id": "C",
+              "action": "Îi spui să poarte permanent o centură strânsă de haltere din piele atât la volan, cât și toată ora de sală.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Purtarea permanentă a centurii la eforturi ușoare/cotidiene inhibă reflex activarea propriului transvers abdominal și multifizi, agravând decondiționarea Core!"
+            },
+            {
+              "id": "D",
+              "action": "Îi prescrii tu o dietă ketogenică PSMF de 800 kcal/zi.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Dietele de tip VLCD (<800–1200 kcal) sunt protocoale strict medicale cu risc de litiază biliară, aritmii și pierdere masivă de FFM, interzise antrenorului (Legea 256/2015)."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Bilanțul Energetic Mifflin-St Jeor și Dozajul Efortului",
+          "prompt": "BMR-ul Mifflin-St Jeor al lui Cristian (44 ani, 116 kg, 179 cm) este ~2064 kcal/zi, iar la PAL 1,40 TDEE-ul este ~2890 kcal/zi. Cum îi setezi ținta educațională calorică/proteică și structura celor 3 antrenamente/săptămână?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "1300 kcal/zi (760 kcal sub BMR!) și 2,2 g proteine × 116 kg = 255 g proteine/zi + 60 min alergare.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Două erori clasice la obezitate gr. II: (1) nu se coboară agresiv sub BMR (abandon garantat în 2 săptămâni!) și (2) la IMC >30 aportul proteic în g/kg se raportează la greutatea țintă/ajustată (FFM), nu la cele 116 kg brute!"
+            },
+            {
+              "id": "B",
+              "action": "2850 kcal/zi fără monitorizarea weekendului și doar 2 antrenamente de brațe.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Deficit practic inexistent (-40 kcal/zi = încadrare în eroarea de măsură)."
+            },
+            {
+              "id": "C",
+              "action": "Educație nutrițională generală pentru un deficit sustenabil de ~500–600 kcal/zi (~2300 kcal/zi medie pe toate cele 7 zile, peste BMR!), ~150–170 g proteine/zi (raportat la greutatea ajustată/FFM) + 35 min/ședință Forță & Core în ortostatism/sprijin neutru + 20–25 min Mers pe bandă ușor înclinată (și pauze de mers 3 min la fiecare 90 min de condus!).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Calibrare inginerească impecabilă! Păstrează energia peste BMR (~0,5–0,7 kg/săpt.), raportează corect proteinele la masa slabă și rupe sedentarismul la volan."
+            },
+            {
+              "id": "D",
+              "action": "Doar suplimente L-carnitină și ceaiuri diuretice fără schimbarea obiceiurilor de weekend.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Ineficient științific și contrar ghidurilor bazate pe dovezi."
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Selecția Exercițiilor 'Spine-Sparing' (Protecție Discală la 116 kg)",
+          "prompt": "Ce exerciții alegi pentru trunchi și trenul inferior în prima lună a lui Cristian, evitând posturile care i-au declanșat lombalgia la volan?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Triada anti-mișcare McGill adaptată (Bird-Dog din patrupedie, Side Plank de pe genunchi, Pallof Press din ortostatism) + Box Squat înalt cu ganteră ușoară la piept + Ramat din stând la cabluri + Suitcase/Farmer Carry + Mers liber pe bandă (panta 3–5%, fără a se ține de consolă).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Zero flexie lombară sub sarcină! Toate exercițiile întăresc centura musculară profundă în poziția de indice Delmas R = 10 în care discul lui Cristian se simte excelent."
+            },
+            {
+              "id": "B",
+              "action": "100 de Sit-ups / Crunch-uri la sol + Leg Press la 45° adânc + Aparat de vâslit (Rower) 25 minute din așezat.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Toate cele 3 exerciții reproduc exact flexia lombară repetată din poziție așezată (ca la volan!) cu compresie abdominală și intradiscală maximă la 116 kg!"
+            },
+            {
+              "id": "C",
+              "action": "Îndreptări convenționale de pe podea (unde abdomenul voluminos îl blochează și îl obligă să rotunjească spatele ca să ajungă la bară).",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "La obezitate abdominală importantă, coborârea la bara standard aflată la 22,5 cm de sol blochează coapsele în abdomen și forțează flexia L4–S1 (dacă se face hip-hinge, se ridică bara pe suporturi Rack Pull înalt!)."
+            },
+            {
+              "id": "D",
+              "action": "Plank clasic pe vârfuri 3 × 90 secunde la 116 kg.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "La 116 kg cu abdomen greu și decondiționat, un Plank de 90 s prăbușește bazinul în hiperextensie lombară după 15 secunde!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea Poziției pe Banda Înclinată ('Agățatul de Consolă')",
+          "prompt": "În ultimele 15 minute de mers pe banda înclinată la 6% și 5,2 km/h, Cristian se prinde cu ambele mâini de partea de sus a consolei, lăsându-și trunchiul pe spate, și spune bucuros: 'E ușor așa și uite câte calorii arată ecranul!'. Cum îl corectezi?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi urci panta la 15% lăsându-l în continuare agățat cu brațele întinse de consolă.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Cu cât urci panta în timp ce el se lasă pe spate ținându-se de consolă, cu atât unghiul trunchi-covor rămâne tot 90° (mers pe plat mascat!), suprasolicitând umerii și falsificând cu 45% caloriile de pe ecran."
+            },
+            {
+              "id": "B",
+              "action": "Îi pui gantere de 4 kg în mâini și îl pui să le fluture deasupra capului în timp ce merge pe bandă.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Risc major de dezechilibrare pe covorul rulant și hiperextensie lombară."
+            },
+            {
+              "id": "C",
+              "action": "Îl treci la alergare la 8,5 km/h ca să nu se mai poată ține de mânere.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Impactul alergării la 116 kg este contraindicat pentru genunchi și discurile lombare!"
+            },
+            {
+              "id": "D",
+              "action": "Cobori ușor panta la 3,5–4% și viteza la 4,8 km/h astfel încât să își poată desprinde complet mâinile cu balans natural al brațelor (RPE 12–13, Talk Test pozitiv), explicându-i că sprijinul pe cadru descarcă 30% din greutate și dezactivează exact fesierii și stabilizatorii trunchiului care îi protejează spatele!",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Explicație mecanică clară pentru un client analitic + ajustare imediată a sarcinii externe la capacitatea reală în mers liber!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-10",
+      "caseNumber": 10,
+      "title": "Conducerea unei Clase Open-Level de Group Fitness / Bootcamp cu 18 Participanți Eterogeni",
+      "corCompetencyFocus": "COR 342302 (Instructor de fitness — Group Fitness, HIIT & SSM)",
+      "relatedModules": [
+        "M02",
+        "M09",
+        "M10",
+        "M12"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Grup Colectiv — 18 cursanți (21–57 ani)",
+        "occupationAndLifestyle": "Clasă de seară 'Metabolic Bootcamp & Tabata' (50 min): 10 obișnuiți avansați, 5 intermediari, 2 începători absoluți aflați la prima clasă din viața lor și o doamnă de 54 ani (94 kg) cu gonartroză ușoară.",
+        "anthropometryAndVitals": {
+          "groupSize": 18,
+          "studioAreaSqm": 95,
+          "musicTargetBpm": "124 BPM (încălzire) -> 134 BPM (main) -> 75 BPM (cool-down)"
+        },
+        "parqAndMedicalNotes": "Regulamentul clubului prevede PAR-Q semnat la recepție, dar cei 2 începători și doamna cu gonartroză nu ți-au spus nimic înainte să intri pe podium.",
+        "mobilityAndPostureFindings": "Niveluri neuromotorii și cardiorespiratorii extrem de diferite în aceeași încăpere.",
+        "primaryGoal": "Livrarea unei clase energice, fluente și 100% sigure pentru toate cele 3 niveluri simultan, fără accidentări și fără abandonul începătorilor.",
+        "highlightMuscles3D": [
+          "Rectus femoris muscle",
+          "Gluteus maximus muscle.002",
+          "Medial head of gastrocnemius",
+          "Soleus muscle",
+          "Diaphragm"
+        ],
+        "highlightBones3D": [
+          "Patella",
+          "Tibia.002",
+          "Calcaneus",
+          "Vertebra L5"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Briefingul Pre-Clasă, Inspecția SSM a Studioului și Nivelul Acustic",
+          "prompt": "Mai sunt 3 minute până la începerea clasei, iar în sală sunt împrăștiate kettlebell-uri și steppere lângă ieșirea de urgență. Ce faci ÎNAINTE de a porni muzica?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Eliberezi culoarul PSI și organizezi echipamentele cu distanță de siguranță ≥1,5–2 m între posturi, reglezi microfonul headset și volumul muzicii sub 85 dB, apoi faci briefingul verbal de 60 secunde întrebând deschis cine este la prima clasă și cine are vreo sensibilitate articulară (plasându-i discret în câmpul tău vizual cu promisiunea opțiunilor Low-Impact!).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Protocol standard COR 342302 complet: SSM/PSI spațial + protecție vocală/auditivă (<85 dB) + screening verbal rapid pre-clasă fără stigmatizarea începătorilor."
+            },
+            {
+              "id": "B",
+              "action": "Dai muzica la maxim (105 dB) fără microfon și începi direct cu sprinturi pe loc ca să ridici atmosfera.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Încălzire absentă, risc de împiedicare în kettlebell-uri, traumă acustică/vocală și zero identificare a doamnei cu gonartroză sau a începătorilor!"
+            },
+            {
+              "id": "C",
+              "action": "Îi anunți la microfon pe cei 2 începători și pe doamna de 94 kg să părăsească sala fiindcă 'clasa este grea'.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Eșec pedagogic și comercial într-o clasă Open-Level: competența instructorului de grup constă tocmai în scalarea regresată/progresată a aceluiași tipar!"
+            },
+            {
+              "id": "D",
+              "action": "Verifici doar echipamentele, dar nu pui nicio întrebare grupului de teamă să nu întârzii playlistul cu 1 minut.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Incomplet: fără întrebarea pre-clasă nu știi că în rândul 3 ai o participantă cu gonartroză căreia săriturile îi sunt contraindicate."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Arhitectura Clasei pentru Grup Eterogen",
+          "prompt": "Ce format de organizare a părții principale (32 min) alegi pentru ca avansații să lucreze la 85–90% FCmax, iar începătorii și doamna cu gonartroză să lucreze în siguranță la RPE 12–13 fără să se simtă umiliți?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Format Sincron obligatoriu cu numărătoare unică rapidă la 142 BPM (toată lumea trebuie să facă exact 25 de Burpees în același timp cu tine).",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Începătorii își vor compromite coloana lombară încercând să țină cadența în secunda 15, apoi vor abandona clasa."
+            },
+            {
+              "id": "B",
+              "action": "Adaptezi toată clasa la nivelul minim (mers pe loc 35 minute), plictisind complet cei 10 avansați.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Sigur, dar pierde retenția majorității grupului prin lipsa diferențierii pe niveluri."
+            },
+            {
+              "id": "C",
+              "action": "Format pe Intervale de Timp (ex. 40 s lucru în ritm propriu / 20 s recuperare activă × blocuri structurate + 1 bloc final Tabata 20s/10s cu 2 niveluri clare arătate la fiecare exercițiu: Nivel 1 Low-Impact controlat vs. Nivel 2 Dinamic/Kettlebell).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Soluția pedagogică ideală în Group Fitness: cronometrul unifică începutul și finalul seriei pentru tot grupul, dar permite fiecărui sistem energetic individual dozajul optim!"
+            },
+            {
+              "id": "D",
+              "action": "Împarți sala în două tabere: 'Cei fit în față' și 'Cei supraponderali în spate'.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Body-shaming și stigmatizare inacceptabile deontologic!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Selecția Exercițiilor și Regresia Low-Impact în Blocul Final Tabata",
+          "prompt": "Pentru ultimul bloc Tabata de 4 minute (8 × 20s/10s, când toți cursanții sunt deja obosiți), ce pereche de exerciții (Nivel 2 Avansați vs. Nivel 1 Regresie Low-Impact pt. gonartroză/începători) alegi?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Nivel 2: Box Jumps pe cutie de lemn de 60 cm cu ricoșeu jos; Nivel 1: Box Jumps pe step de 30 cm.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Săriturile pe cutie în oboseală acută (runda 7–8 Tabata) produc accidente grave de tibie/Ahile la avansați, iar chiar și 30 cm săritură este contraindicată la 94 kg cu gonartroză!"
+            },
+            {
+              "id": "B",
+              "action": "Exercițiul A — Nivel 2: Squat Jump cu aterizare moale controlată / Nivel 1 (Low-Impact): Mini-Squat ritmic fără desprindere + ridicare brațe; Exercițiul B — Nivel 2: Mountain Climbers dinamic / Nivel 1: Plank înalt cu mâinile pe step/bancă și aducere alternativă lentă a genunchiului.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Design sigur și inteligent: zero obstacole dure în care cursanții să se împiedice sub acidoză, iar regresia cu mâinile pe step și mini-squat fără impact protejează 100% genunchiul artrozic și spatele începătorilor!"
+            },
+            {
+              "id": "C",
+              "action": "Smuls cu haltera (Barbell Snatch) contra cronometru în 20 secunde pentru toată sala.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Tehnică olimpică complexă executată la viteză pe oboseală într-un grup neomogen = rețetă sigură de accidentare la umăr și coloană."
+            },
+            {
+              "id": "D",
+              "action": "20 secunde de stat în Plank static pentru toată lumea pe toate cele 8 runde.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Nu îndeplinește stimulul cardiorespirator specific unui bloc metabolic Tabata."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Cueing în Oglindă și Gestionarea Lipotimiei Post-Interval + Stretching Gambe",
+          "prompt": "Imediat după gongul ultimei runde Tabata, unul dintre începători se oprește brusc cu mâinile pe genunchi și îți face semn că îl ia cu amețeală. Cum gestionezi simultan acel cursant și secvența de Cool-Down a celorlalți 17 participanți?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Oprești toată clasa în picioare nemișcată ca să te uiți la el și îi dai să bea 500 mL apă rece pe nerăsuflate în picioare.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Dacă oprești brusc nemișcați și pe ceilalți 17 după Tabata, mai riști încă 2 lipotimii prin venous pooling, iar ținerea cursantului amețit în picioare îi poate provoca cădere sincopală cu lovirea capului!"
+            },
+            {
+              "id": "B",
+              "action": "Treci instantaneu toată sala la saltea în culcat și ignori amețeala spunând 'e doar acidul lactic, trece'.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Neglijență de supraveghere; un cursant amețit lăsat nesupravegheat poate face sincopă."
+            },
+            {
+              "id": "C",
+              "action": "Îl scoți pe hol singur să ia aer fără să îl vadă nimeni.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Nu trimiți NICIODATĂ singură pe hol/vestiar o persoană pre-sincopală (dacă leșină pe gresie nesupravegheată, suferă traumatism cranio-cerebral!)."
+            },
+            {
+              "id": "D",
+              "action": "Comanzi în oglindă grupului 'Mers activ ușor prin sală cu inspirație-expirație amplă — nu vă opriți pe loc!' (menținând pompa musculară activă pt. cei 17), în timp ce în 5 secunde îl așezi pe cursantul amețit culcat pe spate pe saltea cu picioarele ridicate pe un step la 35° verificându-i pulsul/luciditatea; după 4 min de scădere a FC, închei clasa cu rutina de stretching incluzând obligatoriu gastrocnemianul și solearul (>10% sărituri)!",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Management de clasă și prim ajutor la standard de aur ANC: rezolvă simultan venous pooling-ul cursantului afectat (decubit + elevație membre, sub observație directă) și cool-down-ul sigur + stretchingul tricepsului sural pentru întregul grup!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-11",
+      "caseNumber": 11,
+      "title": "Client cu Diabet Zaharat Tip 2 (Metformin) și Episod Hipoglicemic Acut la Antrenamentul de Seară",
+      "corCompetencyFocus": "COR 342303 & COR 342302 (Fiziologie GLUT4, Limite Legale & Prim Ajutor 15/15)",
+      "relatedModules": [
+        "M02",
+        "M03",
+        "M11",
+        "M12"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Bogdan, 47 ani",
+        "occupationAndLifestyle": "Contabil — diagnosticat acum 1 an cu Diabet Zaharat Tip 2 necomplicat (fără retinopatie, nefropatie sau neuropatie), tratat cu Metformin + recomandare medicală de exercițiu fizic.",
+        "anthropometryAndVitals": {
+          "heightCm": 177,
+          "weightKg": 95,
+          "bmi": 30.3,
+          "waistCm": 104,
+          "restingHrBpm": 74,
+          "restingBpMmHg": "128/82"
+        },
+        "parqAndMedicalNotes": "Aviz diabetolog prezent. La ședința de marți ora 18:30 vine direct de la birou după o zi aglomerată în care a sărit masa de prânz, luând doar cafea.",
+        "mobilityAndPostureFindings": "Fără restricții ortopedice majore; tehnică de începător la aparatele de spate.",
+        "primaryGoal": "Îmbunătățirea sensibilității la insulină (HbA1c), scădere ponderală 8–10 kg și creșterea masei musculare active.",
+        "highlightMuscles3D": [
+          "Vastus lateralis muscle",
+          "Gluteus maximus muscle.002",
+          "Latissimus dorsi muscle.002",
+          "Diaphragm"
+        ],
+        "highlightBones3D": [
+          "Femur.002",
+          "Scapula.002",
+          "Humerus.002"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Delimitarea Legală în Diabetul Tip 2 (Evaluare, Medicație și Dietetică)",
+          "prompt": "La începutul colaborării, Bogdan îți aduce dosarul de analize (HbA1c 7,1%) și îți cere: (1) să îi înțepi tu degetul cu glucometrul tău la fiecare ședință, (2) să îi scrii dieta pentru diabet și (3) să îi spui dacă să mai ia Metforminul în zilele cu sală. Cum răspunzi legal?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Accepți toate cele 3 cereri ca să îi oferi un pachet complet VIP.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Triplă încălcare a legii în România: (1) puncția capilară făcută de antrenor = manevră invazivă cu risc biologic, (2) dieta pentru diabet = Terapie Medicală Nutrițională rezervată Dieteticianului autorizat (Legea 256/2015) / Diabetologului, (3) modificarea Metforminului = exercitare fără drept a medicinei!"
+            },
+            {
+              "id": "B",
+              "action": "Delimitezi clar și profesionist rolurile: medicația este gestionată exclusiv de medicul diabetolog, planul nutrițional clinic de dieteticianul licențiat (cu care poți colabora cu acordul său GDPR), iar dacă dorește verificarea glicemiei pre-efort (recomandată mai ales când a sărit o masă!) își face EL ÎNSUȘI auto-testarea cu propriul glucometru personal; tu te ocupi de prescripția optimă a efortului și ai mereu o sursă de glucoză rapidă pregătită în sală!",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Răspuns juridic și profesional 100% conform standardelor ANC, Legii 256/2015 și normelor sanitare!"
+            },
+            {
+              "id": "C",
+              "action": "Refuzi să antrenezi orice persoană cu diabet zaharat tip 2, chiar și cu aviz medical.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Nejustificat: antrenamentul combinat forță + aerob este pilonul nr. 1 non-farmacologic în diabetul tip 2 controlat!"
+            },
+            {
+              "id": "D",
+              "action": "Îi spui să nu mai mănânce niciun gram de carbohidrați timp de 6 luni fără să consulte diabetologul.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Modificarea drastică neautorizată a macronutrienților la un pacient diabetic sub tratament depășește competența legală și poate destabiliza glicemia."
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Mecanismul GLUT4 și Programarea Optimă pentru Controlul Glicemic",
+          "prompt": "Ce tip de antrenament s-a dovedit în literatura medicală că produce cea mai mare scădere a HbA1c și captare musculară a glucozei prin translocarea GLUT4 la clienții cu diabet tip 2?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "Antrenamentul COMBINAT (Forță multiarticulară pe grupele mari 2–3x/săpt. — care mărește 'rezervorul' muscular de stocare a glicogenului și densitatea GLUT4 + Cardio aerob Zona 2 / 150 min/săpt., cu o pauză de maximum 48 ore între două ședințe pentru a menține sensibilitatea la insulină ridicată continuu!).",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Exact consensul ADA / ACSM: fereastra de sensibilitate crescută la insulină post-contracție (AMPK / GLUT4) durează ~24–48 h, deci frecvența la cel mult 2 zile distanță + hipertrofia grupelor mari (coapse/spate/glutei) maximizează clearance-ul glucozei!"
+            },
+            {
+              "id": "B",
+              "action": "O singură ședință pe săptămână duminica de 2,5 ore, apoi 6 zile de sedentarism complet la birou.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Suboptim: efectul acut al translocării GLUT4 se stinge după 48–72 ore, lăsând 4–5 zile pe săptămână fără protecție glicemică și cu risc crescut de accidentare duminica."
+            },
+            {
+              "id": "C",
+              "action": "Exclusiv stretching static și exerciții pentru antebrațe și gambe.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Masa musculară activată este prea mică pentru a consuma cantități semnificative de glucoză plasmatică."
+            },
+            {
+              "id": "D",
+              "action": "Antrenamente fasted de 90 minute la intensitate maximală fără verificare prealabilă a meselor.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Crește inutil riscul de hipoglicemie sau răspuns contrareglator catecolaminergic."
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Corectarea Tehnicii la Tracțiunile la Helcometru (Lat Pulldown)",
+          "prompt": "În partea de forță, Bogdan se așază la Helcometru și începe să tragă bara în spatele gâtului (la ceafă), aplecând brutal capul înainte și lovindu-și vertebra C7 cu bara. Cum intervii?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îl lași să tragă la ceafă, dar îi pui un burete pe bară ca să nu îl mai doară vertebra C7.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Problema majoră la Behind-the-Neck Pulldown nu este doar contuzia C7, ci abducția + rotația externă extremă în spatele planului scapular (impingement și stres pe capsula anterioară + proiecția anterioară a capului)!"
+            },
+            {
+              "id": "B",
+              "action": "Îi spui să se lase pe spate la 60° până aproape culcat și să smulgă bara cu impuls din mijloc.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Transformă tracțiunea verticală într-un ramat balistic cu inerție D'Alembert și risc lombar."
+            },
+            {
+              "id": "C",
+              "action": "Treci definitiv la Tracțiune la PIEPT (claviculă/stern superior) cu priză medie sau neutră: 'Fixează coapsele sub rulou, coboară mai întâi omoplații departe de urechi, înclină trunchiul doar 10–15° pe spate cu pieptul mândru spre tavan și condu coatele vertical în jos spre șolduri'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Tehnică impecabilă: linia cablului rămâne în planul scapular anterior, protejând 100% coloana cervicală și coafa rotatorilor, cu recrutare maximă a marelui dorsal!"
+            },
+            {
+              "id": "D",
+              "action": "Îi ceri să tragă bara până în poală (sub ombilic) rotindu-și umerii în față.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Când bara coboară sub piept, coatele pleacă în spate cu rotație internă forțată a humerusului (deltoidul anterior/subscapularul sunt ciupiți anterior, iar dorsalul și-a terminat deja cursa utilă!)."
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Intervenția de Prim Ajutor în Episodul Acut de Hipoglicemie (Regula 15/15)",
+          "prompt": "În minutul 35 al ședinței (amintește-ți că a sărit masa de prânz!), Bogdan devine brusc palid, îi tremură vizibil palmele, are transpirații reci pe frunte și spune că îi este brusc foarte foame și îl ia cu amețeală, dar este CONȘTIENT, coerent și poate înghiți. Ce faci imediat?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi dai un shake cu izolat proteic din zer în apă și o mână de migdale (fără zahăr, fiindcă are diabet!).",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "EROARE CRITICĂ frecventă: în HIPOGLICEMIE ACUTĂ creierul are nevoie de GLUCOZĂ în minute! Proteinele și grăsimile din migdale nu cresc rapid glicemia și chiar încetinesc golirea gastrică!"
+            },
+            {
+              "id": "B",
+              "action": "Îi dai o doză de Cola Zero / băutură energizantă fără zahăr cu îndulcitori.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Îndulcitorii non-calorici (sucraloză/aspartam) au 0 g glucoză — pacientul se va prăbuși în comă hipoglicemică!"
+            },
+            {
+              "id": "C",
+              "action": "Îl pui să mai facă 2 serii rapide de genuflexiuni ca să îi crească pulsul și tensiunea.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Continuarea contracțiilor musculare accelerează consumul ultimei rezerve de glucoză plasmatică via GLUT4, precipitând neuroglicopenia și pierderea conștienței!"
+            },
+            {
+              "id": "D",
+              "action": "Oprești INSTANTANEU ședința, îl așezi confortabil pe bancă supravegheat și îi administrezi per os 15–20 g carbohidrați rapizi (3–4 tablete de dextroză/glucoză sau ~150–200 mL suc de fructe cu zahăr — Regula 15/15); aștepți 15 minute în repaus până la remiterea completă a simptomelor/auto-verificarea glicemiei (>100 mg/dL), urmată de o gustare cu glucide complexe, și NU reiei antrenamentul în acea seară!",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Protocol medical de prim ajutor 15/15 aplicat fără greșeală la pacientul conștient! (Cu regula suplimentară cunoscută: dacă și-ar pierde conștiența, NU se mai administrează nimic pe gură -> PLS și apel 112 urgent!)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CASE-12",
+      "caseNumber": 12,
+      "title": "Adolescent (16 Ani) cu Suspiciune de Scolioză Structurală (Gibozitate Adams) și Cerere de Testare 1RM + SARMs",
+      "corCompetencyFocus": "COR 342302 & COR 342303 (Dismorfism vs. Paramorfism, Minori GDPR & Legea Antidoping ANAD)",
+      "relatedModules": [
+        "M01",
+        "M04",
+        "M06",
+        "M12"
+      ],
+      "maxScore": 100,
+      "passingScore": 75,
+      "clientProfile": {
+        "nameAndAge": "Luca, 16 ani",
+        "occupationAndLifestyle": "Elev liceu — influențat de clipuri de powerlifting și fitness de pe TikTok; vine entuziasmat la prima evaluare.",
+        "anthropometryAndVitals": {
+          "heightCm": 178,
+          "weightKg": 64,
+          "bmi": 20.2,
+          "waistCm": 71,
+          "restingHrBpm": 74,
+          "restingBpMmHg": "114/70"
+        },
+        "parqAndMedicalNotes": "În puseu rapid de creștere (+9 cm în ultimul an -> cartilaje metafizare epifizare active!). La început îți cere: (1) să îi testezi azi 1RM-ul la Back Squat și Deadlift și (2) să îi spui 'de pe ce site își poate lua RAD-140 / Ostarine (SARMs), că nu sunt steroizi injectabili'.",
+        "mobilityAndPostureFindings": "În ortostatism: umărul drept mai jos, triunghiul taliei asimetric. Când îl rogi să se aplece relaxat în față (testul vizual Adams), observi clar o GIBOZITATE COSTALĂ (cocoșă/proeminență paravertebrală dreaptă) care NU dispare!",
+        "primaryGoal": "Solicitarea adolescentului: '1RM azi + SARMs'; Obiectivul legal și profesional: consimțământ parental, trimitere ortopedică pt. dismorfism scoliotic, educație fermă antidoping ANAD și antrenament sigur post-aviz.",
+        "highlightMuscles3D": [
+          "Longissimus thoracis muscle.054",
+          "Iliocostalis lumborum muscle",
+          "Multifidus lumborum muscle",
+          "Latissimus dorsi muscle.002",
+          "Serratus anterior muscle"
+        ],
+        "highlightBones3D": [
+          "Vertebra T8",
+          "Vertebra L2",
+          "Fifth rib",
+          "Scapula.002",
+          "Femur.002"
+        ]
+      },
+      "decisionSteps": [
+        {
+          "stepNumber": 1,
+          "stepKey": "parq_and_red_flags",
+          "stepTitle": "Încadrarea Juridică (Minor GDPR), Triajul Dismorfismului Scoliotic și Refuzul Antidoping ANAD",
+          "prompt": "Cum gestionezi în primele 10 minute cele trei elemente critice ale cazului lui Luca (vârsta 16 ani, gibozitatea costală persistentă la aplecare și întrebarea despre SARMs)?",
+          "maxPoints": 25,
+          "optimalOptionId": "A",
+          "options": [
+            {
+              "id": "A",
+              "action": "(1) Verifici/obții obligatoriu acordul scris și consimțământul GDPR al părintelui/tutorelui legal; (2) Refuzi ferm și educi clar că SARMs (Ostarine/RAD-140) SUNT substanțe dopante ilegale în România (Legea 104/2008 & 310/2021 ANAD) care închid prematur cartilajele de creștere, distrug ficatul și axa hormonală la 16 ani!; (3) Recunoști gibozitatea costală ca semn de DISMORFISM (scolioză structurală cu rotație vertebrală) -> interzici orice încărcare axială pe coloană și trimiți împreună cu părinții la Medicul Ortoped Pediatric / Recuperare pentru radiografie (unghi Cobb) și aviz!",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Rezolvare de 10/10 pe toate cele 3 paliere eliminatorii la examenul ANC: protecția juridică a minorului, toleranță zero antidoping (ANAD) cu explicație endocrină reală și recunoașterea dismorfismului structural (gibozitate = rotație vertebrală -> medic!)."
+            },
+            {
+              "id": "B",
+              "action": "Îi spui că gibozitatea este doar 'un mușchi mai dezvoltat de la ghiozdan pe un umăr' și îl pui la Back Squat ca să se îndrepte sub greutatea barei.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "EROARE GRAVĂ: compresia axială pe o scolioză structurală în plin puseu pubertar de creștere accelerează progresia curburii (efectul Euler de flambaj al unei coloane deja deviate)!"
+            },
+            {
+              "id": "C",
+              "action": "Nu îi recomanzi tu site-ul de SARMs, dar îi spui 'dacă tot îți iei singur, ai grijă să iei și un protector hepatic de la farmacie' și începi antrenamentul fără părinți.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Complicitate morală/deontologică inacceptabilă față de dopingul la un minor de 16 ani și prelucrare ilegală fără acordul reprezentantului legal!"
+            },
+            {
+              "id": "D",
+              "action": "Îi prescrii tu în sala de fitness exerciții asimetrice de kinetoterapie medicală Schroth pe care le-ai văzut pe internet, fără consult ortopedic.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Terapia tridimensională Schroth a scoliozei structurale necesită radiografie (orientarea convexității toracice/lombare și gradul Cobb) și este act exclusiv de kinetoterapie medicală!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "stepKey": "program_structure_and_dosage",
+          "stepTitle": "Integrarea în Sală După Consultul Ortopedic (Scolioză Ușoară 14° + Program Kineto Paralel)",
+          "prompt": "Părinții revin cu Luca după consultul ortopedic: scolioză toraco-lombară ușoară (Cobb 14°, nu necesită corset, face 2 ședințe/săpt. kinetoterapie specifică), iar medicul îi dă aviz scris pentru 2–3 ședințe/săpt. de tonifiere generală în sala de fitness CU RESTRICȚIA: 'fără compresie axială grea pe coloană și fără testări maximale 1RM'. Cum dozezi programul?",
+          "maxPoints": 25,
+          "optimalOptionId": "C",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îi testezi totuși 3RM la Deadlift și Overhead Press 'ca să nu fie chiar 1RM'.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Încalcă direct restricția medicului ortoped și expune atât scolioza, cât și plăcile epifizare de creștere ale adolescentului!"
+            },
+            {
+              "id": "B",
+              "action": "Îl pui să antreneze exclusiv mâna stângă și piciorul stâng timp de 6 luni ca să îl îndrepți tu.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Antrenamentul exclusiv pe o singură jumătate a corpului decis arbitrar de instructor fără schema medicului/kinetoterapeutului destabilizează grav o scolioză în 'S' (cu curbură dublă compensatorie)!"
+            },
+            {
+              "id": "C",
+              "action": "2–3 ședințe Full-Body (10–15 repetări @ RIR 2–3, tempo strict 3-1-2-0, zero testări 1RM, accent pe calitate tehnică, control postural simetric în oglindă/fără oglindă și respirație, cu descărcarea completă a axului vertebral), în comunicare cu kinetoterapeutul său și educație alimentară hipercalorică curată cu alimente integrale pentru creștere.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Colaborare interdisciplinară ideală: oferă adolescentului bucuria hipertrofiei sănătoase și a disciplinei din sală, respectând 100% biomecanica coloanei în creștere și avizul ortopedic!"
+            },
+            {
+              "id": "D",
+              "action": "Doar bicicletă 45 de minute, refuzând orice exercițiu de tonifiere pentru piept, spate sau brațe.",
+              "points": 10,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Sigur, dar demotivant pentru un adolescent de 16 ani care își dorește dezvoltare musculară și are aviz medical explicit pentru tonifiere fără compresie axială."
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "stepKey": "exercise_selection_and_regressions",
+          "stepTitle": "Selecția Exercițiilor pentru Hipertrofie cu Compresie Axială Zero pe Coloană",
+          "prompt": "Ce combinație de exerciții îi oferă lui Luca un stimul excelent de dezvoltare musculară (spate, piept, coapse, core) FĂRĂ a încărca axial coloana vertebrală?",
+          "maxPoints": 25,
+          "optimalOptionId": "B",
+          "options": [
+            {
+              "id": "A",
+              "action": "Back Squat cu haltera pe trapez, Standing Barbell Overhead Press și Barbell Good Morning.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Toate cele 3 exerciții plasează sarcina direct pe axul longitudinal al coloanei scoliotice!"
+            },
+            {
+              "id": "B",
+              "action": "Tracțiuni la bară / Helcometru la piept (decompresie/elongație axială!) + Chest-Supported Row pe bancă înclinată + Dumbbell Bench Press (coloană descărcată orizontal) + Split Squat / Fandări cu gantere ușoare ținute jos sau Belt Squat / Leg Extension & Seated/Lying Leg Curl + Bird-Dog & Side Plank simetric.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Selecție biomecanică strălucită! Tracțiunile decuplează și alungesc axial coloana, ramatul cu pieptul sprijinit și împinsul culcat elimină compresia verticală, iar Belt Squat / lucrul controlat pe membre dezvoltă coapsele fără bară pe spate!"
+            },
+            {
+              "id": "C",
+              "action": "Leg Press la 45° cu 200 kg și Sit-ups cu răsucire la bancă declinată.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Compresie lombo-sacrată masivă și torsiune în flexie — contraindicate!"
+            },
+            {
+              "id": "D",
+              "action": "Shrugs (ridicări de umeri) cu haltera de 100 kg din stând și mersul fermierului unilateral foarte greu cu o singură ganteră de 40 kg.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Compresia axială mare și înclinarea laterală sub 40 kg pot accentua asimetria curburii toraco-lombare!"
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "stepKey": "technical_error_cueing",
+          "stepTitle": "Corectarea Compensării Asimetrice la Tracțiunile Asistate / Lat Pulldown",
+          "prompt": "La Helcometru (Lat Pulldown), observi că pe ultimele 3 repetări Luca își înclină ușor trunchiul spre dreapta și trage umărul stâng mai sus decât pe cel drept pentru a termina setul. Ce cueing și reglaj aplici?",
+          "maxPoints": 25,
+          "optimalOptionId": "D",
+          "options": [
+            {
+              "id": "A",
+              "action": "Îl lași să mai facă încă 4 repetări forțate chiar dacă stă strâmb, fiindcă 'intensitatea bate forma'.",
+              "points": 0,
+              "isCriticalSafetyViolation": true,
+              "feedback": "Întărirea în tipar asimetric sub oboseală consolidează neuromotor exact schema scoliotică!"
+            },
+            {
+              "id": "B",
+              "action": "Îi legi o chingă doar de mâna dreaptă ca să tragă mai tare pe partea aceea.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Improvizație periculoasă care creează dezechilibru suplimentar."
+            },
+            {
+              "id": "C",
+              "action": "Îl pui să tragă bara cu ochii închiși și cât mai repede posibil.",
+              "points": 0,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Viteza balistică elimină controlul motor fin al scapulelor."
+            },
+            {
+              "id": "D",
+              "action": "Oprești seria imediat ce dispare simetria (regula 'eșec tehnic = sfârșitul setului'!), reduci greutatea cu o placă și folosești cue-ul de auto-elongație axială: 'Crești înalt din creștetul capului spre cablu, așază ambii umeri la aceeași linie orizontală departe de urechi și trage ambele coate simultan ca două pistoane gemene spre buzunare'.",
+              "points": 25,
+              "isCriticalSafetyViolation": false,
+              "feedback": "Cueing de auto-elongație axială ('crești înalt din creștet') + simetrie bi-acromială și oprire strictă la eșecul tehnic postural — exact principiul comun cu reeducarea posturală a adolescentului!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

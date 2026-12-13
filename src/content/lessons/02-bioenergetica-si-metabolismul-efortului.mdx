@@ -1,0 +1,132 @@
+---
+title: "Bioenergetică și Metabolismul Efortului: ATP-CP, Glicoliză, Ciclul Krebs și Beta-Oxidare"
+moduleNumber: 2
+ancCompetency: "Integrarea principiilor antrenamentului fizic — dozarea intensității, duratei și pauzelor în funcție de sistemul energetic predominant (COR 342302 / 342303)"
+estimatedMinutes: 90
+quizId: "quiz-m02-bioenergetica-metabolism"
+muscles3D:
+  - "Vastus lateralis muscle"
+  - "Rectus femoris muscle"
+  - "Gluteus maximus muscle.002"
+  - "Long head of biceps femoris"
+  - "Soleus muscle"
+  - "Medial head of gastrocnemius"
+  - "Diaphragm"
+  - "Sternocostal head of pectoralis major muscle.006"
+bones3D:
+  - "Femur.002"
+  - "Tibia.002"
+  - "Hip bone.002"
+  - "Body of sternum"
+  - "Fifth rib"
+references:
+  - "Manual Curs Instructor Fitness – Partea 1: Teorie (Cap. 4 & Cap. 5.3, PDF pp. 38–44, 61–62)"
+  - "Manual Curs Instructor Fitness – Partea 2: Practică (Cap. 9.2 Rest-Pause, PDF p. 180)"
+  - "Manual CIF Calificare – Capitol Group Fitness (Tabata & EPOC, PDF pp. 10–11, 19–20)"
+  - "OpenStax Anatomy & Physiology 2e – Cap. 10.3 & Cap. 24.1–24.4: Metabolism (CC BY 4.0)"
+  - "LibreTexts Exercise Physiology – Bioenergetics, Lactate Shuttle & Substrate Crossover (CC BY 4.0)"
+---
+
+## 1. Nucleul pentru Examenul ANC (Teoria Formală)
+
+Fibra musculară scheletică este un traductor chimio-mecanic care poate utiliza **o singură monedă energetică directă** pentru detașarea și rearmarea capetelor de <Term id="miofibrile-actina-miozina">miozină</Term> și pentru pomparea `Ca²⁺` prin SERCA: **<Term id="atp-adenozin-trifosfat">adenozin-trifosfatul</Term> (`ATP`)**. Toate cele trei sisteme energetice funcționează simultan (în paralel, nu ca trepte on/off discrete), diferențiindu-se prin **rata maximă de flux (putere — `mol ATP/min`)** și **capacitatea totală (autonomie)**.
+
+### 1.1. Constante Bioenergetice și Hidroliza ATP
+
+- **Echivalență termodinamică:** `1 kcal = 4,186 kJ` (`1 kJ = 0,2388 kcal`).
+- **Reacția fundamentală (catalizată de miozin-ATPază):** `ATP + H₂O → ADP + Pi + H⁺ + Energie liberă (~7,3 kcal/mol în condiții standard; ~11–12 kcal/mol intracelular)`.
+- **Stocul intramuscular bazal de ATP:** `~2,5 g/kg mușchi` (`~50–80 g` în toată musculatura activă) — suficient pentru doar **`1–2 secunde`** de contracție maximală <Term id="contractie-izometrica">izometrică</Term> sau explozivă. Prin urmare, rata de resinteză a `ATP` trebuie să egaleze instantaneu rata de hidroliză.
+
+### 1.2. Arhitectura Comparativă a Celor 3 Sisteme Energetice
+
+| Parametru biochimic | 1. Anaerob Alactacid (Fosfagene / ATP-CP) | 2. Anaerob Lactacid (<Term id="glicoliza-anaeroba-aeroba">Glicoliză rapidă</Term>) | 3. Aerob (<Term id="fosforilare-oxidativa">Fosforilare oxidativă</Term>) |
+| :--- | :--- | :--- | :--- |
+| **Localizare celulară** | Citosol (sarcoplasmă, lângă linia M) | Citosol (sarcoplasmă) | Matricea și membrana internă mitocondrială |
+| **Substrat energetic** | `ATP` stocat + <Term id="fosfocreatina-sistem-atp-cp">Fosfocreatină</Term> (`PCr`) | Glucoză sanguină / <Term id="glicogen-muscular-hepatic">Glicogen</Term> intramuscular | Glucoză/glicogen, Acizi Grași Liberi (`AGL`), <Term id="lactat-vs-acid-lactic">lactat</Term>, `BCAA` (`3–10%`) |
+| **Enzime limitatoare de viteză** | **Creatinkinaza (`CK`)**, Adenilatkinaza (`AK`) | Glicogen-fosforilaza, **Fosfofructokinaza-1 (`PFK-1`)**, `LDH` | Complexul `PDH`, **Izocitrat-dehidrogenaza**, **`CPT-I`**, Citocrom-c-oxidaza |
+| **Necesită `O₂` direct?** | Nu | Nu | Da (acceptor final de electroni la Complexul IV) |
+| **Randament net ATP / mol** | `1 ATP` / `1 PCr` | **`2 ATP`** / glucoză; **`3 ATP`** / unitate glucozil din glicogen | **`~30–32 ATP`** / glucoză (*clasic 36–39*); **`~106 ATP`** / palmitat (*clasic 129*) |
+| **Latență până la flux maxim** | Instantaneu (`<1 s`) | `5–15 s` | `90–180 s` (deficit inițial de `O₂`) |
+| **Fereastră de dominanță** | `0–10 s` (vârf `4–8 s`) | `10–120 s` (vârf optim `20–45 s`) | Peste `90–120 s` → ore |
+| **Factor limitant primar** | Epuizarea rezervei de `PCr` | Acidoza intracelulară (`H⁺` scade pH-ul sub `6,5`, inhibând `PFK-1` și legarea `Ca²⁺` de troponina C) + `Pi` | Depleția glicogenului muscular/hepatic, livrarea `O₂` (`VO₂max`), hipertermia |
+
+### 1.3. Detalierea Căilor Metabolice, Reglării Enzimatice și Fiziologiei Lactatului
+
+#### A. Sistemul Fosfagenelor (`ATP-CP`) și Cinetica Refacerii în Pauză
+- **Reacția Lohmann (`CK`):** `PCr + ADP + H⁺ ↔ Cr + ATP` (observă că reacția **consumă un proton `H⁺`**, tamponând temporar acidoza în primele secunde de sprint!).
+- **Reacția de urgență a miokinazei (`AK`):** `2 ADP ↔ ATP + AMP`. Creșterea concentrației de `AMP` este semnalul alosteric critic care pornește instantaneu glicoliza (`PFK-1`) și senzorul energetic `AMPK`.
+- **Cinetica mono-exponențială de resinteză a `PCr` (necesită `O₂` mitocondrial în pauză!):** timpul de înjumătățire este **`T₁/₂ ≈ 30 secunde`** (`~50%` refacere în `30 s`, `~75%` în `60 s`, `~87%` în `90 s`, `~95–98%` în `3–5 minute`).
+
+#### B. Glicoliza Anaerobă vs. Aerobă și Teoria *Lactate Shuttle*
+- **Cele 10 reacții citoplasmatice:** `1 Glucoză` consumă `2 ATP` în faza preparatorie (doar `1 ATP` dacă pleacă din glicogen prin fosforoliză directă în `Glucoză-1-P`) și produce `4 ATP` (fosforilare la nivel de substrat) + `2 NADH + H⁺` + `2 Piruvat`.
+- **Punctul de bifurcație metabolică al piruvatului:**
+  - *Când fluxul glicolitic depășește capacitatea mitocondrială (glicoliză rapidă / anaerobă):* enzima **lactat-dehidrogenază (`LDH`)** reduce piruvatul la lactat (`Piruvat + NADH + H⁺ ↔ Lactat + NAD⁺`) exclusiv pentru **a regenera `NAD⁺`**, fără de care reacția glicolitică a `GAPDH` s-ar bloca în câteva secunde.
+  - **Corecție științifică esențială (demontarea mitului „acidului lactic”):** La pH-ul fiziologic (`~7,0–7,4`), acidul lactic nu există ca formă nedisociată, ci ca **anion lactat** + protoni `H⁺` proveniți preponderent din hidroliza masivă a `ATP`. Lactatul **nu produce <Term id="doms-febra-musculara">febra musculară</Term> (`DOMS`)** și nu este un „deșeu toxic”: prin **Naveta Lactatului (*Lactate Shuttle* — transportorii `MCT4` exportă din fibrele rapide `IIx`, iar `MCT1` importă în fibrele lente `Tip I`, miocard și creier)**, ~75% din lactat este reoxidat direct ca combustibil aerob, iar ~25% intră în **<Term id="gluconeogeneza-ciclul-cori">Ciclul Cori</Term>** hepatic (gluconeogeneză → glucoză).
+
+#### C. Ciclul Krebs (`TCA`), Beta-Oxidarea (`CPT-I`) și Lanțul Transportor de Electroni (`ETC`)
+1. **Decarboxilarea oxidativă (`PDH`):** în matricea mitocondrială, fiecare `Piruvat (3C)` devine `Acetil-CoA (2C) + CO₂ + NADH`.
+2. **<Term id="beta-oxidare-lipoliza">Beta-oxidarea</Term> acizilor grași liberi (`AGL`):** lipoliza trigliceridelor adipocitare (catalizată de `ATGL` și lipaza hormono-sensibilă `HSL`, stimulată de catecolamine și inhibată puternic de insulină) eliberează `AGL`. Acizii grași cu lanț lung (`C16` palmitat) intră în mitocondrie exclusiv prin **naveta carnitinei (`CPT-I` și `CPT-II`)**. La intensități mari (`>75–80% VO₂max`), fluxul glicolitic crescut acumulează `malonil-CoA` și scade pH-ul, **inhibând `CPT-I`** și reducând oxidarea grăsimilor. În matrice, fiecare spirală de beta-oxidare taie câte `2 atomi de C` sub formă de `Acetil-CoA + 1 NADH + 1 FADH₂`.
+3. **<Term id="ciclul-krebs">Ciclul Krebs</Term> (`8 reacții` în matrice):** fiecare `Acetil-CoA` condensat cu oxaloacetatul (`4C` → citrat `6C`) generează `3 NADH`, `1 FADH₂`, `1 GTP (ATP)` și `2 CO₂`.
+4. **Fosforilarea oxidativă și chemiosmoza:** `NADH` și `FADH₂` cedează electroni **Complexelor I–IV** de pe membrana mitocondrială internă; energia pompează `H⁺` în spațiul intermembranar, iar reîntoarcerea protonilor prin rotorul **`F₀F₁`-ATP-sintazei** sintetizează `~2,5 ATP / NADH` și `~1,5 ATP / FADH₂`, în timp ce `O₂` preia electronii la Complexul IV formând apă metabolică (`H₂O`).
+
+### 1.4. Continuumul Energetic, Coeficientul Respirator (`QR`) și `EPOC`
+
+| Durată efort maximal continuu | Contribuție Anaerobă (%) | Contribuție Aerobă (%) | Coeficient Respirator (`QR = VCO₂ / VO₂`) și semnificație |
+| :--- | :---: | :---: | :--- |
+| **`10 secunde`** | `90%` | `10%` | `QR = 0,70` → oxidare `100%` lipide / `0%` glucide |
+| **`30 secunde`** | `80%` | `20%` | `QR ≈ 0,80–0,82` (repaus bazal) → `~68%` lipide / `~32%` glucide |
+| **`60 secunde`** | `70%` | `30%` | `QR = 0,85` → mix `50%` lipide / `50%` glucide (**Punctul Crossover**) |
+| **`2 minute` (pragul 50/50)** | **`50%`** | **`50%`** | `QR = 1,00` → oxidare `100%` glucide / `0%` lipide |
+| **`10 minute`** | `15%` | `85%` | `QR > 1,00–1,15` (RER în test maximal) → hiperventilație compensatorie a `CO₂` ne-metabolic din tamponul bicarbonat (`H⁺ + HCO₃⁻ → H₂O + CO₂`) |
+| **`60–120 minute`** | `1–2%` | `98–99%` | Scădere lentă a `QR` spre `0,78–0,82` pe măsura depleției glicogenului |
+
+- **`EPOC` (*Excess Post-exercise Oxygen Consumption* — fosta „<Term id="epoc-datoria-de-oxigen">datorie de oxigen</Term>”):**
+  - **Componenta rapidă (alactacidă, `2–3 minute`):** resinteza depozitelor de `ATP` și `PCr` + reîncărcarea cu `O₂` a mioglobinei și hemoglobinei venoase;
+  - **Componenta lentă (`30 minute – 24 ore`, proporțională exponențial cu intensitatea `>75–85% VO₂max` și volumul total):** disiparea căldurii metabolice (`Q₁₀`), oxidarea/gluconeogeneza lactatului, costul energetic al pompelor `Na⁺/K⁺` și tonusul catecolaminergic rezidual.
+
+---
+
+## 2. Traducerea în Practică pentru Sportivul cu Experiență
+
+<PracticeBridge title="Ce Se Întâmplă Biochimic într-un Drop-Set, într-un Rest-Pause și în Mitul Zonei Fat-Burning">
+
+Ca practicant avansat, ai trăit pe propria piele trei fenomene metabolice distincte în sală:
+
+1. **Pauza de `15–20 secunde` la Rest-Pause vs. `3 minute` la Genuflexiuni Grele (`85% 1RM`):** Când pui bara jos după un set la `RIR 0` de 6 repetări și aștepți doar `20 s`, timpul `T₁/₂ ≈ 30 s` al creatinkinazei îți reface doar `~40–50%` din `PCr` — exact cât să mai scoți `2–3` repetări la <Term id="tensiune-mecanica-stres-metabolic">tensiune mecanică</Term> maximă pe <Term id="unitate-motorie">unitățile motorii</Term> deja recrutate. Dacă însă intri în următoarea serie grea de genuflexiuni după `60 s` în loc de `3 min`, pleci cu rezervorul de `PCr` la `75%` și pH-ul încă neechilibrat, ceea ce te forțează să reduci <Term id="volum-intensitate-frecventa">tonajul</Term> și transformă involuntar un antrenament de <Term id="hipertrofie-miofibrilara-vs-sarcoplasmatica">forță miofibrilară</Term> într-unul glicolitic.
+2. **„Zidul” de la repetarea 12–15 la Hack Squat / Leg Press (arsura locală care îți taie comanda motorie):** Între secunda `25` și `45` de <Term id="tempo-executie-tut">timp sub tensiune</Term> continuu, ocluzia vasculară intramusculară (presiunea internă a cvadricepsului depășește presiunea capilară la peste `40–50% MVC`) blochează evacuarea `H⁺` prin `MCT4`. Scăderea pH-ului sarcoplasmatic inhibă `PFK-1` și concurează direct cu `Ca²⁺` pe situsul troponinei C: creierul trimite semnal maxim, dar punțile actomiozinice nu mai pot cupla eficient.
+3. **Paradoxul „Zonei Lipolitice (`60–65% FCmax` / `FatMax`)” vs. HIIT:** Este perfect adevărat biochimic că la `60% VO₂max` procentul relativ de grăsime oxidată este maxim (`QR ≈ 0,80`), iar la `90% VO₂max` (Tabata/HIIT) arzi aproape `95–100%` glicogen (`CPT-I` fiind inhibat). Însă pe parcursul a 24 de ore, pierderea de țesut adipos este dictată de **bilanțul energetic net**: glicogenul consumat în HIIT este refăcut ulterior din carbohidrații alimentari, în timp ce în orele post-efort (`EPOC`) musculatura trece pe beta-oxidare compensatoare (`QR` post-HIIT scade spre `0,75`). Ambele unelte funcționează, dar alegerea lor depinde de bugetul de recuperare articulară și neurală al clientului.
+
+</PracticeBridge>
+
+---
+
+## 3. Debugging Biomecanic / Metabolic & Limite Legale
+
+### Scenarii de Debugging Metabolic în Antrenament
+
+1. **Simptom observat:** Clientul începător amețește, devine palid și are senzație de greață după doar două serii în superset *Fandări bulgărești + Ramat cu gantere* cu pauză de `30 s`.
+   - **Cauză metabolică:** Capacitate tampon bicarbonat și densitate mitocondrială/capilară scăzute (transportori `MCT1` subdezvoltați); trecerea bruscă în glicoliză anaerobă pe grupe musculare mari provoacă acidoză sistemică rapidă, hiperventilație cu hipocapnie și redistribuție vasculară bruscă din teritoriul splanhnic.
+   - **Corecție tehnică și <Term id="regresie-progresie-cueing">regresie</Term>:** Trecerea imediată la mers ușor prin sală / respirație nazală lentă (nu așezare bruscă ghemuit fără mișcarea gambelor, doar dacă apare risc de sincopă → <Term id="decubit-dorsal-ventral">decubit dorsal</Term> cu picioarele ridicate); regresie la serii individuale cu `90–120 s` pauză sau structură **PHA** sub pragul anaerob.
+
+2. **Simptom observat:** Client aflat pe dietă *low-carb / ketogenică* severă (`<30 g` glucide/zi) își menține forța pe seriile de `3–5` repetări, dar cedează abrupt la antrenamentele de hipertrofie în volum mare (`4 × 10–12` rep) sau la clasele de Bootcamp/Tabata.
+   - **Cauză metabolică:** Seriile scurte de `5–8 s` se bazează pe `ATP-CP` (independent de glicogen), însă efortul de `25–60 s` la intensitate peste `75–80% VO₂max` depinde obligatoriu de glicoliza din glicogenul intramuscular (beta-oxidarea cetonelor și `AGL` are o rată maximă de sinteză `ATP/s` de ~2–3 ori mai lentă decât glicoliza rapidă).
+   - **Corecție tehnică și regresie:** Adaptarea arhitecturii antrenamentului la substratul disponibil: serii de `4–6` repetări cu pauze complete (`2,5–3 min`) + cardio în Zona 2 (`FatMax`), evitând volumele glicolitice dense care cresc inutil cortizolul și proteoliza (`BCAA`) în absența glicogenului.
+
+3. **Simptom observat:** Clientul execută cardio „pentru slăbire” pe banda înclinată la intensitate atât de mare încât gâfâie continuu, nu poate rosti 3 cuvinte legate și se ține strâns cu brațele de consolă timp de 40 de minute.
+   - **Cauză metabolică și mecanică:** Depășirea celui de-al doilea <Term id="prag-lactat-lt1-lt2">prag ventilator</Term> (`VT2 / MLSS ~4 mmol/L`, `QR > 1,0`), unde rata de acumulare a lactatului și `H⁺` depășește rata de clearance, în timp ce sprijinul pe mânere descarcă mecanic cu `20–30%` masa corporală (falsificând complet estimarea de `kcal` a consolei!).
+   - **Corecție tehnică și regresie:** Desprinderea mâinilor de pe consolă, reducerea pantei/vitezei până la **Talk Test pozitiv** (zona `VT1`, propoziții complete rostite fluent, `~65–75% FCmax`) pentru sesiunile lungi de bază aerobă.
+
+4. **Simptom observat:** După o ședință cu volum mare de exerciții noi în alungire, clientul cere a doua zi „un antrenament cardio intens ca să scoată acidul lactic din mușchi și să îi treacă febra musculară”.
+   - **Cauză fiziologică:** Lactatul sanguin și intramuscular s-a normalizat complet în **`30–60 minute`** după ședința precedentă! Durerea instalată la `24–72 ore` este **DOMS** (microleziuni ale liniilor Z și inflamație aseptică reparatorie cu sensibilizarea nociceptorilor de către bradikinine/prostaglandine).
+   - **Corecție tehnică și regresie:** Educarea clientului; înlocuirea efortului intens cu **recuperare activă ușoară** (`15–20 min` Zona 1, `50–60% FCmax`, mobilitate articulară fără întinderi pasive agresive) doar pentru perfuzie locală și drenaj limfatic.
+
+<SafetyAlert title="Urgențe Metabolice în Sală și Delimitarea Competențelor Legale (COR 342302 / 342303)">
+
+**Ce intră în competența Instructorului / Antrenorului de Fitness:**
+- Dozarea sistemelor energetice la persoane clinic sănătoase, utilizarea *Talk Test*-ului, a scalei `RPE` și a monitorizării frecvenței cardiace, precum și educarea privind alimentarea energetică generală înainte de antrenament.
+
+**Semne de alarmă metabolice și obligația legală de oprire / trimitere medicală:**
+- **Hipoglicemia acută indusă de efort** (tremor fin al mâinilor, transpirații reci profuze, paloare, confuzie/iritabilitate bruscă, vedere încețoșată): oprirea instantanee a efortului; dacă persoana este **perfect conștientă și poate înghiți**, se administrează `15–20 g` carbohidrați cu absorbție rapidă (glucoză/suc, *regula 15/15*). La clienții cu **diabet zaharat tip 1 sau tip 2 insulino-tratat**, antrenorul nu modifică niciodată dozele de insulină/medicație și lucrează exclusiv în parametrii avizului diabetologului.
+- **Suspiciunea de rabdomioliză de efort** (provocată frecvent de „antrenamente de pedeapsă” glicolitice/excentrice cu sute de repetări la un client neadaptat sau deshidratat: durere musculară extremă disproporționată, tumefiere rigidă a lojei musculare și **urină închisă la culoare — brună/„cola”** prin mioglobinurie): reprezintă **urgență medicală nefrologică majoră** (risc de insuficiență renală acută) — trimitere imediată la Unitatea de Primiri Urgențe!
+
+</SafetyAlert>

@@ -1,0 +1,161 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PracticeBridge, SafetyAlert } from '../../components/mdx/Callouts';
+import { Term } from '../../components/mdx/Term';
+import GlossaryTermPopover from '../../components/glossary/GlossaryTermPopover';
+import LessonCompletionBar from '../../components/ui/LessonCompletionBar';
+import ModuleVisualLab from '../../components/ui/ModuleVisualLab';
+import { withBase } from '../../lib/paths';
+
+export async function getStaticPaths() {
+  const lessons = await getCollection('lessons');
+  const sorted = lessons.sort((a, b) => a.data.moduleNumber - b.data.moduleNumber);
+
+  return sorted.map((entry, idx) => ({
+    params: { slug: entry.slug },
+    props: {
+      entry,
+      prevLesson: idx > 0 ? sorted[idx - 1] : null,
+      nextLesson: idx < sorted.length - 1 ? sorted[idx + 1] : null,
+    },
+  }));
+}
+
+interface Props {
+  entry: CollectionEntry<'lessons'>;
+  prevLesson: CollectionEntry<'lessons'> | null;
+  nextLesson: CollectionEntry<'lessons'> | null;
+}
+
+const { entry, prevLesson, nextLesson } = Astro.props;
+const { Content } = await entry.render();
+const moduleId = `M${String(entry.data.moduleNumber).padStart(2, '0')}`;
+---
+
+<BaseLayout title={`${moduleId} — ${entry.data.title}`} description={entry.data.ancCompetency}>
+  <article class="mx-auto max-w-4xl">
+    <!-- Module Technical Header -->
+    <header class="mb-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
+      <div class="mb-3 flex flex-wrap items-center gap-2 text-xs font-mono">
+        <span class="rounded-md bg-sky-500/15 border border-sky-500/30 px-2.5 py-1 font-bold text-sky-600 dark:text-sky-300">
+          {entry.data.badge
+            ? `M00 · ${entry.data.badge}`
+            : entry.data.moduleNumber === 0
+            ? 'Pre-curs · Începe aici'
+            : `MODULUL ${String(entry.data.moduleNumber).padStart(2, '0')} / 12`}
+        </span>
+        <span class="rounded-md bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-slate-600 dark:text-slate-300">
+          ⏱ ~{entry.data.estimatedMinutes} min studiu
+        </span>
+        <span class="rounded-md bg-emerald-500/15 border border-emerald-500/30 px-2.5 py-1 text-emerald-700 dark:text-emerald-300">
+          {entry.data.muscles3D.length} mușchi 3D • {entry.data.bones3D.length} oase 3D
+        </span>
+      </div>
+
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+        {entry.data.title}
+      </h1>
+
+      <p class="mt-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+        <strong class="text-slate-800 dark:text-slate-200">Competență ANC asociată:</strong>{' '}
+        {entry.data.ancCompetency}
+      </p>
+
+      <div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800">
+        <LessonCompletionBar client:load moduleId={moduleId} slug={entry.slug} />
+      </div>
+    </header>
+
+    <!-- Interactive 3D Viewer & Module SVG Diagrams / Physiological Charts -->
+    <ModuleVisualLab
+      client:only="react"
+      moduleNumber={entry.data.moduleNumber}
+      muscles3D={entry.data.muscles3D}
+      bones3D={entry.data.bones3D}
+    />
+
+    <!-- MDX Formal Theory, PracticeBridge & SafetyAlert Debugging -->
+    <div class="soma-prose prose prose-slate dark:prose-invert max-w-none prose-headings:scroll-mt-20 prose-h2:text-xl prose-h2:font-extrabold prose-h2:border-b prose-h2:border-slate-200 dark:prose-h2:border-slate-800 prose-h2:pb-2 prose-h3:text-base prose-h3:font-bold">
+      <Content components={{ PracticeBridge, SafetyAlert, Term }} />
+    </div>
+    <GlossaryTermPopover client:load />
+
+    <!-- Module References Box -->
+    <section class="mt-10 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/60 p-5">
+      <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2.5">
+        Surse Științifice &amp; Referințe Capitol ({moduleId})
+      </h2>
+      <ul class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300 list-disc pl-4">
+        {entry.data.references.map((ref) => (
+          <li>{ref}</li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- Bottom Assessment Banner & Prev/Next Module Navigation -->
+    {entry.data.moduleNumber === 0 ? (
+      <div class="mt-8 rounded-2xl border border-emerald-500/35 bg-gradient-to-r from-emerald-500/10 via-sky-500/10 to-transparent p-5 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <div class="text-sm font-bold text-slate-900 dark:text-white">
+            Ai decodat limbajul anatomic, direcțiile și mișcările din sală!
+          </div>
+          <p class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">
+            Ești pregătit să intri în Modulul 01 (Anatomie Funcțională: Osteologie, Artrologie, Miologie și Planșe Interactive).
+          </p>
+        </div>
+        <a
+          href={withBase('lectii/01-anatomie-functionala-aparat-locomotor/')}
+          class="rounded-xl bg-emerald-500 hover:bg-emerald-400 px-4 py-2.5 text-xs font-extrabold text-slate-950 transition-colors shrink-0"
+        >
+          Începe Modulul 01 →
+        </a>
+      </div>
+    ) : (
+      <div class="mt-8 rounded-2xl border border-sky-500/35 bg-gradient-to-r from-sky-500/10 via-emerald-500/10 to-transparent p-5 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <div class="text-sm font-bold text-slate-900 dark:text-white">
+            Verifică stăpânirea Modulului {moduleId} pentru Proba Scrisă ANC
+          </div>
+          <p class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">
+            15 întrebări grilă (6 fundamentale, 6 aplicate, 3 capcană) cu explicații complete și evidențierea mușchilor în 3D.
+          </p>
+        </div>
+        <a
+          href={withBase(`evaluare/?module=${moduleId}`)}
+          class="rounded-xl bg-sky-500 hover:bg-sky-400 px-4 py-2.5 text-xs font-extrabold text-slate-950 transition-colors shrink-0"
+        >
+          Pornește Testul {moduleId} →
+        </a>
+      </div>
+    )}
+
+    <nav class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4" aria-label="Navigare între module">
+      {prevLesson ? (
+        <a
+          href={withBase(`lectii/${prevLesson.slug}/`)}
+          class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-4 hover:border-sky-400 transition-colors"
+        >
+          <div class="font-mono text-[11px] text-slate-400">← Modulul anterior</div>
+          <div class="mt-1 text-sm font-bold text-slate-900 dark:text-slate-100 line-clamp-1">
+            M{String(prevLesson.data.moduleNumber).padStart(2, '0')}: {prevLesson.data.title}
+          </div>
+        </a>
+      ) : (
+        <div />
+      )}
+
+      {nextLesson && (
+        <a
+          href={withBase(`lectii/${nextLesson.slug}/`)}
+          class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-4 hover:border-sky-400 transition-colors sm:text-right"
+        >
+          <div class="font-mono text-[11px] text-slate-400">Modulul următor →</div>
+          <div class="mt-1 text-sm font-bold text-slate-900 dark:text-slate-100 line-clamp-1">
+            M{String(nextLesson.data.moduleNumber).padStart(2, '0')}: {nextLesson.data.title}
+          </div>
+        </a>
+      )}
+    </nav>
+  </article>
+</BaseLayout>
